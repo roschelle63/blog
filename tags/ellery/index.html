@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto">
+<html lang="en" dir="auto" data-theme="dark">
 
 <head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -10,7 +10,7 @@
 <meta name="description" content="Jeremy Roschelle&#39;s personal blog">
 <meta name="author" content="Jeremy Roschelle">
 <link rel="canonical" href="https://jeremyr.blog/tags/ellery/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.dce1ed02d8251399ef90c3f38174c4ea19420a05ff92fe05ab06df3a09557586.css" integrity="sha256-3OHtAtglE5nvkMPzgXTE6hlCCgX/kv4FqwbfOglVdYY=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.cedfc21f0da9bee4b2b17b26b9f0ecc1d9a60dca11230aed6f2e69f964c4a555.css" integrity="sha256-zt/CHw2pvuSysXsmufDswdmmDcoRIwrtby5p&#43;WTEpVU=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://jeremyr.blog/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://jeremyr.blog/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://jeremyr.blog/favicon-32x32.png">
@@ -18,7 +18,7 @@
 <link rel="mask-icon" href="https://jeremyr.blog/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/tags/ellery/index.xml">
+<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/tags/ellery/index.xml" title="rss">
 <link rel="alternate" hreflang="en" href="https://jeremyr.blog/tags/ellery/">
 <noscript>
     <style>
@@ -28,39 +28,39 @@
         }
 
     </style>
-</noscript><meta property="og:title" content="Ellery" />
-<meta property="og:description" content="Jeremy Roschelle&#39;s personal blog" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jeremyr.blog/tags/ellery/" /><meta property="og:image" content="https://jeremyr.blog/"/>
-
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jeremyr.blog/"/>
-
-<meta name="twitter:title" content="Ellery"/>
-<meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog"/>
-
-</head>
-
-<body class="list dark" id="top">
+</noscript>
 <script>
     if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
+        document.querySelector("html").dataset.theme = 'light';
     }
 
-</script>
+</script><meta property="og:url" content="https://jeremyr.blog/tags/ellery/">
+  <meta property="og:site_name" content="Jeremy Roschelle">
+  <meta property="og:title" content="Ellery">
+  <meta property="og:description" content="Jeremy Roschelle&#39;s personal blog">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="website">
+      <meta property="og:image" content="https://jeremyr.blog/">
 
-<header class="header">
-    <nav class="nav">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://jeremyr.blog/">
+  <meta name="twitter:title" content="Ellery">
+  <meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog">
+
+</head>
+<body class="list" id="top">
+    <header class="header">
+    <nav class="header-nav">
         <div class="logo">
             <a href="https://jeremyr.blog/" accesskey="h" title="Jeremy Roschelle (Alt + H)">Jeremy Roschelle</a>
             <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <circle cx="12" cy="12" r="5"></circle>
@@ -74,11 +74,9 @@
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
-                <ul class="lang-switch"><li>|</li>
-                </ul>
             </div>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu">
             <li>
                 <a href="https://jeremyr.blog/posts/photos/" title="Photos">
                     <span>Photos</span>
@@ -118,7 +116,18 @@
     </nav>
 </header>
 <main class="main"> 
-<header class="page-header"><div class="breadcrumbs"><a href="https://jeremyr.blog/">Home</a>&nbsp;»&nbsp;<a href="https://jeremyr.blog/tags/">Tags</a></div>
+<header class="page-header"><nav class="breadcrumbs" role="navigation" aria-label="Breadcrumb">
+            <a href="/">Home</a>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+            <a href="/tags/">Tags</a>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+        <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+</nav>
   <h1>
     Ellery
   </h1>
@@ -126,12 +135,15 @@
 
 <article class="post-entry tag-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2026-alaskafamily/images/Alaska-Sunset-Cover_hu_2424b52d2aae2343.jpg 360w ,https://jeremyr.blog/posts/photos/2026-alaskafamily/images/Alaska-Sunset-Cover_hu_efaa95c01707e3fe.jpg 480w ,https://jeremyr.blog/posts/photos/2026-alaskafamily/images/Alaska-Sunset-Cover_hu_1a6b0b59090fe396.jpg 720w ,https://jeremyr.blog/posts/photos/2026-alaskafamily/images/Alaska-Sunset-Cover_hu_f4c0b16e5c69728.jpg 1080w ,https://jeremyr.blog/posts/photos/2026-alaskafamily/images/Alaska-Sunset-Cover.jpg 1200w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2026-alaskafamily/images/Alaska-Sunset-Cover.jpg" alt="" 
-            width="1200" height="630">
+            <img loading="eager" fetchpriority="high" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2026-alaskafamily/images/Alaska-Sunset-Cover_hu_5fe289eb294adb19.jpg 360w,https://jeremyr.blog/posts/photos/2026-alaskafamily/images/Alaska-Sunset-Cover_hu_1bfa20091670e2fb.jpg 480w,https://jeremyr.blog/posts/photos/2026-alaskafamily/images/Alaska-Sunset-Cover_hu_ba349d80a40cb645.jpg 720w,https://jeremyr.blog/posts/photos/2026-alaskafamily/images/Alaska-Sunset-Cover_hu_f7c76a672bd0b5cc.jpg 1080w,https://jeremyr.blog/posts/photos/2026-alaskafamily/images/Alaska-Sunset-Cover.jpg 1200w'
+                src="https://jeremyr.blog/posts/photos/2026-alaskafamily/images/Alaska-Sunset-Cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="1200" height="630"
+                alt="">
 </figure>
   <header class="entry-header">
-    <h2>Family and Friends Trip to Alaska
+    <h2 class="entry-hint-parent">Family and Friends Trip to Alaska
     </h2>
   </header>
   <div class="entry-content">
@@ -139,15 +151,18 @@
 The Mendenhall Glacier is just outside Juneau, and we enjoyed a great hike to a waterfall. The Alaska state museum was also a good stop. And there’s plenty of shopping for trinkets in downtown Juneau (but don’t blink or you’ll miss it).
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2026-08-15 13:13:23 -0700 PDT'>August 15, 2026</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2026-08-15T13:13:23-07:00'>August 15, 2026</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Family and Friends Trip to Alaska" href="https://jeremyr.blog/posts/photos/2026-alaskafamily/"></a>
 </article>
 
 <article class="post-entry tag-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/CamilaMeza.jpg" alt="Camila Meza, singing">
+<figure class="entry-cover">
+        <img loading="lazy" decoding="async" src="https://jeremyr.blog/CamilaMeza.jpg" alt="Camila Meza, singing">
 </figure>
   <header class="entry-header">
-    <h2>Guitars Night: Meza &amp; Wilson
+    <h2 class="entry-hint-parent">Guitars Night: Meza &amp; Wilson
     </h2>
   </header>
   <div class="entry-content">
@@ -155,18 +170,23 @@ The Mendenhall Glacier is just outside Juneau, and we enjoyed a great hike to a 
 Monday night is usually not the best for music, but this night of two guitars was exceptional. We did not have tickets in advance to this sold-out show, but took our chances on rush tickets. And we got in.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2026-07-27 08:03:41 -0700 PDT'>July 27, 2026</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
-  <a class="entry-link" aria-label="post link to Guitars Night: Meza & Wilson" href="https://jeremyr.blog/posts/jazz/2026-07-twoguitars/"></a>
+  <footer class="entry-footer">
+
+<span title='2026-07-27T08:03:41-07:00'>July 27, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
+  <a class="entry-link" aria-label="post link to Guitars Night: Meza &amp; Wilson" href="https://jeremyr.blog/posts/jazz/2026-07-twoguitars/"></a>
 </article>
 
 <article class="post-entry tag-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2026-familypt/images/cover_hu_b8670ef32c29ec3d.jpg 360w ,https://jeremyr.blog/posts/photos/2026-familypt/images/cover_hu_231146f720b565a7.jpg 480w ,https://jeremyr.blog/posts/photos/2026-familypt/images/cover_hu_21642d21983f1b76.jpg 720w ,https://jeremyr.blog/posts/photos/2026-familypt/images/cover_hu_47f24f47a33a2447.jpg 1080w ,https://jeremyr.blog/posts/photos/2026-familypt/images/cover_hu_59b360607d98a664.jpg 1500w ,https://jeremyr.blog/posts/photos/2026-familypt/images/cover.jpg 2400w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2026-familypt/images/cover.jpg" alt="Touring the canals of Aveiro" 
-            width="2400" height="1260">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2026-familypt/images/cover_hu_b36bf9e7265d9e63.jpg 360w,https://jeremyr.blog/posts/photos/2026-familypt/images/cover_hu_f03b4358cc872737.jpg 480w,https://jeremyr.blog/posts/photos/2026-familypt/images/cover_hu_2c5686967927c753.jpg 720w,https://jeremyr.blog/posts/photos/2026-familypt/images/cover_hu_f25ec80b20290a43.jpg 1080w,https://jeremyr.blog/posts/photos/2026-familypt/images/cover_hu_bbda7eeef9df1048.jpg 1500w,https://jeremyr.blog/posts/photos/2026-familypt/images/cover.jpg 2400w'
+                src="https://jeremyr.blog/posts/photos/2026-familypt/images/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2400" height="1260"
+                alt="Touring the canals of Aveiro">
 </figure>
   <header class="entry-header">
-    <h2>Portugal with Jacob and Ellery
+    <h2 class="entry-hint-parent">Portugal with Jacob and Ellery
     </h2>
   </header>
   <div class="entry-content">
@@ -176,18 +196,23 @@ Seafood at the train station’s Time Out Market Ornate design in the Palácio d
 Train ride to Braga for Palm Sunday processions Meeting the locals with friend Grant Beautiful gardens and blooming trees Big meat and cheese board at Orpheu Tapas Monday
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2026-04-08 21:46:30 -0400 -0400'>April 8, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2026-04-08T21:46:30-04:00'>April 8, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Portugal with Jacob and Ellery" href="https://jeremyr.blog/posts/photos/2026-familypt/"></a>
 </article>
 
 <article class="post-entry tag-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2026-colorfulpt/images/cover_hu_ad657838dfb4b68d.jpg 360w ,https://jeremyr.blog/posts/photos/2026-colorfulpt/images/cover_hu_94d3b8c7a2a94d1b.jpg 480w ,https://jeremyr.blog/posts/photos/2026-colorfulpt/images/cover_hu_32edcc07ccf5568e.jpg 720w ,https://jeremyr.blog/posts/photos/2026-colorfulpt/images/cover_hu_8184825e44aa7ed0.jpg 1080w ,https://jeremyr.blog/posts/photos/2026-colorfulpt/images/cover_hu_8de3fa02243b02aa.jpg 1500w ,https://jeremyr.blog/posts/photos/2026-colorfulpt/images/cover.jpg 2400w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2026-colorfulpt/images/cover.jpg" alt="View of the Douro River and city of Porto" 
-            width="2400" height="1260">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2026-colorfulpt/images/cover_hu_b04bbb91be3baa06.jpg 360w,https://jeremyr.blog/posts/photos/2026-colorfulpt/images/cover_hu_d7eb8f210aa94e88.jpg 480w,https://jeremyr.blog/posts/photos/2026-colorfulpt/images/cover_hu_23733c5ad1d1ec9b.jpg 720w,https://jeremyr.blog/posts/photos/2026-colorfulpt/images/cover_hu_a0f2b385ae2d28ba.jpg 1080w,https://jeremyr.blog/posts/photos/2026-colorfulpt/images/cover_hu_cd49536999ff0e7c.jpg 1500w,https://jeremyr.blog/posts/photos/2026-colorfulpt/images/cover.jpg 2400w'
+                src="https://jeremyr.blog/posts/photos/2026-colorfulpt/images/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2400" height="1260"
+                alt="View of the Douro River and city of Porto">
 </figure>
   <header class="entry-header">
-    <h2>Colorful Porto, Portugal
+    <h2 class="entry-hint-parent">Colorful Porto, Portugal
     </h2>
   </header>
   <div class="entry-content">
@@ -195,63 +220,92 @@ Train ride to Braga for Palm Sunday processions Meeting the locals with friend G
 The São Bento train station displays tile artwork that tells a history of Portugal between the two major rivers, the Douro and the Minho.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2026-03-31 21:50:25 -0400 -0400'>March 31, 2026</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2026-03-31T21:50:25-04:00'>March 31, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Colorful Porto, Portugal" href="https://jeremyr.blog/posts/photos/2026-colorfulpt/"></a>
 </article>
 
 <article class="post-entry tag-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2026-bragapt/images/cover_hu_94d84af781ea9dad.jpg 360w ,https://jeremyr.blog/posts/photos/2026-bragapt/images/cover_hu_6dd0f6015c4b4bf9.jpg 480w ,https://jeremyr.blog/posts/photos/2026-bragapt/images/cover_hu_3fffd868b450d7d3.jpg 720w ,https://jeremyr.blog/posts/photos/2026-bragapt/images/cover_hu_9aecd4d1f77da134.jpg 1080w ,https://jeremyr.blog/posts/photos/2026-bragapt/images/cover_hu_e3ef2bc7d0e069dd.jpg 1500w ,https://jeremyr.blog/posts/photos/2026-bragapt/images/cover.jpg 2400w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2026-bragapt/images/cover.jpg" alt="Procession through the streets of Braga" 
-            width="2400" height="1260">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2026-bragapt/images/cover_hu_2e3c0f9dc1f031f3.jpg 360w,https://jeremyr.blog/posts/photos/2026-bragapt/images/cover_hu_702b5b5ddb500a53.jpg 480w,https://jeremyr.blog/posts/photos/2026-bragapt/images/cover_hu_36c19f2ea4587eb7.jpg 720w,https://jeremyr.blog/posts/photos/2026-bragapt/images/cover_hu_29c4934c299a4f96.jpg 1080w,https://jeremyr.blog/posts/photos/2026-bragapt/images/cover_hu_8a9eab8dc391461f.jpg 1500w,https://jeremyr.blog/posts/photos/2026-bragapt/images/cover.jpg 2400w'
+                src="https://jeremyr.blog/posts/photos/2026-bragapt/images/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2400" height="1260"
+                alt="Procession through the streets of Braga">
 </figure>
   <header class="entry-header">
-    <h2>Palm Sunday in Braga, Portugal
+    <h2 class="entry-hint-parent">Palm Sunday in Braga, Portugal
     </h2>
   </header>
   <div class="entry-content">
     <p>Semana Santa (Easter Week) coincided with my visit to Portugal to see Jacob and Ellery. On Palm Sunday, we decided to visit the city of Braga. Braga is the religious center of Portugal and celebrates with elaborate processions through the cobblestone streets. We arrived in Braga at the end of a 1-hour train ride from Porto. After a strong coffee at Nórdica Café, we waited in the square for the first procession.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2026-03-29 14:26:50 -0400 -0400'>March 29, 2026</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2026-03-29T14:26:50-04:00'>March 29, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Palm Sunday in Braga, Portugal" href="https://jeremyr.blog/posts/photos/2026-bragapt/"></a>
 </article>
     </main>
     
 <footer class="footer">
-    <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span>
+        <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span> · 
+
+    
+    
     <span>
         Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
         <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
     </span>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
     </svg>
 </a>
 
 <script>
-    let menu = document.getElementById('menu')
+    let menu = document.getElementById('menu');
     if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
         }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -262,25 +316,31 @@ The São Bento train station displays tile artwork that tells a history of Portu
 
 </script>
 <script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>
     document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
             localStorage.setItem("pref-theme", 'light');
         } else {
-            document.body.classList.add('dark');
+            html.dataset.theme = 'dark';
             localStorage.setItem("pref-theme", 'dark');
         }
     })

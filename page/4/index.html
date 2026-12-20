@@ -1,8 +1,7 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto">
+<html lang="en" dir="auto" data-theme="dark">
 
-<head>
-	<meta name="generator" content="Hugo 0.152.2"><meta charset="utf-8">
+<head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
@@ -11,7 +10,7 @@
 <meta name="description" content="Jeremy Roschelle&#39;s personal blog">
 <meta name="author" content="Jeremy Roschelle">
 <link rel="canonical" href="https://jeremyr.blog/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.dce1ed02d8251399ef90c3f38174c4ea19420a05ff92fe05ab06df3a09557586.css" integrity="sha256-3OHtAtglE5nvkMPzgXTE6hlCCgX/kv4FqwbfOglVdYY=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.cedfc21f0da9bee4b2b17b26b9f0ecc1d9a60dca11230aed6f2e69f964c4a555.css" integrity="sha256-zt/CHw2pvuSysXsmufDswdmmDcoRIwrtby5p&#43;WTEpVU=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://jeremyr.blog/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://jeremyr.blog/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://jeremyr.blog/favicon-32x32.png">
@@ -19,8 +18,8 @@
 <link rel="mask-icon" href="https://jeremyr.blog/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/index.xml">
-<link rel="alternate" type="application/json" href="https://jeremyr.blog/index.json">
+<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/index.xml" title="rss">
+<link rel="alternate" type="application/json" href="https://jeremyr.blog/index.json" title="json">
 <link rel="alternate" hreflang="en" href="https://jeremyr.blog/">
 <noscript>
     <style>
@@ -30,16 +29,24 @@
         }
 
     </style>
-</noscript><meta property="og:title" content="Jeremy Roschelle" />
-<meta property="og:description" content="Jeremy Roschelle&#39;s personal blog" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jeremyr.blog/" /><meta property="og:image" content="https://jeremyr.blog/"/>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "light") {
+        document.querySelector("html").dataset.theme = 'light';
+    }
 
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jeremyr.blog/"/>
+</script><meta property="og:url" content="https://jeremyr.blog/">
+  <meta property="og:site_name" content="Jeremy Roschelle">
+  <meta property="og:title" content="Jeremy Roschelle">
+  <meta property="og:description" content="Jeremy Roschelle&#39;s personal blog">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="website">
+      <meta property="og:image" content="https://jeremyr.blog/">
 
-<meta name="twitter:title" content="Jeremy Roschelle"/>
-<meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog"/>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://jeremyr.blog/">
+  <meta name="twitter:title" content="Jeremy Roschelle">
+  <meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog">
 
 <script type="application/ld+json">
 {
@@ -48,34 +55,27 @@
   "name": "Jeremy Roschelle",
   "url": "https://jeremyr.blog/",
   "description": "Jeremy Roschelle's personal blog",
-  "thumbnailUrl": "https://jeremyr.blog/favicon.ico",
+  "logo": "https://jeremyr.blog/favicon.ico",
   "sameAs": [
       "https://www.linkedin.com/in/jeremy-roschelle/", "https://scholar.google.com/citations?user=TM4HIv4AAAAJ\u0026hl=en", "index.xml"
   ]
 }
 </script>
+	<meta name="generator" content="Hugo 0.172.4">
 </head>
-
-<body class="list dark" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
+<body class="list" id="top">
+    <header class="header">
+    <nav class="header-nav">
         <div class="logo">
             <a href="https://jeremyr.blog/" accesskey="h" title="Jeremy Roschelle (Alt + H)">Jeremy Roschelle</a>
             <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <circle cx="12" cy="12" r="5"></circle>
@@ -89,11 +89,9 @@
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
-                <ul class="lang-switch"><li>|</li>
-                </ul>
             </div>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu">
             <li>
                 <a href="https://jeremyr.blog/posts/photos/" title="Photos">
                     <span>Photos</span>
@@ -135,10 +133,11 @@
 <main class="main"> 
 
 <article class="post-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/Silva1.jpg" alt="Brazilian Grooves Under the Redwoods ">
+<figure class="entry-cover">
+        <img loading="eager" fetchpriority="high" decoding="async" src="https://jeremyr.blog/Silva1.jpg" alt="Brazilian Grooves Under the Redwoods ">
 </figure>
   <header class="entry-header">
-    <h2>Marcos Silva at the Vineyard
+    <h2 class="entry-hint-parent">Marcos Silva at the Vineyard
     </h2>
   </header>
   <div class="entry-content">
@@ -146,33 +145,41 @@
 We enjoyed top notch Brazilian jazz from Marcos Silva, who writes his own compositions in a range of authentic styles. The bass player, Scott Thompson, nailed the low end and the compelling pulse of Brazilian music–and he also played fine solos with dexterity up on the high end of the neck. Gary Meek brought a range of winds to the tunes, including flute, alto sax and soprano sax. He reminded me of another great wind player I saw at the vineyard, Paul McCandless. I didn’t catch the name of the drummer and he also didn’t stand out.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2026-07-12 07:15:10 -0700 PDT'>July 12, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2026-07-12T07:15:10-07:00'>July 12, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Marcos Silva at the Vineyard" href="https://jeremyr.blog/posts/jazz/2026-07-silva/"></a>
 </article>
 
 <article class="post-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/Palooza.jpg" alt="">
+<figure class="entry-cover">
+        <img loading="lazy" decoding="async" src="https://jeremyr.blog/Palooza.jpg" alt="">
 </figure>
   <header class="entry-header">
-    <h2>Dennis Johnson, Blues Guitar
+    <h2 class="entry-hint-parent">Dennis Johnson, Blues Guitar
     </h2>
   </header>
   <div class="entry-content">
     <p>Our town’s summer concert series featured blues artist Dennis Johnson on a warm evening. I enjoyed Dennis’s authentic tones on his collection of guitars. Also, his bass player was very talented. The tunes alternated between blues and sounds like the Grateful Dead. Alas, the band ultimately left the crowd, including me and Roy, feeling unengaged. There was nothing wrong with the music, but we left early.
 Details Location: Portola Valley Date: July 9, 2026 Attending: Roy, Jeremy </p>
   </div>
-  <footer class="entry-footer"><span title='2026-07-09 07:46:50 -0700 PDT'>July 9, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2026-07-09T07:46:50-07:00'>July 9, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Dennis Johnson, Blues Guitar" href="https://jeremyr.blog/posts/jazz/2026-07-dennisjohnson/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2026-06-seoul-palace/images/Seoul-Cover_hu_e6474c39b4e56b8f.jpg 360w ,https://jeremyr.blog/posts/photos/2026-06-seoul-palace/images/Seoul-Cover_hu_6fd1ca6e27c76b2f.jpg 480w ,https://jeremyr.blog/posts/photos/2026-06-seoul-palace/images/Seoul-Cover_hu_24048182dac02151.jpg 720w ,https://jeremyr.blog/posts/photos/2026-06-seoul-palace/images/Seoul-Cover_hu_98c4c5ae260457de.jpg 1080w ,https://jeremyr.blog/posts/photos/2026-06-seoul-palace/images/Seoul-Cover.jpg 1200w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2026-06-seoul-palace/images/Seoul-Cover.jpg" alt="" 
-            width="1200" height="630">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2026-06-seoul-palace/images/Seoul-Cover_hu_196b1396945ce027.jpg 360w,https://jeremyr.blog/posts/photos/2026-06-seoul-palace/images/Seoul-Cover_hu_9d02f8dc885d3b56.jpg 480w,https://jeremyr.blog/posts/photos/2026-06-seoul-palace/images/Seoul-Cover_hu_39202e275c6ce19.jpg 720w,https://jeremyr.blog/posts/photos/2026-06-seoul-palace/images/Seoul-Cover_hu_da8b9f5e59873269.jpg 1080w,https://jeremyr.blog/posts/photos/2026-06-seoul-palace/images/Seoul-Cover.jpg 1200w'
+                src="https://jeremyr.blog/posts/photos/2026-06-seoul-palace/images/Seoul-Cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="1200" height="630"
+                alt="">
 </figure>
   <header class="entry-header">
-    <h2>Old Seoul
+    <h2 class="entry-hint-parent">Old Seoul
     </h2>
   </header>
   <div class="entry-content">
@@ -180,18 +187,23 @@ Details Location: Portola Valley Date: July 9, 2026 Attending: Roy, Jeremy </p>
 Afterwards we strolled to Bukchon Hanok Village, an area with many restored wooden houses. A particular impressive compound was open for a free tour. The area is also full of upmarket stores and galleries–a bit touristy, but still fun. The steep streets make for good views that contrast the old with the new.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2026-07-03 18:09:44 -0700 PDT'>July 3, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2026-07-03T18:09:44-07:00'>July 3, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Old Seoul" href="https://jeremyr.blog/posts/photos/2026-06-seoul-palace/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2026-06seoul-top-ten/images/cover_hu_415e18295f7d9aff.jpg 360w ,https://jeremyr.blog/posts/photos/2026-06seoul-top-ten/images/cover_hu_41a130f54530a6b5.jpg 480w ,https://jeremyr.blog/posts/photos/2026-06seoul-top-ten/images/cover_hu_ecd2587dfa04885c.jpg 720w ,https://jeremyr.blog/posts/photos/2026-06seoul-top-ten/images/cover_hu_a5bcf154d894aca.jpg 1080w ,https://jeremyr.blog/posts/photos/2026-06seoul-top-ten/images/cover.jpg 1200w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2026-06seoul-top-ten/images/cover.jpg" alt="" 
-            width="1200" height="630">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2026-06seoul-top-ten/images/cover_hu_e252393145e3edda.jpg 360w,https://jeremyr.blog/posts/photos/2026-06seoul-top-ten/images/cover_hu_dc94c001d08575ce.jpg 480w,https://jeremyr.blog/posts/photos/2026-06seoul-top-ten/images/cover_hu_1d4a4b8d2cab0edf.jpg 720w,https://jeremyr.blog/posts/photos/2026-06seoul-top-ten/images/cover_hu_cc58e8800386cc4d.jpg 1080w,https://jeremyr.blog/posts/photos/2026-06seoul-top-ten/images/cover.jpg 1200w'
+                src="https://jeremyr.blog/posts/photos/2026-06seoul-top-ten/images/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="1200" height="630"
+                alt="">
 </figure>
   <header class="entry-header">
-    <h2>Ten Top Experiences in Seoul
+    <h2 class="entry-hint-parent">Ten Top Experiences in Seoul
     </h2>
   </header>
   <div class="entry-content">
@@ -199,18 +211,23 @@ Afterwards we strolled to Bukchon Hanok Village, an area with many restored wood
 1. Changing of the Guard After one Lyft, a 12 hour flight, a two-hour airport bus, and a 45-minute subway ride, I found myself at Seoul’s Gyeongbokgung Palace on a bright sunny morning. Just in time for the changing of the palace guard. Drums were beaten. Trumpets blared. Conch shells honked. Crowds gathered. And the safety of the ancient grand palace was secured.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2026-07-03 08:37:37 -0700 PDT'>July 3, 2026</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2026-07-03T08:37:37-07:00'>July 3, 2026</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Ten Top Experiences in Seoul" href="https://jeremyr.blog/posts/photos/2026-06seoul-top-ten/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover_hu_3c4e57109b32c8bb.jpg 360w ,https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover_hu_beeae1b17951712d.jpg 480w ,https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover_hu_6d6315ef77b15274.jpg 720w ,https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover_hu_d7fe33d48720323c.jpg 1080w ,https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover.jpg 1200w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover.jpg" alt="Manuel Claudio arrived in Greenport in 1854 and opened his restaurant in 1870" 
-            width="1200" height="630">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover_hu_cbb532d946d5a567.jpg 360w,https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover_hu_790f44db27cdfe98.jpg 480w,https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover_hu_6b76163ea47b4849.jpg 720w,https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover_hu_4da523328fa7501b.jpg 1080w,https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover.jpg 1200w'
+                src="https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="1200" height="630"
+                alt="Manuel Claudio arrived in Greenport in 1854 and opened his restaurant in 1870">
 </figure>
   <header class="entry-header">
-    <h2>A visit to Greenport
+    <h2 class="entry-hint-parent">A visit to Greenport
     </h2>
   </header>
   <div class="entry-content">
@@ -218,7 +235,9 @@ Afterwards we strolled to Bukchon Hanok Village, an area with many restored wood
 While the ladies were shopping, I snapped some photos of Greenport’s signs. Signs of a different time. Tap any image for larger photos.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2026-06-09 08:20:26 -0400 -0400'>June 9, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2026-06-09T08:20:26-04:00'>June 9, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to A visit to Greenport" href="https://jeremyr.blog/posts/photos/2026-06-greenport/"></a>
 </article>
 <footer class="page-footer">
@@ -233,39 +252,61 @@ While the ladies were shopping, I snapped some photos of Greenport’s signs. Si
     </main>
     
 <footer class="footer">
-    <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span>
+        <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span> · 
+
+    
+    
     <span>
         Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
         <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
     </span>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
     </svg>
 </a>
 
 <script>
-    let menu = document.getElementById('menu')
+    let menu = document.getElementById('menu');
     if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
         }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -276,25 +317,31 @@ While the ladies were shopping, I snapped some photos of Greenport’s signs. Si
 
 </script>
 <script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>
     document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
             localStorage.setItem("pref-theme", 'light');
         } else {
-            document.body.classList.add('dark');
+            html.dataset.theme = 'dark';
             localStorage.setItem("pref-theme", 'dark');
         }
     })

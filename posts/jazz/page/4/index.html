@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto">
+<html lang="en" dir="auto" data-theme="dark">
 
 <head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -10,7 +10,7 @@
 <meta name="description" content="Stories about jazz concerts I&rsquo;ve attended.">
 <meta name="author" content="Jeremy Roschelle">
 <link rel="canonical" href="https://jeremyr.blog/posts/jazz/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.dce1ed02d8251399ef90c3f38174c4ea19420a05ff92fe05ab06df3a09557586.css" integrity="sha256-3OHtAtglE5nvkMPzgXTE6hlCCgX/kv4FqwbfOglVdYY=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.cedfc21f0da9bee4b2b17b26b9f0ecc1d9a60dca11230aed6f2e69f964c4a555.css" integrity="sha256-zt/CHw2pvuSysXsmufDswdmmDcoRIwrtby5p&#43;WTEpVU=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://jeremyr.blog/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://jeremyr.blog/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://jeremyr.blog/favicon-32x32.png">
@@ -18,7 +18,7 @@
 <link rel="mask-icon" href="https://jeremyr.blog/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/posts/jazz/index.xml">
+<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/posts/jazz/index.xml" title="rss">
 <link rel="alternate" hreflang="en" href="https://jeremyr.blog/posts/jazz/">
 <noscript>
     <style>
@@ -28,16 +28,24 @@
         }
 
     </style>
-</noscript><meta property="og:title" content="Jazz Stories" />
-<meta property="og:description" content="Jeremy Roschelle&#39;s personal blog" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jeremyr.blog/posts/jazz/" /><meta property="og:image" content="https://jeremyr.blog/"/>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "light") {
+        document.querySelector("html").dataset.theme = 'light';
+    }
 
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jeremyr.blog/"/>
+</script><meta property="og:url" content="https://jeremyr.blog/posts/jazz/">
+  <meta property="og:site_name" content="Jeremy Roschelle">
+  <meta property="og:title" content="Jazz Stories">
+  <meta property="og:description" content="Stories about jazz concerts I’ve attended.">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="website">
+      <meta property="og:image" content="https://jeremyr.blog/">
 
-<meta name="twitter:title" content="Jazz Stories"/>
-<meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog"/>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://jeremyr.blog/">
+  <meta name="twitter:title" content="Jazz Stories">
+  <meta name="twitter:description" content="Stories about jazz concerts I’ve attended.">
 
 
 <script type="application/ld+json">
@@ -61,27 +69,19 @@
 }
 </script>
 </head>
-
-<body class="list dark" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
+<body class="list" id="top">
+    <header class="header">
+    <nav class="header-nav">
         <div class="logo">
             <a href="https://jeremyr.blog/" accesskey="h" title="Jeremy Roschelle (Alt + H)">Jeremy Roschelle</a>
             <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <circle cx="12" cy="12" r="5"></circle>
@@ -95,11 +95,9 @@
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
-                <ul class="lang-switch"><li>|</li>
-                </ul>
             </div>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu">
             <li>
                 <a href="https://jeremyr.blog/posts/photos/" title="Photos">
                     <span>Photos</span>
@@ -139,21 +137,33 @@
     </nav>
 </header>
 <main class="main"> 
-<header class="page-header"><div class="breadcrumbs"><a href="https://jeremyr.blog/">Home</a>&nbsp;»&nbsp;<a href="https://jeremyr.blog/posts/">Posts</a></div>
+<header class="page-header"><nav class="breadcrumbs" role="navigation" aria-label="Breadcrumb">
+            <a href="/">Home</a>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+            <a href="/posts/">Posts</a>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+        <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+</nav>
   <h1>
     Jazz Stories
   </h1>
 </header>
-<div class="post-content"><p>Stories about jazz concerts I&rsquo;ve attended.</p>
+<div class="post-content md-content"><p>Stories about jazz concerts I&rsquo;ve attended.</p>
 
 
 </div>
 
 <article class="post-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/DavidSanchezJeremyAudrey.jpg" alt="After the show, with David Sanchez">
+<figure class="entry-cover">
+        <img loading="eager" fetchpriority="high" decoding="async" src="https://jeremyr.blog/DavidSanchezJeremyAudrey.jpg" alt="After the show, with David Sanchez">
 </figure>
   <header class="entry-header">
-    <h2>David Sánchez, Bach Dynamite
+    <h2 class="entry-hint-parent">David Sánchez, Bach Dynamite
     </h2>
   </header>
   <div class="entry-content">
@@ -161,15 +171,18 @@
 We started our Sunday adventure on the fabulous deck, overlooking the Pacific. The ocean was calm and silver-toned, with occasional slow waves crashing into the shore. Together with our guests – Micah, Glenn and Liz, and Judi and Nick – we had a cornucopia of snacks to enjoy. We were in good spirits.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2025-09-30 12:25:58 -0700 PDT'>September 30, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2025-09-30T12:25:58-07:00'>September 30, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to David Sánchez, Bach Dynamite" href="https://jeremyr.blog/posts/jazz/2025-09-davidsanchez/"></a>
 </article>
 
 <article class="post-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/TheWho.png" alt="Pete Townsend windmill">
+<figure class="entry-cover">
+        <img loading="lazy" decoding="async" src="https://jeremyr.blog/TheWho.png" alt="Pete Townsend windmill">
 </figure>
   <header class="entry-header">
-    <h2>The Who
+    <h2 class="entry-hint-parent">The Who
     </h2>
   </header>
   <div class="entry-content">
@@ -177,30 +190,36 @@ We started our Sunday adventure on the fabulous deck, overlooking the Pacific. T
 The answer was “yes!” The band covered their hits from the early 1960s through the 1980s and overall they sounded great. In their classic years, the Who were the sound of youth, full of unbridled energy and raw emotions. It was inspiring to see two 80-something rock legends play with much of that energy for a full two hour set.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2025-09-22 15:20:35 -0700 PDT'>September 22, 2025</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2025-09-22T15:20:35-07:00'>September 22, 2025</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to The Who" href="https://jeremyr.blog/posts/jazz/2025-09-thewho/"></a>
 </article>
 
 <article class="post-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/25SanJoseJazzCover.jpg" alt="Mohini Dey plays an incendiary set at the California Theater">
+<figure class="entry-cover">
+        <img loading="lazy" decoding="async" src="https://jeremyr.blog/25SanJoseJazzCover.jpg" alt="Mohini Dey plays an incendiary set at the California Theater">
 </figure>
   <header class="entry-header">
-    <h2>2025 San Jose Jazz Festival
+    <h2 class="entry-hint-parent">2025 San Jose Jazz Festival
     </h2>
   </header>
   <div class="entry-content">
     <p>On a beautiful sunny Sunday, I had the pleasure of taking Kayla and Micah to the San Jose Jazz Festival. The festival is held over three days in downtown San Jose. There are three main outdoor stages in the plaza, and many nearby indoor stages. We arrived around 1:30 pm and set ourselves up on the lawn with a good view of the main stage but plenty of shade.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2025-08-15 20:30:41 -0700 PDT'>August 15, 2025</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2025-08-15T20:30:41-07:00'>August 15, 2025</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to 2025 San Jose Jazz Festival" href="https://jeremyr.blog/posts/jazz/2025-08-sanjosejazz/"></a>
 </article>
 
 <article class="post-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/Anat2025.jpg" alt="Anat and Marcello on stage at Dinkelspiel">
+<figure class="entry-cover">
+        <img loading="lazy" decoding="async" src="https://jeremyr.blog/Anat2025.jpg" alt="Anat and Marcello on stage at Dinkelspiel">
 </figure>
   <header class="entry-header">
-    <h2>Anat Cohen &amp; Marcello Gonçalves
+    <h2 class="entry-hint-parent">Anat Cohen &amp; Marcello Gonçalves
     </h2>
   </header>
   <div class="entry-content">
@@ -208,15 +227,18 @@ The answer was “yes!” The band covered their hits from the early 1960s throu
 Anat plays very lyrically, with a full range of emotion. Marcello played the role of the orchestra, conjuring bass, rhythm, and percussion from his guitar. They played music in a range of styles, closing with a spirited version of Leonard Bernstein’s song America, from West Side Story.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2025-07-21 21:40:18 -0700 PDT'>July 21, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
-  <a class="entry-link" aria-label="post link to Anat Cohen & Marcello Gonçalves" href="https://jeremyr.blog/posts/jazz/2025-07-anatmarcello/"></a>
+  <footer class="entry-footer">
+
+<span title='2025-07-21T21:40:18-07:00'>July 21, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
+  <a class="entry-link" aria-label="post link to Anat Cohen &amp; Marcello Gonçalves" href="https://jeremyr.blog/posts/jazz/2025-07-anatmarcello/"></a>
 </article>
 
 <article class="post-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/IstanbulCover.jpg" alt="The Istanbul International Jazz Festival">
+<figure class="entry-cover">
+        <img loading="lazy" decoding="async" src="https://jeremyr.blog/IstanbulCover.jpg" alt="The Istanbul International Jazz Festival">
 </figure>
   <header class="entry-header">
-    <h2>Jazz in Istanbul
+    <h2 class="entry-hint-parent">Jazz in Istanbul
     </h2>
   </header>
   <div class="entry-content">
@@ -224,7 +246,9 @@ Anat plays very lyrically, with a full range of emotion. Marcello played the rol
 1. Bulut Gülen Quartet, Nardis Jazz Club We were staying in an apartment next to Galata Tower, and just around the corner was the premier jazz club in Istanbul. Nardis is a compact club with an exposed brick wall and everything else painted black. We found it very welcoming.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2025-07-10 06:38:45 -0700 PDT'>July 10, 2025</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2025-07-10T06:38:45-07:00'>July 10, 2025</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Jazz in Istanbul" href="https://jeremyr.blog/posts/jazz/2025-07-istanbuljazz/"></a>
 </article>
 <footer class="page-footer">
@@ -239,39 +263,61 @@ Anat plays very lyrically, with a full range of emotion. Marcello played the rol
     </main>
     
 <footer class="footer">
-    <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span>
+        <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span> · 
+
+    
+    
     <span>
         Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
         <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
     </span>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
     </svg>
 </a>
 
 <script>
-    let menu = document.getElementById('menu')
+    let menu = document.getElementById('menu');
     if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
         }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -282,25 +328,31 @@ Anat plays very lyrically, with a full range of emotion. Marcello played the rol
 
 </script>
 <script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>
     document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
             localStorage.setItem("pref-theme", 'light');
         } else {
-            document.body.classList.add('dark');
+            html.dataset.theme = 'dark';
             localStorage.setItem("pref-theme", 'dark');
         }
     })

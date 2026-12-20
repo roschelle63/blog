@@ -9,40 +9,39 @@
       <url>https://jeremyr.blog/</url>
       <link>https://jeremyr.blog/</link>
     </image>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 19 Nov 2023 18:33:38 -0500</lastBuildDate><atom:link href="https://jeremyr.blog/tags/beth/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 19 Nov 2023 18:33:38 -0500</lastBuildDate>
+    <atom:link href="https://jeremyr.blog/tags/beth/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Romeo and Juliet Opera</title>
       <link>https://jeremyr.blog/posts/jazz/2023-11-romeoandjuliet/</link>
       <pubDate>Sun, 19 Nov 2023 18:33:38 -0500</pubDate>
-      
       <guid>https://jeremyr.blog/posts/jazz/2023-11-romeoandjuliet/</guid>
       <description>&lt;p&gt;We had a wonderful time among the Capulet and Montague families at the Kennedy Center. After the hopeful first half, Audrey wisely noted &amp;ldquo;This isn&amp;rsquo;t going to end well.&amp;rdquo; The closing scene was the best part of the opera, even if the lovers will only be together in the afterlife. The Kennedy Center is a great place to see an opera.&lt;/p&gt;
 &lt;h2 id=&#34;details&#34;&gt;Details&lt;/h2&gt;
 &lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th&gt;&lt;/th&gt;
-          &lt;th&gt;&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td&gt;Location:&lt;/td&gt;
-          &lt;td&gt;Kennedy Center, Washington DC&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;Date:&lt;/td&gt;
-          &lt;td&gt;November 18, 2023&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;Attending:&lt;/td&gt;
-          &lt;td&gt;Jeremy, Audrey, Eddie, Beth&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;&lt;/th&gt;
+					&lt;th&gt;&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;Location:&lt;/td&gt;
+					&lt;td&gt;Kennedy Center, Washington DC&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;Date:&lt;/td&gt;
+					&lt;td&gt;November 18, 2023&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;Attending:&lt;/td&gt;
+					&lt;td&gt;Jeremy, Audrey, Eddie, Beth&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;</description>
     </item>
-    
   </channel>
 </rss>

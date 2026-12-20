@@ -1,8 +1,7 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto">
+<html lang="en" dir="auto" data-theme="dark">
 
-<head>
-	<meta name="generator" content="Hugo 0.152.2"><meta charset="utf-8">
+<head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
@@ -11,7 +10,7 @@
 <meta name="description" content="Jeremy Roschelle&#39;s personal blog">
 <meta name="author" content="Jeremy Roschelle">
 <link rel="canonical" href="https://jeremyr.blog/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.dce1ed02d8251399ef90c3f38174c4ea19420a05ff92fe05ab06df3a09557586.css" integrity="sha256-3OHtAtglE5nvkMPzgXTE6hlCCgX/kv4FqwbfOglVdYY=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.cedfc21f0da9bee4b2b17b26b9f0ecc1d9a60dca11230aed6f2e69f964c4a555.css" integrity="sha256-zt/CHw2pvuSysXsmufDswdmmDcoRIwrtby5p&#43;WTEpVU=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://jeremyr.blog/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://jeremyr.blog/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://jeremyr.blog/favicon-32x32.png">
@@ -19,8 +18,8 @@
 <link rel="mask-icon" href="https://jeremyr.blog/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/index.xml">
-<link rel="alternate" type="application/json" href="https://jeremyr.blog/index.json">
+<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/index.xml" title="rss">
+<link rel="alternate" type="application/json" href="https://jeremyr.blog/index.json" title="json">
 <link rel="alternate" hreflang="en" href="https://jeremyr.blog/">
 <noscript>
     <style>
@@ -30,16 +29,24 @@
         }
 
     </style>
-</noscript><meta property="og:title" content="Jeremy Roschelle" />
-<meta property="og:description" content="Jeremy Roschelle&#39;s personal blog" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jeremyr.blog/" /><meta property="og:image" content="https://jeremyr.blog/"/>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "light") {
+        document.querySelector("html").dataset.theme = 'light';
+    }
 
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jeremyr.blog/"/>
+</script><meta property="og:url" content="https://jeremyr.blog/">
+  <meta property="og:site_name" content="Jeremy Roschelle">
+  <meta property="og:title" content="Jeremy Roschelle">
+  <meta property="og:description" content="Jeremy Roschelle&#39;s personal blog">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="website">
+      <meta property="og:image" content="https://jeremyr.blog/">
 
-<meta name="twitter:title" content="Jeremy Roschelle"/>
-<meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog"/>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://jeremyr.blog/">
+  <meta name="twitter:title" content="Jeremy Roschelle">
+  <meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog">
 
 <script type="application/ld+json">
 {
@@ -48,34 +55,27 @@
   "name": "Jeremy Roschelle",
   "url": "https://jeremyr.blog/",
   "description": "Jeremy Roschelle's personal blog",
-  "thumbnailUrl": "https://jeremyr.blog/favicon.ico",
+  "logo": "https://jeremyr.blog/favicon.ico",
   "sameAs": [
       "https://www.linkedin.com/in/jeremy-roschelle/", "https://scholar.google.com/citations?user=TM4HIv4AAAAJ\u0026hl=en", "index.xml"
   ]
 }
 </script>
+	<meta name="generator" content="Hugo 0.172.4">
 </head>
-
-<body class="list dark" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
+<body class="list" id="top">
+    <header class="header">
+    <nav class="header-nav">
         <div class="logo">
             <a href="https://jeremyr.blog/" accesskey="h" title="Jeremy Roschelle (Alt + H)">Jeremy Roschelle</a>
             <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <circle cx="12" cy="12" r="5"></circle>
@@ -89,11 +89,9 @@
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
-                <ul class="lang-switch"><li>|</li>
-                </ul>
             </div>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu">
             <li>
                 <a href="https://jeremyr.blog/posts/photos/" title="Photos">
                     <span>Photos</span>
@@ -135,10 +133,11 @@
 <main class="main"> 
 
 <article class="post-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/DavidSanchezJeremyAudrey.jpg" alt="After the show, with David Sanchez">
+<figure class="entry-cover">
+        <img loading="eager" fetchpriority="high" decoding="async" src="https://jeremyr.blog/DavidSanchezJeremyAudrey.jpg" alt="After the show, with David Sanchez">
 </figure>
   <header class="entry-header">
-    <h2>David Sánchez, Bach Dynamite
+    <h2 class="entry-hint-parent">David Sánchez, Bach Dynamite
     </h2>
   </header>
   <div class="entry-content">
@@ -146,18 +145,23 @@
 We started our Sunday adventure on the fabulous deck, overlooking the Pacific. The ocean was calm and silver-toned, with occasional slow waves crashing into the shore. Together with our guests – Micah, Glenn and Liz, and Judi and Nick – we had a cornucopia of snacks to enjoy. We were in good spirits.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2025-09-30 12:25:58 -0700 PDT'>September 30, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2025-09-30T12:25:58-07:00'>September 30, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to David Sánchez, Bach Dynamite" href="https://jeremyr.blog/posts/jazz/2025-09-davidsanchez/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover_hu_5298c6a33a5a801c.jpg 360w ,https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover_hu_9a7f923e1f70c218.jpg 480w ,https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover_hu_f90ec2f53f82a9a2.jpg 720w ,https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover_hu_f864886f1aefb673.jpg 1080w ,https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover.jpg 1200w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover.jpg" alt="Ollie chases a ball at the beach." 
-            width="1200" height="630">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover_hu_5ca83c118e6c575c.jpg 360w,https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover_hu_37c0c2541383a2e5.jpg 480w,https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover_hu_e9b3d354f4f42909.jpg 720w,https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover_hu_feda41c2e6bb5e02.jpg 1080w,https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover.jpg 1200w'
+                src="https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="1200" height="630"
+                alt="Ollie chases a ball at the beach.">
 </figure>
   <header class="entry-header">
-    <h2>Ollie&#39;s Rules of the Beach
+    <h2 class="entry-hint-parent">Ollie&#39;s Rules of the Beach
     </h2>
   </header>
   <div class="entry-content">
@@ -165,15 +169,18 @@ We started our Sunday adventure on the fabulous deck, overlooking the Pacific. T
 Rule #2: The Purpose is to Play Ball A beach is the best place to run after a ball. Ignore other dogs. The only thing that matters is getting your person to throw a ball. If no ball is available, get them to throw a stick.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2025-09-24 06:23:15 -0700 PDT'>September 24, 2025</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2025-09-24T06:23:15-07:00'>September 24, 2025</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Ollie&#39;s Rules of the Beach" href="https://jeremyr.blog/posts/photos/2025-09-olliebeach/"></a>
 </article>
 
 <article class="post-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/TheWho.png" alt="Pete Townsend windmill">
+<figure class="entry-cover">
+        <img loading="lazy" decoding="async" src="https://jeremyr.blog/TheWho.png" alt="Pete Townsend windmill">
 </figure>
   <header class="entry-header">
-    <h2>The Who
+    <h2 class="entry-hint-parent">The Who
     </h2>
   </header>
   <div class="entry-content">
@@ -181,33 +188,41 @@ Rule #2: The Purpose is to Play Ball A beach is the best place to run after a ba
 The answer was “yes!” The band covered their hits from the early 1960s through the 1980s and overall they sounded great. In their classic years, the Who were the sound of youth, full of unbridled energy and raw emotions. It was inspiring to see two 80-something rock legends play with much of that energy for a full two hour set.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2025-09-22 15:20:35 -0700 PDT'>September 22, 2025</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2025-09-22T15:20:35-07:00'>September 22, 2025</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to The Who" href="https://jeremyr.blog/posts/jazz/2025-09-thewho/"></a>
 </article>
 
 <article class="post-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/25SanJoseJazzCover.jpg" alt="Mohini Dey plays an incendiary set at the California Theater">
+<figure class="entry-cover">
+        <img loading="lazy" decoding="async" src="https://jeremyr.blog/25SanJoseJazzCover.jpg" alt="Mohini Dey plays an incendiary set at the California Theater">
 </figure>
   <header class="entry-header">
-    <h2>2025 San Jose Jazz Festival
+    <h2 class="entry-hint-parent">2025 San Jose Jazz Festival
     </h2>
   </header>
   <div class="entry-content">
     <p>On a beautiful sunny Sunday, I had the pleasure of taking Kayla and Micah to the San Jose Jazz Festival. The festival is held over three days in downtown San Jose. There are three main outdoor stages in the plaza, and many nearby indoor stages. We arrived around 1:30 pm and set ourselves up on the lawn with a good view of the main stage but plenty of shade.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2025-08-15 20:30:41 -0700 PDT'>August 15, 2025</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2025-08-15T20:30:41-07:00'>August 15, 2025</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to 2025 San Jose Jazz Festival" href="https://jeremyr.blog/posts/jazz/2025-08-sanjosejazz/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover_hu_3ce02f1459b30ca7.jpg 360w ,https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover_hu_185c6d8d5c536eae.jpg 480w ,https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover_hu_ee8d99ca89348931.jpg 720w ,https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover_hu_65770e0bcac32d1d.jpg 1080w ,https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover.jpg 1200w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover.jpg" alt="" 
-            width="1200" height="630">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover_hu_b16dd3bc97374c44.jpg 360w,https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover_hu_6e8aa3c29f0cb763.jpg 480w,https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover_hu_6885142a59e08d6a.jpg 720w,https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover_hu_ddb9c8bcad545e68.jpg 1080w,https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover.jpg 1200w'
+                src="https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="1200" height="630"
+                alt="">
 </figure>
   <header class="entry-header">
-    <h2>Kayla&#39;s View
+    <h2 class="entry-hint-parent">Kayla&#39;s View
     </h2>
   </header>
   <div class="entry-content">
@@ -215,7 +230,9 @@ The answer was “yes!” The band covered their hits from the early 1960s throu
 After a short climb, we reached the top and could see both the San Francisco Bay and the Ocean. Over the Bay, you can see Mt Diablo in the background; it was a clear day. The ocean had a cooling layer of fog, and thus our hike was 10 degrees cooler than the temperature at our house. We hiked the Ancient Oaks trail, a shady path with gnarled trees.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2025-08-10 07:50:51 -0700 PDT'>August 10, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2025-08-10T07:50:51-07:00'>August 10, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Kayla&#39;s View" href="https://jeremyr.blog/posts/photos/2025-08-kaylarussian/"></a>
 </article>
 <footer class="page-footer">
@@ -230,39 +247,61 @@ After a short climb, we reached the top and could see both the San Francisco Bay
     </main>
     
 <footer class="footer">
-    <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span>
+        <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span> · 
+
+    
+    
     <span>
         Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
         <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
     </span>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
     </svg>
 </a>
 
 <script>
-    let menu = document.getElementById('menu')
+    let menu = document.getElementById('menu');
     if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
         }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -273,25 +312,31 @@ After a short climb, we reached the top and could see both the San Francisco Bay
 
 </script>
 <script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>
     document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
             localStorage.setItem("pref-theme", 'light');
         } else {
-            document.body.classList.add('dark');
+            html.dataset.theme = 'dark';
             localStorage.setItem("pref-theme", 'dark');
         }
     })

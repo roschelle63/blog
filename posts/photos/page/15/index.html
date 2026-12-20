@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto">
+<html lang="en" dir="auto" data-theme="dark">
 
 <head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -11,7 +11,7 @@
 Enjoy the albums on this page!">
 <meta name="author" content="Jeremy Roschelle">
 <link rel="canonical" href="https://jeremyr.blog/posts/photos/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.dce1ed02d8251399ef90c3f38174c4ea19420a05ff92fe05ab06df3a09557586.css" integrity="sha256-3OHtAtglE5nvkMPzgXTE6hlCCgX/kv4FqwbfOglVdYY=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.cedfc21f0da9bee4b2b17b26b9f0ecc1d9a60dca11230aed6f2e69f964c4a555.css" integrity="sha256-zt/CHw2pvuSysXsmufDswdmmDcoRIwrtby5p&#43;WTEpVU=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://jeremyr.blog/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://jeremyr.blog/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://jeremyr.blog/favicon-32x32.png">
@@ -19,7 +19,7 @@ Enjoy the albums on this page!">
 <link rel="mask-icon" href="https://jeremyr.blog/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/posts/photos/index.xml">
+<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/posts/photos/index.xml" title="rss">
 <link rel="alternate" hreflang="en" href="https://jeremyr.blog/posts/photos/">
 <noscript>
     <style>
@@ -29,16 +29,24 @@ Enjoy the albums on this page!">
         }
 
     </style>
-</noscript><meta property="og:title" content="Photography" />
-<meta property="og:description" content="Jeremy Roschelle&#39;s personal blog" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jeremyr.blog/posts/photos/" /><meta property="og:image" content="https://jeremyr.blog/"/>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "light") {
+        document.querySelector("html").dataset.theme = 'light';
+    }
 
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jeremyr.blog/"/>
+</script><meta property="og:url" content="https://jeremyr.blog/posts/photos/">
+  <meta property="og:site_name" content="Jeremy Roschelle">
+  <meta property="og:title" content="Photography">
+  <meta property="og:description" content="Photography is one of my favorite hobbies. I use Fujifilm cameras, currently a X-T5. Enjoy the albums on this page!">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="website">
+      <meta property="og:image" content="https://jeremyr.blog/">
 
-<meta name="twitter:title" content="Photography"/>
-<meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog"/>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://jeremyr.blog/">
+  <meta name="twitter:title" content="Photography">
+  <meta name="twitter:description" content="Photography is one of my favorite hobbies. I use Fujifilm cameras, currently a X-T5. Enjoy the albums on this page!">
 
 
 <script type="application/ld+json">
@@ -62,27 +70,19 @@ Enjoy the albums on this page!">
 }
 </script>
 </head>
-
-<body class="list dark" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
+<body class="list" id="top">
+    <header class="header">
+    <nav class="header-nav">
         <div class="logo">
             <a href="https://jeremyr.blog/" accesskey="h" title="Jeremy Roschelle (Alt + H)">Jeremy Roschelle</a>
             <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <circle cx="12" cy="12" r="5"></circle>
@@ -96,11 +96,9 @@ Enjoy the albums on this page!">
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
-                <ul class="lang-switch"><li>|</li>
-                </ul>
             </div>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu">
             <li>
                 <a href="https://jeremyr.blog/posts/photos/" title="Photos">
                     <span class="active">Photos</span>
@@ -140,12 +138,23 @@ Enjoy the albums on this page!">
     </nav>
 </header>
 <main class="main"> 
-<header class="page-header"><div class="breadcrumbs"><a href="https://jeremyr.blog/">Home</a>&nbsp;»&nbsp;<a href="https://jeremyr.blog/posts/">Posts</a></div>
+<header class="page-header"><nav class="breadcrumbs" role="navigation" aria-label="Breadcrumb">
+            <a href="/">Home</a>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+            <a href="/posts/">Posts</a>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+        <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+</nav>
   <h1>
     Photography
   </h1>
 </header>
-<div class="post-content"><p>Photography is one of my favorite hobbies. I use Fujifilm cameras, currently a X-T5.
+<div class="post-content md-content"><p>Photography is one of my favorite hobbies. I use Fujifilm cameras, currently a X-T5.
 Enjoy the albums on this page!</p>
 
 
@@ -153,12 +162,15 @@ Enjoy the albums on this page!</p>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/202210-cacoctin/Cover2_hu_f0b6cdc62b070ebc.jpg 360w ,https://jeremyr.blog/posts/photos/202210-cacoctin/Cover2_hu_49377fa1b3411340.jpg 480w ,https://jeremyr.blog/posts/photos/202210-cacoctin/Cover2_hu_37f42d5c56ff36a0.jpg 720w ,https://jeremyr.blog/posts/photos/202210-cacoctin/Cover2_hu_48c513a4c389a123.jpg 1080w ,https://jeremyr.blog/posts/photos/202210-cacoctin/Cover2_hu_9cdb53bc40d610d4.jpg 1500w ,https://jeremyr.blog/posts/photos/202210-cacoctin/Cover2.jpg 2048w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/202210-cacoctin/Cover2.jpg" alt="colorful leaves at Cacoctin Mountain Park" 
-            width="2048" height="1536">
+            <img loading="eager" fetchpriority="high" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/202210-cacoctin/Cover2_hu_4609da2c3a1d3a0a.jpg 360w,https://jeremyr.blog/posts/photos/202210-cacoctin/Cover2_hu_dd0162f7629736ec.jpg 480w,https://jeremyr.blog/posts/photos/202210-cacoctin/Cover2_hu_dc91771734e6231f.jpg 720w,https://jeremyr.blog/posts/photos/202210-cacoctin/Cover2_hu_afa44ee1087c828b.jpg 1080w,https://jeremyr.blog/posts/photos/202210-cacoctin/Cover2_hu_99834134338a018e.jpg 1500w,https://jeremyr.blog/posts/photos/202210-cacoctin/Cover2.jpg 2048w'
+                src="https://jeremyr.blog/posts/photos/202210-cacoctin/Cover2.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2048" height="1536"
+                alt="colorful leaves at Cacoctin Mountain Park">
 </figure>
   <header class="entry-header">
-    <h2>Autumn Leaves @ Cacoctin Mountain
+    <h2 class="entry-hint-parent">Autumn Leaves @ Cacoctin Mountain
     </h2>
   </header>
   <div class="entry-content">
@@ -166,18 +178,23 @@ Enjoy the albums on this page!</p>
 A little over an hour of driving brought us to the beginning of our hike. The sky was a bit gray and the temperatures in the 60s. Ollie was especially excited and pulling hard on his leash. After a mile of downhill, we had a mile of steep uphill, on a trail of granite stones covered in leaves.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2022-10-23 21:28:15 -0400 -0400'>October 23, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2022-10-23T21:28:15-04:00'>October 23, 2022</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Autumn Leaves @ Cacoctin Mountain" href="https://jeremyr.blog/posts/photos/202210-cacoctin/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/202210-annapolis/AnnapolisCover_hu_436b1d2974b36327.jpg 360w ,https://jeremyr.blog/posts/photos/202210-annapolis/AnnapolisCover_hu_5e566b1a856f3e1c.jpg 480w ,https://jeremyr.blog/posts/photos/202210-annapolis/AnnapolisCover_hu_1e2ff446edebe352.jpg 720w ,https://jeremyr.blog/posts/photos/202210-annapolis/AnnapolisCover_hu_465ae4a00a0d144c.jpg 1080w ,https://jeremyr.blog/posts/photos/202210-annapolis/AnnapolisCover_hu_dda953eae78452ed.jpg 1500w ,https://jeremyr.blog/posts/photos/202210-annapolis/AnnapolisCover.jpg 2048w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/202210-annapolis/AnnapolisCover.jpg" alt="three colorful old houses in Annapolis" 
-            width="2048" height="1638">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/202210-annapolis/AnnapolisCover_hu_97dc74c0f8fbd7a9.jpg 360w,https://jeremyr.blog/posts/photos/202210-annapolis/AnnapolisCover_hu_f9bb9d6a2b1a80a.jpg 480w,https://jeremyr.blog/posts/photos/202210-annapolis/AnnapolisCover_hu_bebb61261a9264f8.jpg 720w,https://jeremyr.blog/posts/photos/202210-annapolis/AnnapolisCover_hu_7630ad2df995f7df.jpg 1080w,https://jeremyr.blog/posts/photos/202210-annapolis/AnnapolisCover_hu_8e8bbc39150c678d.jpg 1500w,https://jeremyr.blog/posts/photos/202210-annapolis/AnnapolisCover.jpg 2048w'
+                src="https://jeremyr.blog/posts/photos/202210-annapolis/AnnapolisCover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2048" height="1638"
+                alt="three colorful old houses in Annapolis">
 </figure>
   <header class="entry-header">
-    <h2>Annapolis on a Fall Day
+    <h2 class="entry-hint-parent">Annapolis on a Fall Day
     </h2>
   </header>
   <div class="entry-content">
@@ -185,18 +202,23 @@ A little over an hour of driving brought us to the beginning of our hike. The sk
 Annapolis has a great collection of colonial architecture from different eras. At the visitor center we picked up a walking tour guide. The visitor center was on such a colorful street!
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2022-10-16 16:48:15 -0400 -0400'>October 16, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2022-10-16T16:48:15-04:00'>October 16, 2022</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Annapolis on a Fall Day" href="https://jeremyr.blog/posts/photos/202210-annapolis/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/202210-greatfalls/images/cover_hu_becf597ed761f988.jpg 360w ,https://jeremyr.blog/posts/photos/202210-greatfalls/images/cover_hu_db4d0ac603eb768b.jpg 480w ,https://jeremyr.blog/posts/photos/202210-greatfalls/images/cover_hu_9c70e3b57737bc34.jpg 720w ,https://jeremyr.blog/posts/photos/202210-greatfalls/images/cover_hu_b1aa1d4fc69f8ca.jpg 1080w ,https://jeremyr.blog/posts/photos/202210-greatfalls/images/cover_hu_1d616b4cb646b95f.jpg 1500w ,https://jeremyr.blog/posts/photos/202210-greatfalls/images/cover.jpg 2048w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/202210-greatfalls/images/cover.jpg" alt="Overview of Great Falls" 
-            width="2048" height="1365">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/202210-greatfalls/images/cover_hu_58704e5ed7e416cd.jpg 360w,https://jeremyr.blog/posts/photos/202210-greatfalls/images/cover_hu_3a80caead1ccf794.jpg 480w,https://jeremyr.blog/posts/photos/202210-greatfalls/images/cover_hu_81cff2052fd180e1.jpg 720w,https://jeremyr.blog/posts/photos/202210-greatfalls/images/cover_hu_1885818604de3cc.jpg 1080w,https://jeremyr.blog/posts/photos/202210-greatfalls/images/cover_hu_cc232a1cc117442d.jpg 1500w,https://jeremyr.blog/posts/photos/202210-greatfalls/images/cover.jpg 2048w'
+                src="https://jeremyr.blog/posts/photos/202210-greatfalls/images/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2048" height="1365"
+                alt="Overview of Great Falls">
 </figure>
   <header class="entry-header">
-    <h2>Great Falls
+    <h2 class="entry-hint-parent">Great Falls
     </h2>
   </header>
   <div class="entry-content">
@@ -204,18 +226,23 @@ Annapolis has a great collection of colonial architecture from different eras. A
 Aside from three easy overlooks, the trails in the park mostly follow the cliff above the river. The dogs liked boulder hopping and climbing around. Heading downstream, the river enters a narrow gorge. I liked upstream better, where an old dam created a very long and even water fall, glistening in the late afternoon sun. We saw a blue heron and Canadian geese.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2022-10-10 20:11:58 -0400 -0400'>October 10, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2022-10-10T20:11:58-04:00'>October 10, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Great Falls" href="https://jeremyr.blog/posts/photos/202210-greatfalls/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/202209-devilspostpile/cover_hu_d6da210413206c14.jpg 360w ,https://jeremyr.blog/posts/photos/202209-devilspostpile/cover_hu_cb3219bec955dfd1.jpg 480w ,https://jeremyr.blog/posts/photos/202209-devilspostpile/cover_hu_eac546202aba8b16.jpg 720w ,https://jeremyr.blog/posts/photos/202209-devilspostpile/cover_hu_3bc7794e83a60829.jpg 1080w ,https://jeremyr.blog/posts/photos/202209-devilspostpile/cover_hu_b06a3a6cfd93c4ba.jpg 1500w ,https://jeremyr.blog/posts/photos/202209-devilspostpile/cover.jpg 2048w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/202209-devilspostpile/cover.jpg" alt="Micah at Rainbow Falls" 
-            width="2048" height="1638">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/202209-devilspostpile/cover_hu_f33b37318c9da1d7.jpg 360w,https://jeremyr.blog/posts/photos/202209-devilspostpile/cover_hu_bf576b76e9de6145.jpg 480w,https://jeremyr.blog/posts/photos/202209-devilspostpile/cover_hu_248b576578257d68.jpg 720w,https://jeremyr.blog/posts/photos/202209-devilspostpile/cover_hu_65138a8a71386e04.jpg 1080w,https://jeremyr.blog/posts/photos/202209-devilspostpile/cover_hu_d9656e2a992eecf8.jpg 1500w,https://jeremyr.blog/posts/photos/202209-devilspostpile/cover.jpg 2048w'
+                src="https://jeremyr.blog/posts/photos/202209-devilspostpile/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2048" height="1638"
+                alt="Micah at Rainbow Falls">
 </figure>
   <header class="entry-header">
-    <h2>Rainbow Falls and Devil&#39;s Postpile
+    <h2 class="entry-hint-parent">Rainbow Falls and Devil&#39;s Postpile
     </h2>
   </header>
   <div class="entry-content">
@@ -223,18 +250,23 @@ Aside from three easy overlooks, the trails in the park mostly follow the cliff 
 Micah and I visited the day before starting our backpacking trip. It was convenient, as there was a shuttle from our campsite to the Monument, including both destinations.
 </p>
   </div>
-  <footer class="entry-footer"><span title='2022-09-06 00:00:00 +0000 UTC'>September 6, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2022-09-06T00:00:00+00:00'>September 6, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Rainbow Falls and Devil&#39;s Postpile" href="https://jeremyr.blog/posts/photos/202209-devilspostpile/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/202209-35yearsago/cover_hu_204ef160922827f5.jpg 360w ,https://jeremyr.blog/posts/photos/202209-35yearsago/cover_hu_8fe20f874e251a53.jpg 480w ,https://jeremyr.blog/posts/photos/202209-35yearsago/cover_hu_bd305f4bd98d02ff.jpg 720w ,https://jeremyr.blog/posts/photos/202209-35yearsago/cover_hu_aadfff8837d35d1f.jpg 1080w ,https://jeremyr.blog/posts/photos/202209-35yearsago/cover_hu_766adf79cf623184.jpg 1500w ,https://jeremyr.blog/posts/photos/202209-35yearsago/cover.jpg 2048w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/202209-35yearsago/cover.jpg" alt="a photo and map of the hike discussed in this blog" 
-            width="2048" height="1365">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/202209-35yearsago/cover_hu_33a84ce2a9e95e65.jpg 360w,https://jeremyr.blog/posts/photos/202209-35yearsago/cover_hu_827419e8f733541.jpg 480w,https://jeremyr.blog/posts/photos/202209-35yearsago/cover_hu_2265366ae48cb37a.jpg 720w,https://jeremyr.blog/posts/photos/202209-35yearsago/cover_hu_c47500a2b585011e.jpg 1080w,https://jeremyr.blog/posts/photos/202209-35yearsago/cover_hu_be24587c14135315.jpg 1500w,https://jeremyr.blog/posts/photos/202209-35yearsago/cover.jpg 2048w'
+                src="https://jeremyr.blog/posts/photos/202209-35yearsago/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2048" height="1365"
+                alt="a photo and map of the hike discussed in this blog">
 </figure>
   <header class="entry-header">
-    <h2>A Lake Ediza Story
+    <h2 class="entry-hint-parent">A Lake Ediza Story
     </h2>
   </header>
   <div class="entry-content">
@@ -242,7 +274,9 @@ Micah and I visited the day before starting our backpacking trip. It was conveni
 The Story of My First Backpacking Trip As a graduate student in about 1987, I was invited on a backpacking trip by my fellow student and experienced trailblazer, Mike Sipusic. It started innocently enough with a hike from the trailhead to a campsite beside Lake Ediza, at the bottom of the red line in the photo.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2022-09-05 00:00:00 +0000 UTC'>September 5, 2022</span>&nbsp;·&nbsp;5 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2022-09-05T00:00:00+00:00'>September 5, 2022</span>&nbsp;·&nbsp;<span>5 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to A Lake Ediza Story" href="https://jeremyr.blog/posts/photos/202209-35yearsago/"></a>
 </article>
 <footer class="page-footer">
@@ -257,39 +291,61 @@ The Story of My First Backpacking Trip As a graduate student in about 1987, I wa
     </main>
     
 <footer class="footer">
-    <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span>
+        <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span> · 
+
+    
+    
     <span>
         Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
         <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
     </span>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
     </svg>
 </a>
 
 <script>
-    let menu = document.getElementById('menu')
+    let menu = document.getElementById('menu');
     if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
         }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -300,25 +356,31 @@ The Story of My First Backpacking Trip As a graduate student in about 1987, I wa
 
 </script>
 <script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>
     document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
             localStorage.setItem("pref-theme", 'light');
         } else {
-            document.body.classList.add('dark');
+            html.dataset.theme = 'dark';
             localStorage.setItem("pref-theme", 'dark');
         }
     })

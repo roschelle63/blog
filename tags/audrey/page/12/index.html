@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto">
+<html lang="en" dir="auto" data-theme="dark">
 
 <head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -10,7 +10,7 @@
 <meta name="description" content="Jeremy Roschelle&#39;s personal blog">
 <meta name="author" content="Jeremy Roschelle">
 <link rel="canonical" href="https://jeremyr.blog/tags/audrey/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.dce1ed02d8251399ef90c3f38174c4ea19420a05ff92fe05ab06df3a09557586.css" integrity="sha256-3OHtAtglE5nvkMPzgXTE6hlCCgX/kv4FqwbfOglVdYY=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.cedfc21f0da9bee4b2b17b26b9f0ecc1d9a60dca11230aed6f2e69f964c4a555.css" integrity="sha256-zt/CHw2pvuSysXsmufDswdmmDcoRIwrtby5p&#43;WTEpVU=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://jeremyr.blog/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://jeremyr.blog/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://jeremyr.blog/favicon-32x32.png">
@@ -18,7 +18,7 @@
 <link rel="mask-icon" href="https://jeremyr.blog/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/tags/audrey/index.xml">
+<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/tags/audrey/index.xml" title="rss">
 <link rel="alternate" hreflang="en" href="https://jeremyr.blog/tags/audrey/">
 <noscript>
     <style>
@@ -28,39 +28,39 @@
         }
 
     </style>
-</noscript><meta property="og:title" content="Audrey" />
-<meta property="og:description" content="Jeremy Roschelle&#39;s personal blog" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jeremyr.blog/tags/audrey/" /><meta property="og:image" content="https://jeremyr.blog/"/>
-
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jeremyr.blog/"/>
-
-<meta name="twitter:title" content="Audrey"/>
-<meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog"/>
-
-</head>
-
-<body class="list dark" id="top">
+</noscript>
 <script>
     if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
+        document.querySelector("html").dataset.theme = 'light';
     }
 
-</script>
+</script><meta property="og:url" content="https://jeremyr.blog/tags/audrey/">
+  <meta property="og:site_name" content="Jeremy Roschelle">
+  <meta property="og:title" content="Audrey">
+  <meta property="og:description" content="Jeremy Roschelle&#39;s personal blog">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="website">
+      <meta property="og:image" content="https://jeremyr.blog/">
 
-<header class="header">
-    <nav class="nav">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://jeremyr.blog/">
+  <meta name="twitter:title" content="Audrey">
+  <meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog">
+
+</head>
+<body class="list" id="top">
+    <header class="header">
+    <nav class="header-nav">
         <div class="logo">
             <a href="https://jeremyr.blog/" accesskey="h" title="Jeremy Roschelle (Alt + H)">Jeremy Roschelle</a>
             <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <circle cx="12" cy="12" r="5"></circle>
@@ -74,11 +74,9 @@
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
-                <ul class="lang-switch"><li>|</li>
-                </ul>
             </div>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu">
             <li>
                 <a href="https://jeremyr.blog/posts/photos/" title="Photos">
                     <span>Photos</span>
@@ -118,32 +116,47 @@
     </nav>
 </header>
 <main class="main"> 
-<header class="page-header"><div class="breadcrumbs"><a href="https://jeremyr.blog/">Home</a>&nbsp;»&nbsp;<a href="https://jeremyr.blog/tags/">Tags</a></div>
+<header class="page-header"><nav class="breadcrumbs" role="navigation" aria-label="Breadcrumb">
+            <a href="/">Home</a>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+            <a href="/tags/">Tags</a>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+        <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+</nav>
   <h1>
     Audrey
   </h1>
 </header>
 
 <article class="post-entry tag-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/Chicks/cover.jpg" alt="The Chicks onstage at Shoreline Ampitheater">
+<figure class="entry-cover">
+        <img loading="eager" fetchpriority="high" decoding="async" src="https://jeremyr.blog/Chicks/cover.jpg" alt="The Chicks onstage at Shoreline Ampitheater">
 </figure>
   <header class="entry-header">
-    <h2>The Chicks at Shoreline
+    <h2 class="entry-hint-parent">The Chicks at Shoreline
     </h2>
   </header>
   <div class="entry-content">
     <p>I pulled out my best western shirt to join Audrey and a sea of pink cowboy hats at the Chicks concert. “With 33 million certified albums sold and sales of 27.9 million albums in the US, the Chicks have become the best-selling female band and best-selling country group in the US.” (per Wikipedia) Audrey knew all the words and was not shy about singing and dancing along to the two hour set.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2022-07-31 08:41:10 -0700 PDT'>July 31, 2022</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2022-07-31T08:41:10-07:00'>July 31, 2022</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to The Chicks at Shoreline" href="https://jeremyr.blog/posts/jazz/the-chicks/"></a>
 </article>
 
 <article class="post-entry tag-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/BachDynamite.jpg" alt="The stage at the Bach Dynamite and Dancing Society">
+<figure class="entry-cover">
+        <img loading="lazy" decoding="async" src="https://jeremyr.blog/BachDynamite.jpg" alt="The stage at the Bach Dynamite and Dancing Society">
 </figure>
   <header class="entry-header">
-    <h2>Tierney Sutton Paris Sessions
+    <h2 class="entry-hint-parent">Tierney Sutton Paris Sessions
     </h2>
   </header>
   <div class="entry-content">
@@ -151,36 +164,46 @@
 To open the show, Tierney sang a song from her “Blue” album, which featured Joni Mitchell songs. She playfully combined the standard “April in Paris” with Joni’s “Free Man in Paris.” Later in the show, Tierney gave a tour-de-force performance of the Dry Cleaner from Des Moines, a Joni Mitchell song with a ton of very fast, very complex lyrics.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2022-06-28 10:59:25 -0700 PDT'>June 28, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2022-06-28T10:59:25-07:00'>June 28, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Tierney Sutton Paris Sessions" href="https://jeremyr.blog/posts/jazz/tierneyparissessions/"></a>
 </article>
 
 <article class="post-entry tag-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/202205-micahcommence/cover_hu_3415c72a7de169bf.jpg 360w ,https://jeremyr.blog/posts/photos/202205-micahcommence/cover_hu_91ecbab3a4b94273.jpg 480w ,https://jeremyr.blog/posts/photos/202205-micahcommence/cover_hu_b50c19802ce98b78.jpg 720w ,https://jeremyr.blog/posts/photos/202205-micahcommence/cover_hu_f6371bbdb1cb20b0.jpg 1080w ,https://jeremyr.blog/posts/photos/202205-micahcommence/cover_hu_af0e16bd9a7bd7e8.jpg 1500w ,https://jeremyr.blog/posts/photos/202205-micahcommence/cover.jpg 3881w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/202205-micahcommence/cover.jpg" alt="Grandma, Grandpaul, Micah & Jacob" 
-            width="3881" height="2877">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/202205-micahcommence/cover_hu_97bef5a01167d546.jpg 360w,https://jeremyr.blog/posts/photos/202205-micahcommence/cover_hu_9345e88b0e26a25.jpg 480w,https://jeremyr.blog/posts/photos/202205-micahcommence/cover_hu_ba9772ebb3cbfdd3.jpg 720w,https://jeremyr.blog/posts/photos/202205-micahcommence/cover_hu_56a03b94d8e010ca.jpg 1080w,https://jeremyr.blog/posts/photos/202205-micahcommence/cover_hu_f6c7f3325c44ea0a.jpg 1500w,https://jeremyr.blog/posts/photos/202205-micahcommence/cover.jpg 3881w'
+                src="https://jeremyr.blog/posts/photos/202205-micahcommence/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="3881" height="2877"
+                alt="Grandma, Grandpaul, Micah &amp; Jacob">
 </figure>
   <header class="entry-header">
-    <h2>Micah&#39;s Delayed Commencement
+    <h2 class="entry-hint-parent">Micah&#39;s Delayed Commencement
     </h2>
   </header>
   <div class="entry-content">
     <p>The Roschelle family happily converged at Morningside Heights to celebrate Micah’s commencement from Columbia University. He actually graduated two years ago, in May 2020. But that was the year of coming home for spring break and never returning to New York to finish senior year. So it was great to finally have a full on celebration two years later. My mother, Alice, has a master’s degree from Columbia, making it a multi-generational roar of the Columbia lion. And, of course, Victoria also graduated from Columbia, a year before Micah. Columbia blue was everywhere as were the big smiles.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2022-05-19 22:18:44 -0400 -0400'>May 19, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2022-05-19T22:18:44-04:00'>May 19, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Micah&#39;s Delayed Commencement" href="https://jeremyr.blog/posts/photos/202205-micahcommence/"></a>
 </article>
 
 <article class="post-entry tag-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover_hu_6d661cc37fada41e.jpg 360w ,https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover_hu_9abf09bc5046520d.jpg 480w ,https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover_hu_6e010d8791a68933.jpg 720w ,https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover_hu_33a8c125612d55da.jpg 1080w ,https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover_hu_dd057e4412cc9221.jpg 1500w ,https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover.jpg 4032w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover.jpg" alt="women hold my choice sign" 
-            width="4032" height="2377">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover_hu_4f0a682e9fe9e9ac.jpg 360w,https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover_hu_be972095e15e6fad.jpg 480w,https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover_hu_c5518039855678ba.jpg 720w,https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover_hu_7acb00dce1836996.jpg 1080w,https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover_hu_727f082e70a0ddd4.jpg 1500w,https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover.jpg 4032w'
+                src="https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="4032" height="2377"
+                alt="women hold my choice sign">
 </figure>
   <header class="entry-header">
-    <h2>Womens March
+    <h2 class="entry-hint-parent">Womens March
     </h2>
   </header>
   <div class="entry-content">
@@ -188,18 +211,23 @@ To open the show, Tierney sang a song from her “Blue” album, which featured 
 The weather was misty, but warm, so we didn’t mind getting wet. The rally started on a lawn just below the Washington Monument. The featured speaker was California congresswoman Barbara Lee. After lots of speeches, it was time to march!
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2022-05-14 21:24:17 -0400 -0400'>May 14, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2022-05-14T21:24:17-04:00'>May 14, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Womens March" href="https://jeremyr.blog/posts/photos/202205-womensmarch/"></a>
 </article>
 
 <article class="post-entry tag-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/jazz/202204-danilo/cover_hu_c2b0e03a0f22145a.jpg 360w ,https://jeremyr.blog/posts/jazz/202204-danilo/cover_hu_1e21fbfec9fd9dad.jpg 480w ,https://jeremyr.blog/posts/jazz/202204-danilo/cover_hu_f0862e3acefcd5c7.jpg 720w ,https://jeremyr.blog/posts/jazz/202204-danilo/cover_hu_79b9cd5bfcf4c9e5.jpg 1080w ,https://jeremyr.blog/posts/jazz/202204-danilo/cover_hu_3287df1d78cf67e0.jpg 1500w ,https://jeremyr.blog/posts/jazz/202204-danilo/cover.jpg 3507w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/jazz/202204-danilo/cover.jpg" alt="the stage is set for the performance by Danilo Peréz" 
-            width="3507" height="2175">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/jazz/202204-danilo/cover_hu_2956fa41d995e5dd.jpg 360w,https://jeremyr.blog/posts/jazz/202204-danilo/cover_hu_72413f702fb43ebd.jpg 480w,https://jeremyr.blog/posts/jazz/202204-danilo/cover_hu_b93a9760ee49e563.jpg 720w,https://jeremyr.blog/posts/jazz/202204-danilo/cover_hu_d8ea7672e87b4408.jpg 1080w,https://jeremyr.blog/posts/jazz/202204-danilo/cover_hu_ac06cf42d3a1ecec.jpg 1500w,https://jeremyr.blog/posts/jazz/202204-danilo/cover.jpg 3507w'
+                src="https://jeremyr.blog/posts/jazz/202204-danilo/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="3507" height="2175"
+                alt="the stage is set for the performance by Danilo Peréz">
 </figure>
   <header class="entry-header">
-    <h2>Danilo Peréz
+    <h2 class="entry-hint-parent">Danilo Peréz
     </h2>
   </header>
   <div class="entry-content">
@@ -207,7 +235,9 @@ The weather was misty, but warm, so we didn’t mind getting wet. The rally star
 The setting could not be more beautiful. The 6th and I Synagogue is a historic building in downtown Washington DC, and its a Sephardic-style building. Rather than a long vault ending in an alter, the building is basically square, with a dome above four huge arches. The dome is pained a lovely sky blue. And the colors throughout the space are warm and inviting. I had been looking for an opportunity to show Audrey the space and it was a special bonus that Sarah was visiting us.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2022-05-01 11:15:18 -0400 -0400'>May 1, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2022-05-01T11:15:18-04:00'>May 1, 2022</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Danilo Peréz" href="https://jeremyr.blog/posts/jazz/202204-danilo/"></a>
 </article>
 <footer class="page-footer">
@@ -222,39 +252,61 @@ The setting could not be more beautiful. The 6th and I Synagogue is a historic b
     </main>
     
 <footer class="footer">
-    <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span>
+        <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span> · 
+
+    
+    
     <span>
         Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
         <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
     </span>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
     </svg>
 </a>
 
 <script>
-    let menu = document.getElementById('menu')
+    let menu = document.getElementById('menu');
     if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
         }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -265,25 +317,31 @@ The setting could not be more beautiful. The 6th and I Synagogue is a historic b
 
 </script>
 <script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>
     document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
             localStorage.setItem("pref-theme", 'light');
         } else {
-            document.body.classList.add('dark');
+            html.dataset.theme = 'dark';
             localStorage.setItem("pref-theme", 'dark');
         }
     })

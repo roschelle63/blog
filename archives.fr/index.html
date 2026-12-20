@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto">
+<html lang="en" dir="auto" data-theme="dark">
 
 <head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -10,7 +10,7 @@
 <meta name="description" content="archives">
 <meta name="author" content="Jeremy Roschelle">
 <link rel="canonical" href="https://jeremyr.blog/archives.fr/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.dce1ed02d8251399ef90c3f38174c4ea19420a05ff92fe05ab06df3a09557586.css" integrity="sha256-3OHtAtglE5nvkMPzgXTE6hlCCgX/kv4FqwbfOglVdYY=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.cedfc21f0da9bee4b2b17b26b9f0ecc1d9a60dca11230aed6f2e69f964c4a555.css" integrity="sha256-zt/CHw2pvuSysXsmufDswdmmDcoRIwrtby5p&#43;WTEpVU=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://jeremyr.blog/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://jeremyr.blog/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://jeremyr.blog/favicon-32x32.png">
@@ -27,18 +27,24 @@
         }
 
     </style>
-</noscript><meta property="og:title" content="Archive" />
-<meta property="og:description" content="archives" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://jeremyr.blog/archives.fr/" /><meta property="og:image" content="https://jeremyr.blog/"/><meta property="article:section" content="" />
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "light") {
+        document.querySelector("html").dataset.theme = 'light';
+    }
 
+</script><meta property="og:url" content="https://jeremyr.blog/archives.fr/">
+  <meta property="og:site_name" content="Jeremy Roschelle">
+  <meta property="og:title" content="Archive">
+  <meta property="og:description" content="archives">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+      <meta property="og:image" content="https://jeremyr.blog/">
 
-
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jeremyr.blog/"/>
-
-<meta name="twitter:title" content="Archive"/>
-<meta name="twitter:description" content="archives"/>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://jeremyr.blog/">
+  <meta name="twitter:title" content="Archive">
+  <meta name="twitter:description" content="archives">
 
 
 <script type="application/ld+json">
@@ -68,7 +74,7 @@
   "articleBody": "",
   "wordCount" : "0",
   "inLanguage": "en",
-  "datePublished": "0001-01-01T00:00:00Z",
+  "image": "https://jeremyr.blog/","datePublished": "0001-01-01T00:00:00Z",
   "dateModified": "0001-01-01T00:00:00Z",
   "author":{
     "@type": "Person",
@@ -89,27 +95,19 @@
 }
 </script>
 </head>
-
-<body class="list dark" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
+<body class="list" id="top">
+    <header class="header">
+    <nav class="header-nav">
         <div class="logo">
             <a href="https://jeremyr.blog/" accesskey="h" title="Jeremy Roschelle (Alt + H)">Jeremy Roschelle</a>
             <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <circle cx="12" cy="12" r="5"></circle>
@@ -123,11 +121,9 @@
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
-                <ul class="lang-switch"><li>|</li>
-                </ul>
             </div>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu">
             <li>
                 <a href="https://jeremyr.blog/posts/photos/" title="Photos">
                     <span>Photos</span>
@@ -169,1391 +165,1931 @@
 <main class="main">
 
 <header class="page-header">
-  <h1>Archive</h1>
+  <h1>
+    Archive
+  </h1>
 </header>
 <div class="archive-year">
-  <h2 class="archive-year-header">2026<sup class="archive-count">&nbsp;&nbsp;28</sup>
+  <h2 class="archive-year-header" id="2026">
+    <a class="archive-header-link" href="#2026">2026</a>
+    <sup class="archive-count">&nbsp;28</sup>
   </h2>
   <div class="archive-month">
-    <h3 class="archive-month-header">November<sup class="archive-count">&nbsp;&nbsp;2</sup></h3>
+    <h3 class="archive-month-header" id="2026-November">
+      <a class="archive-header-link" href="#2026-November">November</a>
+      <sup class="archive-count">&nbsp;2</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Big Winter Waves
+        <h3 class="archive-entry-title entry-hint-parent">Big Winter Waves
         </h3>
-        <div class="archive-meta"><span title='2026-11-24 07:04:47 -0800 PST'>November 24, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-11-24T07:04:47-08:00'>November 24, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Big Winter Waves" href="https://jeremyr.blog/posts/photos/2026-11-bigwaves/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Murals in Denver&rsquo;s RiNo Distrct
+        <h3 class="archive-entry-title entry-hint-parent">Murals in Denver&rsquo;s RiNo Distrct
         </h3>
-        <div class="archive-meta"><span title='2026-11-14 10:01:57 -0800 PST'>November 14, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-11-14T10:01:57-08:00'>November 14, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Murals in Denver&#39;s RiNo Distrct" href="https://jeremyr.blog/posts/photos/2026-11-rino/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">October<sup class="archive-count">&nbsp;&nbsp;4</sup></h3>
+    <h3 class="archive-month-header" id="2026-October">
+      <a class="archive-header-link" href="#2026-October">October</a>
+      <sup class="archive-count">&nbsp;4</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Our Adventures in Morocco (2 of 2)
+        <h3 class="archive-entry-title entry-hint-parent">Our Adventures in Morocco (2 of 2)
         </h3>
-        <div class="archive-meta"><span title='2026-10-25 15:00:28 -0700 PDT'>October 25, 2026</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-10-25T15:00:28-07:00'>October 25, 2026</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Our Adventures in Morocco (2 of 2)" href="https://jeremyr.blog/posts/photos/2026-morocco2/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Our Adventures in Morocco (1 of 2)
+        <h3 class="archive-entry-title entry-hint-parent">Our Adventures in Morocco (1 of 2)
         </h3>
-        <div class="archive-meta"><span title='2026-10-25 13:48:12 -0700 PDT'>October 25, 2026</span>&nbsp;·&nbsp;5 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-10-25T13:48:12-07:00'>October 25, 2026</span>&nbsp;·&nbsp;<span>5 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Our Adventures in Morocco (1 of 2)" href="https://jeremyr.blog/posts/photos/2026-morocco/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Jardin Majorelle
+        <h3 class="archive-entry-title entry-hint-parent">Jardin Majorelle
         </h3>
-        <div class="archive-meta"><span title='2026-10-23 19:25:41 -0700 PDT'>October 23, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-10-23T19:25:41-07:00'>October 23, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Jardin Majorelle" href="https://jeremyr.blog/posts/photos/2026-jardinmarjorelle/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Julian at Davies
+        <h3 class="archive-entry-title entry-hint-parent">Julian at Davies
         </h3>
-        <div class="archive-meta"><span title='2026-10-19 00:00:00 +0000 UTC'>October 19, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-10-19T00:00:00+00:00'>October 19, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Julian at Davies" href="https://jeremyr.blog/posts/jazz/2026-10-juliandavies/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">September<sup class="archive-count">&nbsp;&nbsp;2</sup></h3>
+    <h3 class="archive-month-header" id="2026-September">
+      <a class="archive-header-link" href="#2026-September">September</a>
+      <sup class="archive-count">&nbsp;2</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">We Want Miles
+        <h3 class="archive-entry-title entry-hint-parent">We Want Miles
         </h3>
-        <div class="archive-meta"><span title='2026-09-27 16:25:12 -0700 PDT'>September 27, 2026</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-09-27T16:25:12-07:00'>September 27, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to We Want Miles" href="https://jeremyr.blog/posts/jazz/2026-09-wewantmiles/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Paul Cornish Trio
+        <h3 class="archive-entry-title entry-hint-parent">Paul Cornish Trio
         </h3>
-        <div class="archive-meta"><span title='2026-09-11 23:18:05 -0700 PDT'>September 11, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-09-11T23:18:05-07:00'>September 11, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Paul Cornish Trio" href="https://jeremyr.blog/posts/jazz/2026-09-paulcornish/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">August<sup class="archive-count">&nbsp;&nbsp;3</sup></h3>
+    <h3 class="archive-month-header" id="2026-August">
+      <a class="archive-header-link" href="#2026-August">August</a>
+      <sup class="archive-count">&nbsp;3</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Backpacking Weekend in Yosemite
+        <h3 class="archive-entry-title entry-hint-parent">Backpacking Weekend in Yosemite
         </h3>
-        <div class="archive-meta"><span title='2026-08-27 23:14:20 -0700 PDT'>August 27, 2026</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-08-27T23:14:20-07:00'>August 27, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Backpacking Weekend in Yosemite" href="https://jeremyr.blog/posts/photos/2026-yosemitebackpacking/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Family and Friends Trip to Alaska
+        <h3 class="archive-entry-title entry-hint-parent">Family and Friends Trip to Alaska
         </h3>
-        <div class="archive-meta"><span title='2026-08-15 13:13:23 -0700 PDT'>August 15, 2026</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-08-15T13:13:23-07:00'>August 15, 2026</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Family and Friends Trip to Alaska" href="https://jeremyr.blog/posts/photos/2026-alaskafamily/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Alaska Wildlife
+        <h3 class="archive-entry-title entry-hint-parent">Alaska Wildlife
         </h3>
-        <div class="archive-meta"><span title='2026-08-15 12:07:22 -0700 PDT'>August 15, 2026</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-08-15T12:07:22-07:00'>August 15, 2026</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Alaska Wildlife" href="https://jeremyr.blog/posts/photos/2026-alaskawildlife/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">July<sup class="archive-count">&nbsp;&nbsp;8</sup></h3>
+    <h3 class="archive-month-header" id="2026-July">
+      <a class="archive-header-link" href="#2026-July">July</a>
+      <sup class="archive-count">&nbsp;8</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Kingfish Blues
+        <h3 class="archive-entry-title entry-hint-parent">Kingfish Blues
         </h3>
-        <div class="archive-meta"><span title='2026-07-30 06:42:33 -0700 PDT'>July 30, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-07-30T06:42:33-07:00'>July 30, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Kingfish Blues" href="https://jeremyr.blog/posts/jazz/2026-07-kingfishingram/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Guitars Night: Meza &amp; Wilson
+        <h3 class="archive-entry-title entry-hint-parent">Guitars Night: Meza &amp; Wilson
         </h3>
-        <div class="archive-meta"><span title='2026-07-27 08:03:41 -0700 PDT'>July 27, 2026</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
-        <a class="entry-link" aria-label="post link to Guitars Night: Meza & Wilson" href="https://jeremyr.blog/posts/jazz/2026-07-twoguitars/"></a>
+        <div class="archive-meta">
+
+<span title='2026-07-27T08:03:41-07:00'>July 27, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
+        <a class="entry-link" aria-label="post link to Guitars Night: Meza &amp; Wilson" href="https://jeremyr.blog/posts/jazz/2026-07-twoguitars/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Daniel Villareal
+        <h3 class="archive-entry-title entry-hint-parent">Daniel Villareal
         </h3>
-        <div class="archive-meta"><span title='2026-07-23 00:00:00 +0000 UTC'>July 23, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-07-23T00:00:00+00:00'>July 23, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Daniel Villareal" href="https://jeremyr.blog/posts/jazz/2026-07-villareal/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Across the Holler
+        <h3 class="archive-entry-title entry-hint-parent">Across the Holler
         </h3>
-        <div class="archive-meta"><span title='2026-07-19 22:19:42 -0700 PDT'>July 19, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-07-19T22:19:42-07:00'>July 19, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Across the Holler" href="https://jeremyr.blog/posts/jazz/2026-07-acrosstheholler/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Marcos Silva at the Vineyard
+        <h3 class="archive-entry-title entry-hint-parent">Marcos Silva at the Vineyard
         </h3>
-        <div class="archive-meta"><span title='2026-07-12 07:15:10 -0700 PDT'>July 12, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-07-12T07:15:10-07:00'>July 12, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Marcos Silva at the Vineyard" href="https://jeremyr.blog/posts/jazz/2026-07-silva/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Dennis Johnson, Blues Guitar
+        <h3 class="archive-entry-title entry-hint-parent">Dennis Johnson, Blues Guitar
         </h3>
-        <div class="archive-meta"><span title='2026-07-09 07:46:50 -0700 PDT'>July 9, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-07-09T07:46:50-07:00'>July 9, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Dennis Johnson, Blues Guitar" href="https://jeremyr.blog/posts/jazz/2026-07-dennisjohnson/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Old Seoul
+        <h3 class="archive-entry-title entry-hint-parent">Old Seoul
         </h3>
-        <div class="archive-meta"><span title='2026-07-03 18:09:44 -0700 PDT'>July 3, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-07-03T18:09:44-07:00'>July 3, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Old Seoul" href="https://jeremyr.blog/posts/photos/2026-06-seoul-palace/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Ten Top Experiences in Seoul
+        <h3 class="archive-entry-title entry-hint-parent">Ten Top Experiences in Seoul
         </h3>
-        <div class="archive-meta"><span title='2026-07-03 08:37:37 -0700 PDT'>July 3, 2026</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-07-03T08:37:37-07:00'>July 3, 2026</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Ten Top Experiences in Seoul" href="https://jeremyr.blog/posts/photos/2026-06seoul-top-ten/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">June<sup class="archive-count">&nbsp;&nbsp;1</sup></h3>
+    <h3 class="archive-month-header" id="2026-June">
+      <a class="archive-header-link" href="#2026-June">June</a>
+      <sup class="archive-count">&nbsp;1</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">A visit to Greenport
+        <h3 class="archive-entry-title entry-hint-parent">A visit to Greenport
         </h3>
-        <div class="archive-meta"><span title='2026-06-09 08:20:26 -0400 -0400'>June 9, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-06-09T08:20:26-04:00'>June 9, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to A visit to Greenport" href="https://jeremyr.blog/posts/photos/2026-06-greenport/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">May<sup class="archive-count">&nbsp;&nbsp;4</sup></h3>
+    <h3 class="archive-month-header" id="2026-May">
+      <a class="archive-header-link" href="#2026-May">May</a>
+      <sup class="archive-count">&nbsp;4</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Kenny Garrett at Blues Alley
+        <h3 class="archive-entry-title entry-hint-parent">Kenny Garrett at Blues Alley
         </h3>
-        <div class="archive-meta"><span title='2026-05-30 13:07:20 -0400 -0400'>May 30, 2026</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-05-30T13:07:20-04:00'>May 30, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Kenny Garrett at Blues Alley" href="https://jeremyr.blog/posts/jazz/2026-05-kennygarrett/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Chicago!
+        <h3 class="archive-entry-title entry-hint-parent">Chicago!
         </h3>
-        <div class="archive-meta"><span title='2026-05-16 16:16:15 -0400 -0400'>May 16, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-05-16T16:16:15-04:00'>May 16, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Chicago!" href="https://jeremyr.blog/posts/photos/2026-05-chicagovisit/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Chicago Soul Jazz
+        <h3 class="archive-entry-title entry-hint-parent">Chicago Soul Jazz
         </h3>
-        <div class="archive-meta"><span title='2026-05-10 21:33:58 -0400 -0400'>May 10, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-05-10T21:33:58-04:00'>May 10, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Chicago Soul Jazz" href="https://jeremyr.blog/posts/jazz/2026-05-chicagosouljazz/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">PorchFest in Adams Morgan
+        <h3 class="archive-entry-title entry-hint-parent">PorchFest in Adams Morgan
         </h3>
-        <div class="archive-meta"><span title='2026-05-02 18:20:06 -0400 -0400'>May 2, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-05-02T18:20:06-04:00'>May 2, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to PorchFest in Adams Morgan" href="https://jeremyr.blog/posts/jazz/2026-05-adamsmorganporchfest/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">April<sup class="archive-count">&nbsp;&nbsp;2</sup></h3>
+    <h3 class="archive-month-header" id="2026-April">
+      <a class="archive-header-link" href="#2026-April">April</a>
+      <sup class="archive-count">&nbsp;2</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Steve Davis at Blues Alley
+        <h3 class="archive-entry-title entry-hint-parent">Steve Davis at Blues Alley
         </h3>
-        <div class="archive-meta"><span title='2026-04-20 07:59:57 -0400 -0400'>April 20, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-04-20T07:59:57-04:00'>April 20, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Steve Davis at Blues Alley" href="https://jeremyr.blog/posts/jazz/2026-04-stevedavis/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Portugal with Jacob and Ellery
+        <h3 class="archive-entry-title entry-hint-parent">Portugal with Jacob and Ellery
         </h3>
-        <div class="archive-meta"><span title='2026-04-08 21:46:30 -0400 -0400'>April 8, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-04-08T21:46:30-04:00'>April 8, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Portugal with Jacob and Ellery" href="https://jeremyr.blog/posts/photos/2026-familypt/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">March<sup class="archive-count">&nbsp;&nbsp;2</sup></h3>
+    <h3 class="archive-month-header" id="2026-March">
+      <a class="archive-header-link" href="#2026-March">March</a>
+      <sup class="archive-count">&nbsp;2</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Colorful Porto, Portugal
+        <h3 class="archive-entry-title entry-hint-parent">Colorful Porto, Portugal
         </h3>
-        <div class="archive-meta"><span title='2026-03-31 21:50:25 -0400 -0400'>March 31, 2026</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-03-31T21:50:25-04:00'>March 31, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Colorful Porto, Portugal" href="https://jeremyr.blog/posts/photos/2026-colorfulpt/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Palm Sunday in Braga, Portugal
+        <h3 class="archive-entry-title entry-hint-parent">Palm Sunday in Braga, Portugal
         </h3>
-        <div class="archive-meta"><span title='2026-03-29 14:26:50 -0400 -0400'>March 29, 2026</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2026-03-29T14:26:50-04:00'>March 29, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Palm Sunday in Braga, Portugal" href="https://jeremyr.blog/posts/photos/2026-bragapt/"></a>
       </div>
     </div>
   </div>
 </div>
 <div class="archive-year">
-  <h2 class="archive-year-header">2025<sup class="archive-count">&nbsp;&nbsp;37</sup>
+  <h2 class="archive-year-header" id="2025">
+    <a class="archive-header-link" href="#2025">2025</a>
+    <sup class="archive-count">&nbsp;37</sup>
   </h2>
   <div class="archive-month">
-    <h3 class="archive-month-header">December<sup class="archive-count">&nbsp;&nbsp;3</sup></h3>
+    <h3 class="archive-month-header" id="2025-December">
+      <a class="archive-header-link" href="#2025-December">December</a>
+      <sup class="archive-count">&nbsp;3</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Old La Honda Redwoods
+        <h3 class="archive-entry-title entry-hint-parent">Old La Honda Redwoods
         </h3>
-        <div class="archive-meta"><span title='2025-12-30 09:15:29 -0800 PST'>December 30, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-12-30T09:15:29-08:00'>December 30, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Old La Honda Redwoods" href="https://jeremyr.blog/posts/photos/2025-redwoods/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Relaxing in Mexico
+        <h3 class="archive-entry-title entry-hint-parent">Relaxing in Mexico
         </h3>
-        <div class="archive-meta"><span title='2025-12-14 18:26:29 -0800 PST'>December 14, 2025</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-12-14T18:26:29-08:00'>December 14, 2025</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Relaxing in Mexico" href="https://jeremyr.blog/posts/photos/2025-12-mexico/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Singer-Songwriter Night
+        <h3 class="archive-entry-title entry-hint-parent">Singer-Songwriter Night
         </h3>
-        <div class="archive-meta"><span title='2025-12-12 00:00:00 +0000 UTC'>December 12, 2025</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-12-12T00:00:00+00:00'>December 12, 2025</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Singer-Songwriter Night" href="https://jeremyr.blog/posts/jazz/2025-12-singersongwriters/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">November<sup class="archive-count">&nbsp;&nbsp;3</sup></h3>
+    <h3 class="archive-month-header" id="2025-November">
+      <a class="archive-header-link" href="#2025-November">November</a>
+      <sup class="archive-count">&nbsp;3</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Thanksgiving on the Beach
+        <h3 class="archive-entry-title entry-hint-parent">Thanksgiving on the Beach
         </h3>
-        <div class="archive-meta"><span title='2025-11-27 00:00:00 +0000 UTC'>November 27, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-11-27T00:00:00+00:00'>November 27, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Thanksgiving on the Beach" href="https://jeremyr.blog/posts/photos/2025-11-thanksgiving/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Jack and Lauren&rsquo;s Wedding
+        <h3 class="archive-entry-title entry-hint-parent">Jack and Lauren&rsquo;s Wedding
         </h3>
-        <div class="archive-meta"><span title='2025-11-22 00:00:00 +0000 UTC'>November 22, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-11-22T00:00:00+00:00'>November 22, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Jack and Lauren&#39;s Wedding" href="https://jeremyr.blog/posts/photos/2025-11-jacklauren/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">John Scofield for Micah&rsquo;s Birthday
+        <h3 class="archive-entry-title entry-hint-parent">John Scofield for Micah&rsquo;s Birthday
         </h3>
-        <div class="archive-meta"><span title='2025-11-18 19:18:11 -0800 PST'>November 18, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-11-18T19:18:11-08:00'>November 18, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to John Scofield for Micah&#39;s Birthday" href="https://jeremyr.blog/posts/jazz/2025-11-johnscofield/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">October<sup class="archive-count">&nbsp;&nbsp;1</sup></h3>
+    <h3 class="archive-month-header" id="2025-October">
+      <a class="archive-header-link" href="#2025-October">October</a>
+      <sup class="archive-count">&nbsp;1</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">October Camping in Yosemite
+        <h3 class="archive-entry-title entry-hint-parent">October Camping in Yosemite
         </h3>
-        <div class="archive-meta"><span title='2025-10-12 09:15:40 -0700 PDT'>October 12, 2025</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-10-12T09:15:40-07:00'>October 12, 2025</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to October Camping in Yosemite" href="https://jeremyr.blog/posts/photos/2025-10-yosemite/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">September<sup class="archive-count">&nbsp;&nbsp;3</sup></h3>
+    <h3 class="archive-month-header" id="2025-September">
+      <a class="archive-header-link" href="#2025-September">September</a>
+      <sup class="archive-count">&nbsp;3</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">David Sánchez, Bach Dynamite
+        <h3 class="archive-entry-title entry-hint-parent">David Sánchez, Bach Dynamite
         </h3>
-        <div class="archive-meta"><span title='2025-09-30 12:25:58 -0700 PDT'>September 30, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-09-30T12:25:58-07:00'>September 30, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to David Sánchez, Bach Dynamite" href="https://jeremyr.blog/posts/jazz/2025-09-davidsanchez/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Ollie&rsquo;s Rules of the Beach
+        <h3 class="archive-entry-title entry-hint-parent">Ollie&rsquo;s Rules of the Beach
         </h3>
-        <div class="archive-meta"><span title='2025-09-24 06:23:15 -0700 PDT'>September 24, 2025</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-09-24T06:23:15-07:00'>September 24, 2025</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Ollie&#39;s Rules of the Beach" href="https://jeremyr.blog/posts/photos/2025-09-olliebeach/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">The Who
+        <h3 class="archive-entry-title entry-hint-parent">The Who
         </h3>
-        <div class="archive-meta"><span title='2025-09-22 15:20:35 -0700 PDT'>September 22, 2025</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-09-22T15:20:35-07:00'>September 22, 2025</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to The Who" href="https://jeremyr.blog/posts/jazz/2025-09-thewho/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">August<sup class="archive-count">&nbsp;&nbsp;3</sup></h3>
+    <h3 class="archive-month-header" id="2025-August">
+      <a class="archive-header-link" href="#2025-August">August</a>
+      <sup class="archive-count">&nbsp;3</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">2025 San Jose Jazz Festival
+        <h3 class="archive-entry-title entry-hint-parent">2025 San Jose Jazz Festival
         </h3>
-        <div class="archive-meta"><span title='2025-08-15 20:30:41 -0700 PDT'>August 15, 2025</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-08-15T20:30:41-07:00'>August 15, 2025</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to 2025 San Jose Jazz Festival" href="https://jeremyr.blog/posts/jazz/2025-08-sanjosejazz/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Kayla&rsquo;s View
+        <h3 class="archive-entry-title entry-hint-parent">Kayla&rsquo;s View
         </h3>
-        <div class="archive-meta"><span title='2025-08-10 07:50:51 -0700 PDT'>August 10, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-08-10T07:50:51-07:00'>August 10, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Kayla&#39;s View" href="https://jeremyr.blog/posts/photos/2025-08-kaylarussian/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Filoli Summer Blooms
+        <h3 class="archive-entry-title entry-hint-parent">Filoli Summer Blooms
         </h3>
-        <div class="archive-meta"><span title='2025-08-03 21:50:22 -0700 PDT'>August 3, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-08-03T21:50:22-07:00'>August 3, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Filoli Summer Blooms" href="https://jeremyr.blog/posts/photos/2025-08-filoli/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">July<sup class="archive-count">&nbsp;&nbsp;6</sup></h3>
+    <h3 class="archive-month-header" id="2025-July">
+      <a class="archive-header-link" href="#2025-July">July</a>
+      <sup class="archive-count">&nbsp;6</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Istanbul Streets
+        <h3 class="archive-entry-title entry-hint-parent">Istanbul Streets
         </h3>
-        <div class="archive-meta"><span title='2025-07-25 21:42:35 -0700 PDT'>July 25, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-07-25T21:42:35-07:00'>July 25, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Istanbul Streets" href="https://jeremyr.blog/posts/photos/2025-07-istanbulstreets/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">A Day in Ephesus
+        <h3 class="archive-entry-title entry-hint-parent">A Day in Ephesus
         </h3>
-        <div class="archive-meta"><span title='2025-07-25 21:20:35 -0700 PDT'>July 25, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-07-25T21:20:35-07:00'>July 25, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to A Day in Ephesus" href="https://jeremyr.blog/posts/photos/2025-07-ephesus/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">A Week in Istanbul
+        <h3 class="archive-entry-title entry-hint-parent">A Week in Istanbul
         </h3>
-        <div class="archive-meta"><span title='2025-07-23 21:09:23 -0700 PDT'>July 23, 2025</span>&nbsp;·&nbsp;6 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-07-23T21:09:23-07:00'>July 23, 2025</span>&nbsp;·&nbsp;<span>6 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to A Week in Istanbul" href="https://jeremyr.blog/posts/photos/2025-07-istanbul/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Anat Cohen &amp; Marcello Gonçalves
+        <h3 class="archive-entry-title entry-hint-parent">Anat Cohen &amp; Marcello Gonçalves
         </h3>
-        <div class="archive-meta"><span title='2025-07-21 21:40:18 -0700 PDT'>July 21, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
-        <a class="entry-link" aria-label="post link to Anat Cohen & Marcello Gonçalves" href="https://jeremyr.blog/posts/jazz/2025-07-anatmarcello/"></a>
+        <div class="archive-meta">
+
+<span title='2025-07-21T21:40:18-07:00'>July 21, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
+        <a class="entry-link" aria-label="post link to Anat Cohen &amp; Marcello Gonçalves" href="https://jeremyr.blog/posts/jazz/2025-07-anatmarcello/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">A RARE time in Mozambique
+        <h3 class="archive-entry-title entry-hint-parent">A RARE time in Mozambique
         </h3>
-        <div class="archive-meta"><span title='2025-07-13 11:36:29 -0700 PDT'>July 13, 2025</span>&nbsp;·&nbsp;9 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-07-13T11:36:29-07:00'>July 13, 2025</span>&nbsp;·&nbsp;<span>9 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to A RARE time in Mozambique" href="https://jeremyr.blog/posts/photos/2025-07-ilhademozambique/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Jazz in Istanbul
+        <h3 class="archive-entry-title entry-hint-parent">Jazz in Istanbul
         </h3>
-        <div class="archive-meta"><span title='2025-07-10 06:38:45 -0700 PDT'>July 10, 2025</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-07-10T06:38:45-07:00'>July 10, 2025</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Jazz in Istanbul" href="https://jeremyr.blog/posts/jazz/2025-07-istanbuljazz/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">June<sup class="archive-count">&nbsp;&nbsp;3</sup></h3>
+    <h3 class="archive-month-header" id="2025-June">
+      <a class="archive-header-link" href="#2025-June">June</a>
+      <sup class="archive-count">&nbsp;3</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Yes! Jon Anderson and the Band Geeks
+        <h3 class="archive-entry-title entry-hint-parent">Yes! Jon Anderson and the Band Geeks
         </h3>
-        <div class="archive-meta"><span title='2025-06-16 08:10:57 -0400 -0400'>June 16, 2025</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-06-16T08:10:57-04:00'>June 16, 2025</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Yes! Jon Anderson and the Band Geeks" href="https://jeremyr.blog/posts/jazz/2025-06-jonandersonbandgeeks/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Capital Jazz Festival &lsquo;25
+        <h3 class="archive-entry-title entry-hint-parent">Capital Jazz Festival &lsquo;25
         </h3>
-        <div class="archive-meta"><span title='2025-06-09 21:58:59 -0400 -0400'>June 9, 2025</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-06-09T21:58:59-04:00'>June 9, 2025</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Capital Jazz Festival &#39;25" href="https://jeremyr.blog/posts/jazz/2025-05-capitaljazz/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Visiting the Congressional Cemetery
+        <h3 class="archive-entry-title entry-hint-parent">Visiting the Congressional Cemetery
         </h3>
-        <div class="archive-meta"><span title='2025-06-01 19:15:37 -0400 -0400'>June 1, 2025</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-06-01T19:15:37-04:00'>June 1, 2025</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Visiting the Congressional Cemetery" href="https://jeremyr.blog/posts/photos/2025-05-congressionalcem/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">May<sup class="archive-count">&nbsp;&nbsp;2</sup></h3>
+    <h3 class="archive-month-header" id="2025-May">
+      <a class="archive-header-link" href="#2025-May">May</a>
+      <sup class="archive-count">&nbsp;2</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Glenstone
+        <h3 class="archive-entry-title entry-hint-parent">Glenstone
         </h3>
-        <div class="archive-meta"><span title='2025-05-25 15:40:37 -0400 -0400'>May 25, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-05-25T15:40:37-04:00'>May 25, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Glenstone" href="https://jeremyr.blog/posts/photos/2025-05-glenstone/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Opening Night for Porgy and Bess
+        <h3 class="archive-entry-title entry-hint-parent">Opening Night for Porgy and Bess
         </h3>
-        <div class="archive-meta"><span title='2025-05-24 09:12:10 -0400 -0400'>May 24, 2025</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-05-24T09:12:10-04:00'>May 24, 2025</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Opening Night for Porgy and Bess" href="https://jeremyr.blog/posts/jazz/2025-05-porgybess/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">April<sup class="archive-count">&nbsp;&nbsp;2</sup></h3>
+    <h3 class="archive-month-header" id="2025-April">
+      <a class="archive-header-link" href="#2025-April">April</a>
+      <sup class="archive-count">&nbsp;2</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Mattituck in April
+        <h3 class="archive-entry-title entry-hint-parent">Mattituck in April
         </h3>
-        <div class="archive-meta"><span title='2025-04-27 07:57:10 -0400 -0400'>April 27, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-04-27T07:57:10-04:00'>April 27, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Mattituck in April" href="https://jeremyr.blog/posts/photos/2025-04-mattituck/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Peter Bernstein at Lou Lou&rsquo;s
+        <h3 class="archive-entry-title entry-hint-parent">Peter Bernstein at Lou Lou&rsquo;s
         </h3>
-        <div class="archive-meta"><span title='2025-04-10 21:14:53 -0400 -0400'>April 10, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-04-10T21:14:53-04:00'>April 10, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Peter Bernstein at Lou Lou&#39;s" href="https://jeremyr.blog/posts/jazz/2025-04-loulous/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">March<sup class="archive-count">&nbsp;&nbsp;5</sup></h3>
+    <h3 class="archive-month-header" id="2025-March">
+      <a class="archive-header-link" href="#2025-March">March</a>
+      <sup class="archive-count">&nbsp;5</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Blossom Closeups
+        <h3 class="archive-entry-title entry-hint-parent">Blossom Closeups
         </h3>
-        <div class="archive-meta"><span title='2025-03-30 20:10:53 -0400 -0400'>March 30, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-03-30T20:10:53-04:00'>March 30, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Blossom Closeups" href="https://jeremyr.blog/posts/photos/2025-03-blossomcloseups/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Guster with the National Symphony Orchestra
+        <h3 class="archive-entry-title entry-hint-parent">Guster with the National Symphony Orchestra
         </h3>
-        <div class="archive-meta"><span title='2025-03-30 09:44:41 -0400 -0400'>March 30, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-03-30T09:44:41-04:00'>March 30, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Guster with the National Symphony Orchestra" href="https://jeremyr.blog/posts/jazz/2025-03-guster/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Cheery Cherry Blossoms
+        <h3 class="archive-entry-title entry-hint-parent">Cheery Cherry Blossoms
         </h3>
-        <div class="archive-meta"><span title='2025-03-23 08:43:49 -0400 -0400'>March 23, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-03-23T08:43:49-04:00'>March 23, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Cheery Cherry Blossoms" href="https://jeremyr.blog/posts/photos/2025-03-cherrynatarboretum/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Murals of Blagden Alley in DC
+        <h3 class="archive-entry-title entry-hint-parent">Murals of Blagden Alley in DC
         </h3>
-        <div class="archive-meta"><span title='2025-03-08 16:34:55 -0500 -0500'>March 8, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-03-08T16:34:55-05:00'>March 8, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Murals of Blagden Alley in DC" href="https://jeremyr.blog/posts/photos/2025-03-blagdenalley/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Philly Flower Show
+        <h3 class="archive-entry-title entry-hint-parent">Philly Flower Show
         </h3>
-        <div class="archive-meta"><span title='2025-03-05 23:19:22 -0500 -0500'>March 5, 2025</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-03-05T23:19:22-05:00'>March 5, 2025</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Philly Flower Show" href="https://jeremyr.blog/posts/photos/2025-03-phs/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">February<sup class="archive-count">&nbsp;&nbsp;3</sup></h3>
+    <h3 class="archive-month-header" id="2025-February">
+      <a class="archive-header-link" href="#2025-February">February</a>
+      <sup class="archive-count">&nbsp;3</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Jason Moran plays &lsquo;open jazz&rsquo; at the Kennedy Ctr
+        <h3 class="archive-entry-title entry-hint-parent">Jason Moran plays &lsquo;open jazz&rsquo; at the Kennedy Ctr
         </h3>
-        <div class="archive-meta"><span title='2025-02-23 12:40:49 -0500 -0500'>February 23, 2025</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-02-23T12:40:49-05:00'>February 23, 2025</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Jason Moran plays &#39;open jazz&#39; at the Kennedy Ctr" href="https://jeremyr.blog/posts/jazz/2025-02-moran/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Spanish Embassy
+        <h3 class="archive-entry-title entry-hint-parent">Spanish Embassy
         </h3>
-        <div class="archive-meta"><span title='2025-02-22 16:19:56 -0500 -0500'>February 22, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-02-22T16:19:56-05:00'>February 22, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Spanish Embassy" href="https://jeremyr.blog/posts/photos/2025-02-embassy/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Isaiah Collier Trio at the Bach
+        <h3 class="archive-entry-title entry-hint-parent">Isaiah Collier Trio at the Bach
         </h3>
-        <div class="archive-meta"><span title='2025-02-03 22:09:39 -0500 -0500'>February 3, 2025</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-02-03T22:09:39-05:00'>February 3, 2025</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Isaiah Collier Trio at the Bach" href="https://jeremyr.blog/posts/jazz/2025-02-collier/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">January<sup class="archive-count">&nbsp;&nbsp;3</sup></h3>
+    <h3 class="archive-month-header" id="2025-January">
+      <a class="archive-header-link" href="#2025-January">January</a>
+      <sup class="archive-count">&nbsp;3</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Murals of U Street
+        <h3 class="archive-entry-title entry-hint-parent">Murals of U Street
         </h3>
-        <div class="archive-meta"><span title='2025-01-26 10:36:43 -0500 -0500'>January 26, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-01-26T10:36:43-05:00'>January 26, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Murals of U Street" href="https://jeremyr.blog/posts/photos/2025-01-14thst/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Aveva
+        <h3 class="archive-entry-title entry-hint-parent">Aveva
         </h3>
-        <div class="archive-meta"><span title='2025-01-05 23:28:53 -0500 -0500'>January 5, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-01-05T23:28:53-05:00'>January 5, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Aveva" href="https://jeremyr.blog/posts/jazz/2025-01-aveva/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">New Year&rsquo;s Day at Paterson Falls
+        <h3 class="archive-entry-title entry-hint-parent">New Year&rsquo;s Day at Paterson Falls
         </h3>
-        <div class="archive-meta"><span title='2025-01-01 15:16:25 -0500 -0500'>January 1, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2025-01-01T15:16:25-05:00'>January 1, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to New Year&#39;s Day at Paterson Falls" href="https://jeremyr.blog/posts/photos/2025-01-patersonfalls/"></a>
       </div>
     </div>
   </div>
 </div>
 <div class="archive-year">
-  <h2 class="archive-year-header">2024<sup class="archive-count">&nbsp;&nbsp;40</sup>
+  <h2 class="archive-year-header" id="2024">
+    <a class="archive-header-link" href="#2024">2024</a>
+    <sup class="archive-count">&nbsp;40</sup>
   </h2>
   <div class="archive-month">
-    <h3 class="archive-month-header">December<sup class="archive-count">&nbsp;&nbsp;2</sup></h3>
+    <h3 class="archive-month-header" id="2024-December">
+      <a class="archive-header-link" href="#2024-December">December</a>
+      <sup class="archive-count">&nbsp;2</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">US Botanical Garden
+        <h3 class="archive-entry-title entry-hint-parent">US Botanical Garden
         </h3>
-        <div class="archive-meta"><span title='2024-12-14 22:02:33 -0500 -0500'>December 14, 2024</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-12-14T22:02:33-05:00'>December 14, 2024</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to US Botanical Garden" href="https://jeremyr.blog/posts/photos/2024-12-usbotanicalgarden/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Christian McBride Quartet, Village Vanguard
+        <h3 class="archive-entry-title entry-hint-parent">Christian McBride Quartet, Village Vanguard
         </h3>
-        <div class="archive-meta"><span title='2024-12-07 09:36:50 -0500 -0500'>December 7, 2024</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-12-07T09:36:50-05:00'>December 7, 2024</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Christian McBride Quartet, Village Vanguard" href="https://jeremyr.blog/posts/jazz/2024-12-christianmcbride/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">November<sup class="archive-count">&nbsp;&nbsp;3</sup></h3>
+    <h3 class="archive-month-header" id="2024-November">
+      <a class="archive-header-link" href="#2024-November">November</a>
+      <sup class="archive-count">&nbsp;3</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Rufus Reid Quartet
+        <h3 class="archive-entry-title entry-hint-parent">Rufus Reid Quartet
         </h3>
-        <div class="archive-meta"><span title='2024-11-25 17:26:05 -0500 -0500'>November 25, 2024</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-11-25T17:26:05-05:00'>November 25, 2024</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Rufus Reid Quartet" href="https://jeremyr.blog/posts/jazz/2024-11-rufusreid/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Bill Frisell Trio
+        <h3 class="archive-entry-title entry-hint-parent">Bill Frisell Trio
         </h3>
-        <div class="archive-meta"><span title='2024-11-22 07:08:09 -0500 -0500'>November 22, 2024</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-11-22T07:08:09-05:00'>November 22, 2024</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Bill Frisell Trio" href="https://jeremyr.blog/posts/jazz/2024-11-billfrisell/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Beat in Madison
+        <h3 class="archive-entry-title entry-hint-parent">Beat in Madison
         </h3>
-        <div class="archive-meta"><span title='2024-11-03 23:18:02 -0600 -0600'>November 3, 2024</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-11-03T23:18:02-06:00'>November 3, 2024</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Beat in Madison" href="https://jeremyr.blog/posts/jazz/2024-11-beat/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">October<sup class="archive-count">&nbsp;&nbsp;5</sup></h3>
+    <h3 class="archive-month-header" id="2024-October">
+      <a class="archive-header-link" href="#2024-October">October</a>
+      <sup class="archive-count">&nbsp;5</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Wright&rsquo;s Unitarian Universalist Meeting House
+        <h3 class="archive-entry-title entry-hint-parent">Wright&rsquo;s Unitarian Universalist Meeting House
         </h3>
-        <div class="archive-meta"><span title='2024-10-27 14:50:11 -0500 -0500'>October 27, 2024</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-10-27T14:50:11-05:00'>October 27, 2024</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Wright&#39;s Unitarian Universalist Meeting House" href="https://jeremyr.blog/posts/photos/2024-10-meetinghouse/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Devil&rsquo;s Lake
+        <h3 class="archive-entry-title entry-hint-parent">Devil&rsquo;s Lake
         </h3>
-        <div class="archive-meta"><span title='2024-10-26 21:09:55 -0500 -0500'>October 26, 2024</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-10-26T21:09:55-05:00'>October 26, 2024</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Devil&#39;s Lake" href="https://jeremyr.blog/posts/photos/2024-10-devilslake/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">A Night in Kansas City
+        <h3 class="archive-entry-title entry-hint-parent">A Night in Kansas City
         </h3>
-        <div class="archive-meta"><span title='2024-10-21 09:26:33 -0500 -0500'>October 21, 2024</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-10-21T09:26:33-05:00'>October 21, 2024</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to A Night in Kansas City" href="https://jeremyr.blog/posts/jazz/2024-10-kansascity/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Fareed Haque, Stoughton Opera House
+        <h3 class="archive-entry-title entry-hint-parent">Fareed Haque, Stoughton Opera House
         </h3>
-        <div class="archive-meta"><span title='2024-10-19 00:38:40 -0500 -0500'>October 19, 2024</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-10-19T00:38:40-05:00'>October 19, 2024</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Fareed Haque, Stoughton Opera House" href="https://jeremyr.blog/posts/jazz/2024-10-fareed/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Visiting Decorah, Iowa
+        <h3 class="archive-entry-title entry-hint-parent">Visiting Decorah, Iowa
         </h3>
-        <div class="archive-meta"><span title='2024-10-06 06:57:25 -0500 -0500'>October 6, 2024</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-10-06T06:57:25-05:00'>October 6, 2024</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Visiting Decorah, Iowa" href="https://jeremyr.blog/posts/photos/2024-09-decora/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">September<sup class="archive-count">&nbsp;&nbsp;4</sup></h3>
+    <h3 class="archive-month-header" id="2024-September">
+      <a class="archive-header-link" href="#2024-September">September</a>
+      <sup class="archive-count">&nbsp;4</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Audrey&rsquo;s Birthday in Madison
+        <h3 class="archive-entry-title entry-hint-parent">Audrey&rsquo;s Birthday in Madison
         </h3>
-        <div class="archive-meta"><span title='2024-09-22 00:00:00 +0000 UTC'>September 22, 2024</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-09-22T00:00:00+00:00'>September 22, 2024</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Audrey&#39;s Birthday in Madison" href="https://jeremyr.blog/posts/photos/2024-09-audreybirthday/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Rallying in Madison
+        <h3 class="archive-entry-title entry-hint-parent">Rallying in Madison
         </h3>
-        <div class="archive-meta"><span title='2024-09-21 17:25:10 -0500 -0500'>September 21, 2024</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-09-21T17:25:10-05:00'>September 21, 2024</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Rallying in Madison" href="https://jeremyr.blog/posts/photos/2024-09-kamala/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Frank Lloyd Wright&rsquo;s Taliesin
+        <h3 class="archive-entry-title entry-hint-parent">Frank Lloyd Wright&rsquo;s Taliesin
         </h3>
-        <div class="archive-meta"><span title='2024-09-16 19:10:04 -0500 -0500'>September 16, 2024</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-09-16T19:10:04-05:00'>September 16, 2024</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Frank Lloyd Wright&#39;s Taliesin" href="https://jeremyr.blog/posts/photos/2024-09-taliesen/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Madison in Black and White
+        <h3 class="archive-entry-title entry-hint-parent">Madison in Black and White
         </h3>
-        <div class="archive-meta"><span title='2024-09-01 07:53:14 -0500 -0500'>September 1, 2024</span>&nbsp;·&nbsp;6 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-09-01T07:53:14-05:00'>September 1, 2024</span>&nbsp;·&nbsp;<span>6 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Madison in Black and White" href="https://jeremyr.blog/posts/photos/2024-09-madisonbw/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">August<sup class="archive-count">&nbsp;&nbsp;2</sup></h3>
+    <h3 class="archive-month-header" id="2024-August">
+      <a class="archive-header-link" href="#2024-August">August</a>
+      <sup class="archive-count">&nbsp;2</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Flowers in the Desolation Wilderness
+        <h3 class="archive-entry-title entry-hint-parent">Flowers in the Desolation Wilderness
         </h3>
-        <div class="archive-meta"><span title='2024-08-08 00:00:00 +0000 UTC'>August 8, 2024</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-08-08T00:00:00+00:00'>August 8, 2024</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Flowers in the Desolation Wilderness" href="https://jeremyr.blog/posts/photos/2024-07-desolationflowers/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Backpacking Rockbound Pass, Desolation Wilderness
+        <h3 class="archive-entry-title entry-hint-parent">Backpacking Rockbound Pass, Desolation Wilderness
         </h3>
-        <div class="archive-meta"><span title='2024-08-03 13:17:20 -0500 -0500'>August 3, 2024</span>&nbsp;·&nbsp;6 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-08-03T13:17:20-05:00'>August 3, 2024</span>&nbsp;·&nbsp;<span>6 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Backpacking Rockbound Pass, Desolation Wilderness" href="https://jeremyr.blog/posts/photos/2024-07-rockbound/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">July<sup class="archive-count">&nbsp;&nbsp;2</sup></h3>
+    <h3 class="archive-month-header" id="2024-July">
+      <a class="archive-header-link" href="#2024-July">July</a>
+      <sup class="archive-count">&nbsp;2</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Docksiders, Monona Terrace
+        <h3 class="archive-entry-title entry-hint-parent">Docksiders, Monona Terrace
         </h3>
-        <div class="archive-meta"><span title='2024-07-11 22:11:37 -0500 -0500'>July 11, 2024</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-07-11T22:11:37-05:00'>July 11, 2024</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Docksiders, Monona Terrace" href="https://jeremyr.blog/posts/jazz/2024-07-docksiders/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Prairie Flowers
+        <h3 class="archive-entry-title entry-hint-parent">Prairie Flowers
         </h3>
-        <div class="archive-meta"><span title='2024-07-05 15:34:45 -0500 -0500'>July 5, 2024</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-07-05T15:34:45-05:00'>July 5, 2024</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Prairie Flowers" href="https://jeremyr.blog/posts/photos/2024-07-prairieflowers/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">June<sup class="archive-count">&nbsp;&nbsp;7</sup></h3>
+    <h3 class="archive-month-header" id="2024-June">
+      <a class="archive-header-link" href="#2024-June">June</a>
+      <sup class="archive-count">&nbsp;7</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Dog Park @ Prairie Moraine
+        <h3 class="archive-entry-title entry-hint-parent">Dog Park @ Prairie Moraine
         </h3>
-        <div class="archive-meta"><span title='2024-06-29 14:17:33 -0500 -0500'>June 29, 2024</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-06-29T14:17:33-05:00'>June 29, 2024</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Dog Park @ Prairie Moraine" href="https://jeremyr.blog/posts/photos/2024-06-prairiemoraine/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Olbrich Botanical Garden
+        <h3 class="archive-entry-title entry-hint-parent">Olbrich Botanical Garden
         </h3>
-        <div class="archive-meta"><span title='2024-06-19 22:45:03 -0500 -0500'>June 19, 2024</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-06-19T22:45:03-05:00'>June 19, 2024</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Olbrich Botanical Garden" href="https://jeremyr.blog/posts/photos/2024-06-botanical/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Orrin Evans Quartet
+        <h3 class="archive-entry-title entry-hint-parent">Orrin Evans Quartet
         </h3>
-        <div class="archive-meta"><span title='2024-06-16 07:46:51 -0500 -0500'>June 16, 2024</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-06-16T07:46:51-05:00'>June 16, 2024</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Orrin Evans Quartet" href="https://jeremyr.blog/posts/jazz/2024-06-orrinevans/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Miguel Zenón and Luis Perdomo
+        <h3 class="archive-entry-title entry-hint-parent">Miguel Zenón and Luis Perdomo
         </h3>
-        <div class="archive-meta"><span title='2024-06-11 08:24:42 -0500 -0500'>June 11, 2024</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-06-11T08:24:42-05:00'>June 11, 2024</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Miguel Zenón and Luis Perdomo" href="https://jeremyr.blog/posts/jazz/2024-zenonperdomo/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Fools&rsquo; Flotilla: A Madison Tradition
+        <h3 class="archive-entry-title entry-hint-parent">Fools&rsquo; Flotilla: A Madison Tradition
         </h3>
-        <div class="archive-meta"><span title='2024-06-09 21:16:39 -0500 -0500'>June 9, 2024</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-06-09T21:16:39-05:00'>June 9, 2024</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Fools&#39; Flotilla: A Madison Tradition" href="https://jeremyr.blog/posts/photos/2024-06-foolsflotilla/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Raul Midón - Madison Jazz Festival
+        <h3 class="archive-entry-title entry-hint-parent">Raul Midón - Madison Jazz Festival
         </h3>
-        <div class="archive-meta"><span title='2024-06-09 07:40:41 -0500 -0500'>June 9, 2024</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-06-09T07:40:41-05:00'>June 9, 2024</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Raul Midón - Madison Jazz Festival" href="https://jeremyr.blog/posts/jazz/2024-raulmidon/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Train at Breese Stevens
+        <h3 class="archive-entry-title entry-hint-parent">Train at Breese Stevens
         </h3>
-        <div class="archive-meta"><span title='2024-06-08 10:03:09 -0500 -0500'>June 8, 2024</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-06-08T10:03:09-05:00'>June 8, 2024</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Train at Breese Stevens" href="https://jeremyr.blog/posts/jazz/2024-trainmadison/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">May<sup class="archive-count">&nbsp;&nbsp;1</sup></h3>
+    <h3 class="archive-month-header" id="2024-May">
+      <a class="archive-header-link" href="#2024-May">May</a>
+      <sup class="archive-count">&nbsp;1</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">2024 Family Colorado Trip
+        <h3 class="archive-entry-title entry-hint-parent">2024 Family Colorado Trip
         </h3>
-        <div class="archive-meta"><span title='2024-05-07 22:21:05 -0700 PDT'>May 7, 2024</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-05-07T22:21:05-07:00'>May 7, 2024</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to 2024 Family Colorado Trip" href="https://jeremyr.blog/posts/photos/2024-colorado/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">April<sup class="archive-count">&nbsp;&nbsp;1</sup></h3>
+    <h3 class="archive-month-header" id="2024-April">
+      <a class="archive-header-link" href="#2024-April">April</a>
+      <sup class="archive-count">&nbsp;1</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Edgewood in April
+        <h3 class="archive-entry-title entry-hint-parent">Edgewood in April
         </h3>
-        <div class="archive-meta"><span title='2024-04-27 15:45:35 -0700 PDT'>April 27, 2024</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-04-27T15:45:35-07:00'>April 27, 2024</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Edgewood in April" href="https://jeremyr.blog/posts/photos/2024-edgewood/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">March<sup class="archive-count">&nbsp;&nbsp;4</sup></h3>
+    <h3 class="archive-month-header" id="2024-March">
+      <a class="archive-header-link" href="#2024-March">March</a>
+      <sup class="archive-count">&nbsp;4</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Ethan Iverson Trio
+        <h3 class="archive-entry-title entry-hint-parent">Ethan Iverson Trio
         </h3>
-        <div class="archive-meta"><span title='2024-03-30 00:00:00 +0000 UTC'>March 30, 2024</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-03-30T00:00:00+00:00'>March 30, 2024</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Ethan Iverson Trio" href="https://jeremyr.blog/posts/jazz/2024-03-ethaniverson/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Ravi Coltrane, two sets
+        <h3 class="archive-entry-title entry-hint-parent">Ravi Coltrane, two sets
         </h3>
-        <div class="archive-meta"><span title='2024-03-28 07:37:50 -0700 PDT'>March 28, 2024</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-03-28T07:37:50-07:00'>March 28, 2024</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Ravi Coltrane, two sets" href="https://jeremyr.blog/posts/jazz/2024-03-ravicontrane/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Death Valley Road Trip
+        <h3 class="archive-entry-title entry-hint-parent">Death Valley Road Trip
         </h3>
-        <div class="archive-meta"><span title='2024-03-25 22:19:46 -0700 PDT'>March 25, 2024</span>&nbsp;·&nbsp;7 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-03-25T22:19:46-07:00'>March 25, 2024</span>&nbsp;·&nbsp;<span>7 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Death Valley Road Trip" href="https://jeremyr.blog/posts/photos/2024-03-deathvalley/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Marcus Miller at SF Jazz
+        <h3 class="archive-entry-title entry-hint-parent">Marcus Miller at SF Jazz
         </h3>
-        <div class="archive-meta"><span title='2024-03-16 08:39:36 -0700 PDT'>March 16, 2024</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-03-16T08:39:36-07:00'>March 16, 2024</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Marcus Miller at SF Jazz" href="https://jeremyr.blog/posts/jazz/2024-03-marcusmiller/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">February<sup class="archive-count">&nbsp;&nbsp;2</sup></h3>
+    <h3 class="archive-month-header" id="2024-February">
+      <a class="archive-header-link" href="#2024-February">February</a>
+      <sup class="archive-count">&nbsp;2</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Vancouver AAAI Conference
+        <h3 class="archive-entry-title entry-hint-parent">Vancouver AAAI Conference
         </h3>
-        <div class="archive-meta"><span title='2024-02-29 08:25:48 -0800 PST'>February 29, 2024</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-02-29T08:25:48-08:00'>February 29, 2024</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Vancouver AAAI Conference" href="https://jeremyr.blog/posts/photos/2024-02-vancouver/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Delfayo Marsalis
+        <h3 class="archive-entry-title entry-hint-parent">Delfayo Marsalis
         </h3>
-        <div class="archive-meta"><span title='2024-02-04 19:43:34 -0800 PST'>February 4, 2024</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-02-04T19:43:34-08:00'>February 4, 2024</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Delfayo Marsalis" href="https://jeremyr.blog/posts/jazz/2024-02-delfayomarsalis/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">January<sup class="archive-count">&nbsp;&nbsp;7</sup></h3>
+    <h3 class="archive-month-header" id="2024-January">
+      <a class="archive-header-link" href="#2024-January">January</a>
+      <sup class="archive-count">&nbsp;7</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Linda May Han Oh Quintet
+        <h3 class="archive-entry-title entry-hint-parent">Linda May Han Oh Quintet
         </h3>
-        <div class="archive-meta"><span title='2024-01-28 22:17:34 -0800 PST'>January 28, 2024</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-01-28T22:17:34-08:00'>January 28, 2024</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Linda May Han Oh Quintet" href="https://jeremyr.blog/posts/jazz/2024-01-lindamayhanoh/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Julian Lage Tribute to Jim Hall
+        <h3 class="archive-entry-title entry-hint-parent">Julian Lage Tribute to Jim Hall
         </h3>
-        <div class="archive-meta"><span title='2024-01-22 10:19:46 -0800 PST'>January 22, 2024</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-01-22T10:19:46-08:00'>January 22, 2024</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Julian Lage Tribute to Jim Hall" href="https://jeremyr.blog/posts/jazz/2024-01-julianlage/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">January in New York City
+        <h3 class="archive-entry-title entry-hint-parent">January in New York City
         </h3>
-        <div class="archive-meta"><span title='2024-01-19 21:34:46 -0500 -0500'>January 19, 2024</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-01-19T21:34:46-05:00'>January 19, 2024</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to January in New York City" href="https://jeremyr.blog/posts/photos/2024-january-nyc/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Harlem Gospel Choir
+        <h3 class="archive-entry-title entry-hint-parent">Harlem Gospel Choir
         </h3>
-        <div class="archive-meta"><span title='2024-01-15 19:51:41 -0500 -0500'>January 15, 2024</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-01-15T19:51:41-05:00'>January 15, 2024</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Harlem Gospel Choir" href="https://jeremyr.blog/posts/jazz/2024-01-harlemgospelchoir/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Meshell Ndegeocello
+        <h3 class="archive-entry-title entry-hint-parent">Meshell Ndegeocello
         </h3>
-        <div class="archive-meta"><span title='2024-01-15 10:59:12 -0500 -0500'>January 15, 2024</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-01-15T10:59:12-05:00'>January 15, 2024</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Meshell Ndegeocello" href="https://jeremyr.blog/posts/jazz/2024-01-meshell/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Kris Davis at the Village Vanguard
+        <h3 class="archive-entry-title entry-hint-parent">Kris Davis at the Village Vanguard
         </h3>
-        <div class="archive-meta"><span title='2024-01-14 20:25:24 -0500 -0500'>January 14, 2024</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-01-14T20:25:24-05:00'>January 14, 2024</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Kris Davis at the Village Vanguard" href="https://jeremyr.blog/posts/jazz/2024-01-krisdavis/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Jazzmeia Horn, New Year&rsquo;s Eve
+        <h3 class="archive-entry-title entry-hint-parent">Jazzmeia Horn, New Year&rsquo;s Eve
         </h3>
-        <div class="archive-meta"><span title='2024-01-01 17:37:24 -0500 -0500'>January 1, 2024</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2024-01-01T17:37:24-05:00'>January 1, 2024</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Jazzmeia Horn, New Year&#39;s Eve" href="https://jeremyr.blog/posts/jazz/2023-12-jazzmeia/"></a>
       </div>
     </div>
   </div>
 </div>
 <div class="archive-year">
-  <h2 class="archive-year-header">2023<sup class="archive-count">&nbsp;&nbsp;37</sup>
+  <h2 class="archive-year-header" id="2023">
+    <a class="archive-header-link" href="#2023">2023</a>
+    <sup class="archive-count">&nbsp;37</sup>
   </h2>
   <div class="archive-month">
-    <h3 class="archive-month-header">December<sup class="archive-count">&nbsp;&nbsp;3</sup></h3>
+    <h3 class="archive-month-header" id="2023-December">
+      <a class="archive-header-link" href="#2023-December">December</a>
+      <sup class="archive-count">&nbsp;3</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Tidal Basin at Night
+        <h3 class="archive-entry-title entry-hint-parent">Tidal Basin at Night
         </h3>
-        <div class="archive-meta"><span title='2023-12-28 22:38:19 -0500 -0500'>December 28, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-12-28T22:38:19-05:00'>December 28, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Tidal Basin at Night" href="https://jeremyr.blog/posts/photos/2023-tidalbasinnight/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Alexandria Dog Walk
+        <h3 class="archive-entry-title entry-hint-parent">Alexandria Dog Walk
         </h3>
-        <div class="archive-meta"><span title='2023-12-17 14:51:47 -0500 -0500'>December 17, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-12-17T14:51:47-05:00'>December 17, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Alexandria Dog Walk" href="https://jeremyr.blog/posts/photos/2023-alexandria/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Nate Smith&rsquo;s Superstar Quartet
+        <h3 class="archive-entry-title entry-hint-parent">Nate Smith&rsquo;s Superstar Quartet
         </h3>
-        <div class="archive-meta"><span title='2023-12-01 22:57:19 -0500 -0500'>December 1, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-12-01T22:57:19-05:00'>December 1, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Nate Smith&#39;s Superstar Quartet" href="https://jeremyr.blog/posts/jazz/2023-12-natesmith/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">November<sup class="archive-count">&nbsp;&nbsp;3</sup></h3>
+    <h3 class="archive-month-header" id="2023-November">
+      <a class="archive-header-link" href="#2023-November">November</a>
+      <sup class="archive-count">&nbsp;3</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Billy Joel at Madison Square Garden
+        <h3 class="archive-entry-title entry-hint-parent">Billy Joel at Madison Square Garden
         </h3>
-        <div class="archive-meta"><span title='2023-11-25 22:33:53 -0500 -0500'>November 25, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-11-25T22:33:53-05:00'>November 25, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Billy Joel at Madison Square Garden" href="https://jeremyr.blog/posts/jazz/2023-11-billyjoel/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Romeo and Juliet Opera
+        <h3 class="archive-entry-title entry-hint-parent">Romeo and Juliet Opera
         </h3>
-        <div class="archive-meta"><span title='2023-11-19 18:33:38 -0500 -0500'>November 19, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-11-19T18:33:38-05:00'>November 19, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Romeo and Juliet Opera" href="https://jeremyr.blog/posts/jazz/2023-11-romeoandjuliet/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Tierra Grande: New Mexico
+        <h3 class="archive-entry-title entry-hint-parent">Tierra Grande: New Mexico
         </h3>
-        <div class="archive-meta"><span title='2023-11-13 22:21:42 -0500 -0500'>November 13, 2023</span>&nbsp;·&nbsp;4 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-11-13T22:21:42-05:00'>November 13, 2023</span>&nbsp;·&nbsp;<span>4 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Tierra Grande: New Mexico" href="https://jeremyr.blog/posts/photos/2023-newmexico/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">September<sup class="archive-count">&nbsp;&nbsp;3</sup></h3>
+    <h3 class="archive-month-header" id="2023-September">
+      <a class="archive-header-link" href="#2023-September">September</a>
+      <sup class="archive-count">&nbsp;3</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Backpacking in the Desolation Wilderness
+        <h3 class="archive-entry-title entry-hint-parent">Backpacking in the Desolation Wilderness
         </h3>
-        <div class="archive-meta"><span title='2023-09-16 09:58:03 -0700 PDT'>September 16, 2023</span>&nbsp;·&nbsp;6 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-09-16T09:58:03-07:00'>September 16, 2023</span>&nbsp;·&nbsp;<span>6 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Backpacking in the Desolation Wilderness" href="https://jeremyr.blog/posts/photos/2023-desolationwilderness/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Bebel Gilberto
+        <h3 class="archive-entry-title entry-hint-parent">Bebel Gilberto
         </h3>
-        <div class="archive-meta"><span title='2023-09-16 09:33:44 -0700 PDT'>September 16, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-09-16T09:33:44-07:00'>September 16, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Bebel Gilberto" href="https://jeremyr.blog/posts/jazz/2023-09-bebelgilberto/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Shakti 50th Anniversary Tour
+        <h3 class="archive-entry-title entry-hint-parent">Shakti 50th Anniversary Tour
         </h3>
-        <div class="archive-meta"><span title='2023-09-13 22:07:45 -0700 PDT'>September 13, 2023</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-09-13T22:07:45-07:00'>September 13, 2023</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Shakti 50th Anniversary Tour" href="https://jeremyr.blog/posts/jazz/2023-09-shakti/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">August<sup class="archive-count">&nbsp;&nbsp;3</sup></h3>
+    <h3 class="archive-month-header" id="2023-August">
+      <a class="archive-header-link" href="#2023-August">August</a>
+      <sup class="archive-count">&nbsp;3</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Portugal: Favorite Photos and Stories
+        <h3 class="archive-entry-title entry-hint-parent">Portugal: Favorite Photos and Stories
         </h3>
-        <div class="archive-meta"><span title='2023-08-13 22:42:20 -0700 PDT'>August 13, 2023</span>&nbsp;·&nbsp;7 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-08-13T22:42:20-07:00'>August 13, 2023</span>&nbsp;·&nbsp;<span>7 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Portugal: Favorite Photos and Stories" href="https://jeremyr.blog/posts/photos/2023-portugalstories/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">San Jose Jazz &lsquo;23
+        <h3 class="archive-entry-title entry-hint-parent">San Jose Jazz &lsquo;23
         </h3>
-        <div class="archive-meta"><span title='2023-08-12 23:35:50 -0700 PDT'>August 12, 2023</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-08-12T23:35:50-07:00'>August 12, 2023</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to San Jose Jazz &#39;23" href="https://jeremyr.blog/posts/jazz/2023-08-sanjosejazz/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Buddy Guy at Stern Grove
+        <h3 class="archive-entry-title entry-hint-parent">Buddy Guy at Stern Grove
         </h3>
-        <div class="archive-meta"><span title='2023-08-07 22:04:08 -0700 PDT'>August 7, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-08-07T22:04:08-07:00'>August 7, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Buddy Guy at Stern Grove" href="https://jeremyr.blog/posts/jazz/2023-08-buddyguy/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">July<sup class="archive-count">&nbsp;&nbsp;7</sup></h3>
+    <h3 class="archive-month-header" id="2023-July">
+      <a class="archive-header-link" href="#2023-July">July</a>
+      <sup class="archive-count">&nbsp;7</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Anat Cohen and Romero Lubambo Duo
+        <h3 class="archive-entry-title entry-hint-parent">Anat Cohen and Romero Lubambo Duo
         </h3>
-        <div class="archive-meta"><span title='2023-07-29 00:00:00 +0000 UTC'>July 29, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-07-29T00:00:00+00:00'>July 29, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Anat Cohen and Romero Lubambo Duo" href="https://jeremyr.blog/posts/jazz/2023-07-anatcohen/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Magical Madeira
+        <h3 class="archive-entry-title entry-hint-parent">Magical Madeira
         </h3>
-        <div class="archive-meta"><span title='2023-07-28 00:00:00 +0000 UTC'>July 28, 2023</span>&nbsp;·&nbsp;5 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-07-28T00:00:00+00:00'>July 28, 2023</span>&nbsp;·&nbsp;<span>5 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Magical Madeira" href="https://jeremyr.blog/posts/photos/2023-madiera/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Jaimeo Brown Transcendence
+        <h3 class="archive-entry-title entry-hint-parent">Jaimeo Brown Transcendence
         </h3>
-        <div class="archive-meta"><span title='2023-07-26 20:08:33 -0700 PDT'>July 26, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-07-26T20:08:33-07:00'>July 26, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Jaimeo Brown Transcendence" href="https://jeremyr.blog/posts/jazz/2023-transcendence/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Micah San Francisco Half-Marathon
+        <h3 class="archive-entry-title entry-hint-parent">Micah San Francisco Half-Marathon
         </h3>
-        <div class="archive-meta"><span title='2023-07-23 11:14:24 -0700 PDT'>July 23, 2023</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-07-23T11:14:24-07:00'>July 23, 2023</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Micah San Francisco Half-Marathon" href="https://jeremyr.blog/posts/photos/2023-07-micahsfmarathon/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Pluto Juice at Stanford Jazz Workshop
+        <h3 class="archive-entry-title entry-hint-parent">Pluto Juice at Stanford Jazz Workshop
         </h3>
-        <div class="archive-meta"><span title='2023-07-18 08:44:00 -0700 PDT'>July 18, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-07-18T08:44:00-07:00'>July 18, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Pluto Juice at Stanford Jazz Workshop" href="https://jeremyr.blog/posts/jazz/2023-plutojuice/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Hiking Windy Hill with Ollie
+        <h3 class="archive-entry-title entry-hint-parent">Hiking Windy Hill with Ollie
         </h3>
-        <div class="archive-meta"><span title='2023-07-16 14:41:27 -0700 PDT'>July 16, 2023</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-07-16T14:41:27-07:00'>July 16, 2023</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Hiking Windy Hill with Ollie" href="https://jeremyr.blog/posts/photos/2023-07-windyhill/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Greenport, NY Shipyard
+        <h3 class="archive-entry-title entry-hint-parent">Greenport, NY Shipyard
         </h3>
-        <div class="archive-meta"><span title='2023-07-03 21:41:38 -0400 -0400'>July 3, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-07-03T21:41:38-04:00'>July 3, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Greenport, NY Shipyard" href="https://jeremyr.blog/posts/photos/2023-greenport/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">June<sup class="archive-count">&nbsp;&nbsp;2</sup></h3>
+    <h3 class="archive-month-header" id="2023-June">
+      <a class="archive-header-link" href="#2023-June">June</a>
+      <sup class="archive-count">&nbsp;2</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Marcus Miller
+        <h3 class="archive-entry-title entry-hint-parent">Marcus Miller
         </h3>
-        <div class="archive-meta"><span title='2023-06-09 00:00:00 +0000 UTC'>June 9, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-06-09T00:00:00+00:00'>June 9, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Marcus Miller" href="https://jeremyr.blog/posts/jazz/2023-marcusmiller/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Yussef Dayes
+        <h3 class="archive-entry-title entry-hint-parent">Yussef Dayes
         </h3>
-        <div class="archive-meta"><span title='2023-06-03 00:00:00 +0000 UTC'>June 3, 2023</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-06-03T00:00:00+00:00'>June 3, 2023</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Yussef Dayes" href="https://jeremyr.blog/posts/jazz/2023-yussefdayes/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">May<sup class="archive-count">&nbsp;&nbsp;3</sup></h3>
+    <h3 class="archive-month-header" id="2023-May">
+      <a class="archive-header-link" href="#2023-May">May</a>
+      <sup class="archive-count">&nbsp;3</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">La Bohème
+        <h3 class="archive-entry-title entry-hint-parent">La Bohème
         </h3>
-        <div class="archive-meta"><span title='2023-05-29 08:09:26 -0400 -0400'>May 29, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-05-29T08:09:26-04:00'>May 29, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to La Bohème" href="https://jeremyr.blog/posts/jazz/2023-laboheme/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">David Sanchez
+        <h3 class="archive-entry-title entry-hint-parent">David Sanchez
         </h3>
-        <div class="archive-meta"><span title='2023-05-29 07:57:21 -0400 -0400'>May 29, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-05-29T07:57:21-04:00'>May 29, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to David Sanchez" href="https://jeremyr.blog/posts/jazz/2023-davidsanchez/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">2023 Abdullah Ibrahim
+        <h3 class="archive-entry-title entry-hint-parent">2023 Abdullah Ibrahim
         </h3>
-        <div class="archive-meta"><span title='2023-05-01 08:03:19 -0400 -0400'>May 1, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-05-01T08:03:19-04:00'>May 1, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to 2023 Abdullah Ibrahim" href="https://jeremyr.blog/posts/jazz/2023-abdullah-ibrahim/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">April<sup class="archive-count">&nbsp;&nbsp;2</sup></h3>
+    <h3 class="archive-month-header" id="2023-April">
+      <a class="archive-header-link" href="#2023-April">April</a>
+      <sup class="archive-count">&nbsp;2</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Petworth Porchfest &lsquo;23
+        <h3 class="archive-entry-title entry-hint-parent">Petworth Porchfest &lsquo;23
         </h3>
-        <div class="archive-meta"><span title='2023-04-30 11:17:01 -0400 -0400'>April 30, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-04-30T11:17:01-04:00'>April 30, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Petworth Porchfest &#39;23" href="https://jeremyr.blog/posts/jazz/2023-petworthporchfest/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">NEA Jazz Masters
+        <h3 class="archive-entry-title entry-hint-parent">NEA Jazz Masters
         </h3>
-        <div class="archive-meta"><span title='2023-04-01 10:18:49 -0400 -0400'>April 1, 2023</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-04-01T10:18:49-04:00'>April 1, 2023</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to NEA Jazz Masters" href="https://jeremyr.blog/posts/jazz/2023-neajazzmasters/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">March<sup class="archive-count">&nbsp;&nbsp;4</sup></h3>
+    <h3 class="archive-month-header" id="2023-March">
+      <a class="archive-header-link" href="#2023-March">March</a>
+      <sup class="archive-count">&nbsp;4</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">2023 Cherry Blossoms, DC
+        <h3 class="archive-entry-title entry-hint-parent">2023 Cherry Blossoms, DC
         </h3>
-        <div class="archive-meta"><span title='2023-03-26 00:00:00 +0000 UTC'>March 26, 2023</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-03-26T00:00:00+00:00'>March 26, 2023</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to 2023 Cherry Blossoms, DC" href="https://jeremyr.blog/posts/photos/2023-cherry-blossoms/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Jake Shimabukuru
+        <h3 class="archive-entry-title entry-hint-parent">Jake Shimabukuru
         </h3>
-        <div class="archive-meta"><span title='2023-03-09 18:36:59 -0800 PST'>March 9, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-03-09T18:36:59-08:00'>March 9, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Jake Shimabukuru" href="https://jeremyr.blog/posts/jazz/2023-jake/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Maria Schneider Orchestra
+        <h3 class="archive-entry-title entry-hint-parent">Maria Schneider Orchestra
         </h3>
-        <div class="archive-meta"><span title='2023-03-03 23:47:12 -0800 PST'>March 3, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-03-03T23:47:12-08:00'>March 3, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Maria Schneider Orchestra" href="https://jeremyr.blog/posts/jazz/2023-mariaschneider/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Micah on Trombone
+        <h3 class="archive-entry-title entry-hint-parent">Micah on Trombone
         </h3>
-        <div class="archive-meta"><span title='2023-03-01 16:58:52 -0800 PST'>March 1, 2023</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-03-01T16:58:52-08:00'>March 1, 2023</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Micah on Trombone" href="https://jeremyr.blog/posts/jazz/2023-02-micah/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">February<sup class="archive-count">&nbsp;&nbsp;4</sup></h3>
+    <h3 class="archive-month-header" id="2023-February">
+      <a class="archive-header-link" href="#2023-February">February</a>
+      <sup class="archive-count">&nbsp;4</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Mavis Staples
+        <h3 class="archive-entry-title entry-hint-parent">Mavis Staples
         </h3>
-        <div class="archive-meta"><span title='2023-02-20 00:00:00 +0000 UTC'>February 20, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-02-20T00:00:00+00:00'>February 20, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Mavis Staples" href="https://jeremyr.blog/posts/jazz/2023mavisstaples/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Pride And Joy SF
+        <h3 class="archive-entry-title entry-hint-parent">Pride And Joy SF
         </h3>
-        <div class="archive-meta"><span title='2023-02-18 17:48:24 -0800 PST'>February 18, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-02-18T17:48:24-08:00'>February 18, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Pride And Joy SF" href="https://jeremyr.blog/posts/jazz/2023prideandjoy/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Bach Dynamite Fundraiser
+        <h3 class="archive-entry-title entry-hint-parent">Bach Dynamite Fundraiser
         </h3>
-        <div class="archive-meta"><span title='2023-02-11 00:00:00 +0000 UTC'>February 11, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-02-11T00:00:00+00:00'>February 11, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Bach Dynamite Fundraiser" href="https://jeremyr.blog/posts/jazz/2023bachfundraiser/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Fred Armisen
+        <h3 class="archive-entry-title entry-hint-parent">Fred Armisen
         </h3>
-        <div class="archive-meta"><span title='2023-02-01 00:00:00 +0000 UTC'>February 1, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-02-01T00:00:00+00:00'>February 1, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Fred Armisen" href="https://jeremyr.blog/posts/jazz/2023fredarmisten/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">January<sup class="archive-count">&nbsp;&nbsp;3</sup></h3>
+    <h3 class="archive-month-header" id="2023-January">
+      <a class="archive-header-link" href="#2023-January">January</a>
+      <sup class="archive-count">&nbsp;3</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Gordon Goodwin&rsquo;s Big Phat Band
+        <h3 class="archive-entry-title entry-hint-parent">Gordon Goodwin&rsquo;s Big Phat Band
         </h3>
-        <div class="archive-meta"><span title='2023-01-28 00:00:00 +0000 UTC'>January 28, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-01-28T00:00:00+00:00'>January 28, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Gordon Goodwin&#39;s Big Phat Band" href="https://jeremyr.blog/posts/jazz/2023phatband/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Petty Theft
+        <h3 class="archive-entry-title entry-hint-parent">Petty Theft
         </h3>
-        <div class="archive-meta"><span title='2023-01-21 00:00:00 +0000 UTC'>January 21, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-01-21T00:00:00+00:00'>January 21, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Petty Theft" href="https://jeremyr.blog/posts/jazz/2023pettytheft/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Stanley Clarke&rsquo;s Tribute to Chick Corea
+        <h3 class="archive-entry-title entry-hint-parent">Stanley Clarke&rsquo;s Tribute to Chick Corea
         </h3>
-        <div class="archive-meta"><span title='2023-01-14 12:35:59 -0800 PST'>January 14, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2023-01-14T12:35:59-08:00'>January 14, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Stanley Clarke&#39;s Tribute to Chick Corea" href="https://jeremyr.blog/posts/jazz/2023stanleyclarke/"></a>
       </div>
     </div>
   </div>
 </div>
 <div class="archive-year">
-  <h2 class="archive-year-header">2022<sup class="archive-count">&nbsp;&nbsp;41</sup>
+  <h2 class="archive-year-header" id="2022">
+    <a class="archive-header-link" href="#2022">2022</a>
+    <sup class="archive-count">&nbsp;41</sup>
   </h2>
   <div class="archive-month">
-    <h3 class="archive-month-header">December<sup class="archive-count">&nbsp;&nbsp;3</sup></h3>
+    <h3 class="archive-month-header" id="2022-December">
+      <a class="archive-header-link" href="#2022-December">December</a>
+      <sup class="archive-count">&nbsp;3</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">2022 in 12 photos
+        <h3 class="archive-entry-title entry-hint-parent">2022 in 12 photos
         </h3>
-        <div class="archive-meta"><span title='2022-12-28 17:31:58 -0800 PST'>December 28, 2022</span>&nbsp;·&nbsp;4 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-12-28T17:31:58-08:00'>December 28, 2022</span>&nbsp;·&nbsp;<span>4 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to 2022 in 12 photos" href="https://jeremyr.blog/posts/photos/2022-bestof/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Asilomar
+        <h3 class="archive-entry-title entry-hint-parent">Asilomar
         </h3>
-        <div class="archive-meta"><span title='2022-12-17 21:38:03 -0800 PST'>December 17, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-12-17T21:38:03-08:00'>December 17, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Asilomar" href="https://jeremyr.blog/posts/photos/202212-asilomar/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Julian Lage Trio
+        <h3 class="archive-entry-title entry-hint-parent">Julian Lage Trio
         </h3>
-        <div class="archive-meta"><span title='2022-12-01 07:31:51 -0500 -0500'>December 1, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-12-01T07:31:51-05:00'>December 1, 2022</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Julian Lage Trio" href="https://jeremyr.blog/posts/jazz/2022julianlage/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">November<sup class="archive-count">&nbsp;&nbsp;3</sup></h3>
+    <h3 class="archive-month-header" id="2022-November">
+      <a class="archive-header-link" href="#2022-November">November</a>
+      <sup class="archive-count">&nbsp;3</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Charged Particles, Music of Michael Brecker
+        <h3 class="archive-entry-title entry-hint-parent">Charged Particles, Music of Michael Brecker
         </h3>
-        <div class="archive-meta"><span title='2022-11-12 00:00:00 +0000 UTC'>November 12, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-11-12T00:00:00+00:00'>November 12, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Charged Particles, Music of Michael Brecker" href="https://jeremyr.blog/posts/jazz/2022chargedparticles/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Lisa Fischer with Grand Baton
+        <h3 class="archive-entry-title entry-hint-parent">Lisa Fischer with Grand Baton
         </h3>
-        <div class="archive-meta"><span title='2022-11-10 00:00:00 +0000 UTC'>November 10, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-11-10T00:00:00+00:00'>November 10, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Lisa Fischer with Grand Baton" href="https://jeremyr.blog/posts/jazz/2022lisafischer/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Top of Washington Monument
+        <h3 class="archive-entry-title entry-hint-parent">Top of Washington Monument
         </h3>
-        <div class="archive-meta"><span title='2022-11-08 20:16:46 -0500 -0500'>November 8, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-11-08T20:16:46-05:00'>November 8, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Top of Washington Monument" href="https://jeremyr.blog/posts/photos/202211-topofwashington/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">October<sup class="archive-count">&nbsp;&nbsp;4</sup></h3>
+    <h3 class="archive-month-header" id="2022-October">
+      <a class="archive-header-link" href="#2022-October">October</a>
+      <sup class="archive-count">&nbsp;4</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Fall in Rock Creek
+        <h3 class="archive-entry-title entry-hint-parent">Fall in Rock Creek
         </h3>
-        <div class="archive-meta"><span title='2022-10-30 18:02:05 -0400 -0400'>October 30, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-10-30T18:02:05-04:00'>October 30, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Fall in Rock Creek" href="https://jeremyr.blog/posts/photos/202210-rockcreek/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Autumn Leaves @ Cacoctin Mountain
+        <h3 class="archive-entry-title entry-hint-parent">Autumn Leaves @ Cacoctin Mountain
         </h3>
-        <div class="archive-meta"><span title='2022-10-23 21:28:15 -0400 -0400'>October 23, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-10-23T21:28:15-04:00'>October 23, 2022</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Autumn Leaves @ Cacoctin Mountain" href="https://jeremyr.blog/posts/photos/202210-cacoctin/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Annapolis on a Fall Day
+        <h3 class="archive-entry-title entry-hint-parent">Annapolis on a Fall Day
         </h3>
-        <div class="archive-meta"><span title='2022-10-16 16:48:15 -0400 -0400'>October 16, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-10-16T16:48:15-04:00'>October 16, 2022</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Annapolis on a Fall Day" href="https://jeremyr.blog/posts/photos/202210-annapolis/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Great Falls
+        <h3 class="archive-entry-title entry-hint-parent">Great Falls
         </h3>
-        <div class="archive-meta"><span title='2022-10-10 20:11:58 -0400 -0400'>October 10, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-10-10T20:11:58-04:00'>October 10, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Great Falls" href="https://jeremyr.blog/posts/photos/202210-greatfalls/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">September<sup class="archive-count">&nbsp;&nbsp;6</sup></h3>
+    <h3 class="archive-month-header" id="2022-September">
+      <a class="archive-header-link" href="#2022-September">September</a>
+      <sup class="archive-count">&nbsp;6</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Al Di Meola
+        <h3 class="archive-entry-title entry-hint-parent">Al Di Meola
         </h3>
-        <div class="archive-meta"><span title='2022-09-21 07:47:41 -0400 -0400'>September 21, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-09-21T07:47:41-04:00'>September 21, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Al Di Meola " href="https://jeremyr.blog/posts/jazz/2022aldimeola/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Bill Frisell at the Freight &amp; Salvage
+        <h3 class="archive-entry-title entry-hint-parent">Bill Frisell at the Freight &amp; Salvage
         </h3>
-        <div class="archive-meta"><span title='2022-09-11 09:02:28 -0700 PDT'>September 11, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
-        <a class="entry-link" aria-label="post link to Bill Frisell at the Freight & Salvage" href="https://jeremyr.blog/posts/jazz/2022billfrisell/"></a>
+        <div class="archive-meta">
+
+<span title='2022-09-11T09:02:28-07:00'>September 11, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
+        <a class="entry-link" aria-label="post link to Bill Frisell at the Freight &amp; Salvage" href="https://jeremyr.blog/posts/jazz/2022billfrisell/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Rainbow Falls and Devil&rsquo;s Postpile
+        <h3 class="archive-entry-title entry-hint-parent">Rainbow Falls and Devil&rsquo;s Postpile
         </h3>
-        <div class="archive-meta"><span title='2022-09-06 00:00:00 +0000 UTC'>September 6, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-09-06T00:00:00+00:00'>September 6, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Rainbow Falls and Devil&#39;s Postpile" href="https://jeremyr.blog/posts/photos/202209-devilspostpile/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">A Lake Ediza Story
+        <h3 class="archive-entry-title entry-hint-parent">A Lake Ediza Story
         </h3>
-        <div class="archive-meta"><span title='2022-09-05 00:00:00 +0000 UTC'>September 5, 2022</span>&nbsp;·&nbsp;5 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-09-05T00:00:00+00:00'>September 5, 2022</span>&nbsp;·&nbsp;<span>5 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to A Lake Ediza Story" href="https://jeremyr.blog/posts/photos/202209-35yearsago/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Ansel Adams Wilderness
+        <h3 class="archive-entry-title entry-hint-parent">Ansel Adams Wilderness
         </h3>
-        <div class="archive-meta"><span title='2022-09-04 00:00:00 +0000 UTC'>September 4, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-09-04T00:00:00+00:00'>September 4, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Ansel Adams Wilderness" href="https://jeremyr.blog/posts/photos/202209-anseladams/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Backpacking to Lake Ediza
+        <h3 class="archive-entry-title entry-hint-parent">Backpacking to Lake Ediza
         </h3>
-        <div class="archive-meta"><span title='2022-09-03 00:00:00 +0000 UTC'>September 3, 2022</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-09-03T00:00:00+00:00'>September 3, 2022</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Backpacking to Lake Ediza" href="https://jeremyr.blog/posts/photos/202209-lakeediza/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">August<sup class="archive-count">&nbsp;&nbsp;3</sup></h3>
+    <h3 class="archive-month-header" id="2022-August">
+      <a class="archive-header-link" href="#2022-August">August</a>
+      <sup class="archive-count">&nbsp;3</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">San Jose Jazz Summer Festival
+        <h3 class="archive-entry-title entry-hint-parent">San Jose Jazz Summer Festival
         </h3>
-        <div class="archive-meta"><span title='2022-08-16 23:37:46 -0700 PDT'>August 16, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-08-16T23:37:46-07:00'>August 16, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to San Jose Jazz Summer Festival" href="https://jeremyr.blog/posts/jazz/2022sanjosejazz/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">To the Top of Windy Hill
+        <h3 class="archive-entry-title entry-hint-parent">To the Top of Windy Hill
         </h3>
-        <div class="archive-meta"><span title='2022-08-14 10:34:09 -0700 PDT'>August 14, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-08-14T10:34:09-07:00'>August 14, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to To the Top of Windy Hill" href="https://jeremyr.blog/posts/photos/202208-windyhill/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">The Seagulls
+        <h3 class="archive-entry-title entry-hint-parent">The Seagulls
         </h3>
-        <div class="archive-meta"><span title='2022-08-07 08:08:49 -0700 PDT'>August 7, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-08-07T08:08:49-07:00'>August 7, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to The Seagulls" href="https://jeremyr.blog/posts/jazz/the-seagulls/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">July<sup class="archive-count">&nbsp;&nbsp;5</sup></h3>
+    <h3 class="archive-month-header" id="2022-July">
+      <a class="archive-header-link" href="#2022-July">July</a>
+      <sup class="archive-count">&nbsp;5</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">The Chicks at Shoreline
+        <h3 class="archive-entry-title entry-hint-parent">The Chicks at Shoreline
         </h3>
-        <div class="archive-meta"><span title='2022-07-31 08:41:10 -0700 PDT'>July 31, 2022</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-07-31T08:41:10-07:00'>July 31, 2022</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to The Chicks at Shoreline" href="https://jeremyr.blog/posts/jazz/the-chicks/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Kamasi Washington
+        <h3 class="archive-entry-title entry-hint-parent">Kamasi Washington
         </h3>
-        <div class="archive-meta"><span title='2022-07-28 09:55:55 -0700 PDT'>July 28, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-07-28T09:55:55-07:00'>July 28, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Kamasi Washington" href="https://jeremyr.blog/posts/jazz/kamasi-washington/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">James Francies and George Cables
+        <h3 class="archive-entry-title entry-hint-parent">James Francies and George Cables
         </h3>
-        <div class="archive-meta"><span title='2022-07-25 07:16:05 -0700 PDT'>July 25, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-07-25T07:16:05-07:00'>July 25, 2022</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to James Francies and George Cables" href="https://jeremyr.blog/posts/jazz/james-francies---george-cables/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">North Fork Sunset Drive
+        <h3 class="archive-entry-title entry-hint-parent">North Fork Sunset Drive
         </h3>
-        <div class="archive-meta"><span title='2022-07-19 23:04:17 -0400 -0400'>July 19, 2022</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-07-19T23:04:17-04:00'>July 19, 2022</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to North Fork Sunset Drive" href="https://jeremyr.blog/posts/photos/202207-mattitucksunset/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Family Clamming 2022
+        <h3 class="archive-entry-title entry-hint-parent">Family Clamming 2022
         </h3>
-        <div class="archive-meta"><span title='2022-07-15 22:06:21 -0400 -0400'>July 15, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-07-15T22:06:21-04:00'>July 15, 2022</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Family Clamming 2022" href="https://jeremyr.blog/posts/photos/202207-clamming2022/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">June<sup class="archive-count">&nbsp;&nbsp;3</sup></h3>
+    <h3 class="archive-month-header" id="2022-June">
+      <a class="archive-header-link" href="#2022-June">June</a>
+      <sup class="archive-count">&nbsp;3</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Tierney Sutton Paris Sessions
+        <h3 class="archive-entry-title entry-hint-parent">Tierney Sutton Paris Sessions
         </h3>
-        <div class="archive-meta"><span title='2022-06-28 10:59:25 -0700 PDT'>June 28, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-06-28T10:59:25-07:00'>June 28, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Tierney Sutton Paris Sessions" href="https://jeremyr.blog/posts/jazz/tierneyparissessions/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Whiskey Hillbillies at PV Palooza
+        <h3 class="archive-entry-title entry-hint-parent">Whiskey Hillbillies at PV Palooza
         </h3>
-        <div class="archive-meta"><span title='2022-06-11 22:00:16 -0700 PDT'>June 11, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-06-11T22:00:16-07:00'>June 11, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Whiskey Hillbillies at PV Palooza" href="https://jeremyr.blog/posts/jazz/202206-whiskeypalooza/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Micah and the Hard Boppers
+        <h3 class="archive-entry-title entry-hint-parent">Micah and the Hard Boppers
         </h3>
-        <div class="archive-meta"><span title='2022-06-10 09:00:25 -0700 PDT'>June 10, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-06-10T09:00:25-07:00'>June 10, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Micah and the Hard Boppers" href="https://jeremyr.blog/posts/jazz/202206-micahjazz/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">May<sup class="archive-count">&nbsp;&nbsp;4</sup></h3>
+    <h3 class="archive-month-header" id="2022-May">
+      <a class="archive-header-link" href="#2022-May">May</a>
+      <sup class="archive-count">&nbsp;4</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Micah&rsquo;s Delayed Commencement
+        <h3 class="archive-entry-title entry-hint-parent">Micah&rsquo;s Delayed Commencement
         </h3>
-        <div class="archive-meta"><span title='2022-05-19 22:18:44 -0400 -0400'>May 19, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-05-19T22:18:44-04:00'>May 19, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Micah&#39;s Delayed Commencement" href="https://jeremyr.blog/posts/photos/202205-micahcommence/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Womens March
+        <h3 class="archive-entry-title entry-hint-parent">Womens March
         </h3>
-        <div class="archive-meta"><span title='2022-05-14 21:24:17 -0400 -0400'>May 14, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-05-14T21:24:17-04:00'>May 14, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Womens March" href="https://jeremyr.blog/posts/photos/202205-womensmarch/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">B&amp;W Union Station
+        <h3 class="archive-entry-title entry-hint-parent">B&amp;W Union Station
         </h3>
-        <div class="archive-meta"><span title='2022-05-06 00:00:00 +0000 UTC'>May 6, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
-        <a class="entry-link" aria-label="post link to B&W Union Station" href="https://jeremyr.blog/posts/photos/202204-unionstation/"></a>
+        <div class="archive-meta">
+
+<span title='2022-05-06T00:00:00+00:00'>May 6, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
+        <a class="entry-link" aria-label="post link to B&amp;W Union Station" href="https://jeremyr.blog/posts/photos/202204-unionstation/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Danilo Peréz
+        <h3 class="archive-entry-title entry-hint-parent">Danilo Peréz
         </h3>
-        <div class="archive-meta"><span title='2022-05-01 11:15:18 -0400 -0400'>May 1, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-05-01T11:15:18-04:00'>May 1, 2022</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Danilo Peréz" href="https://jeremyr.blog/posts/jazz/202204-danilo/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">April<sup class="archive-count">&nbsp;&nbsp;9</sup></h3>
+    <h3 class="archive-month-header" id="2022-April">
+      <a class="archive-header-link" href="#2022-April">April</a>
+      <sup class="archive-count">&nbsp;9</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Petworth Porchfest
+        <h3 class="archive-entry-title entry-hint-parent">Petworth Porchfest
         </h3>
-        <div class="archive-meta"><span title='2022-04-30 22:40:17 -0400 -0400'>April 30, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-04-30T22:40:17-04:00'>April 30, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Petworth Porchfest" href="https://jeremyr.blog/posts/jazz/202204-porchfest/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Visiting the National Zoo with Mom
+        <h3 class="archive-entry-title entry-hint-parent">Visiting the National Zoo with Mom
         </h3>
-        <div class="archive-meta"><span title='2022-04-29 22:00:48 -0400 -0400'>April 29, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-04-29T22:00:48-04:00'>April 29, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Visiting the National Zoo with Mom" href="https://jeremyr.blog/posts/photos/202204-momzoo/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Ollie and Lola enjoying the beach
+        <h3 class="archive-entry-title entry-hint-parent">Ollie and Lola enjoying the beach
         </h3>
-        <div class="archive-meta"><span title='2022-04-21 23:05:51 -0400 -0400'>April 21, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-04-21T23:05:51-04:00'>April 21, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Ollie and Lola enjoying the beach" href="https://jeremyr.blog/posts/photos/202204-beachdogs/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">April in Georgetown, a stroll
+        <h3 class="archive-entry-title entry-hint-parent">April in Georgetown, a stroll
         </h3>
-        <div class="archive-meta"><span title='2022-04-18 10:05:23 -0400 -0400'>April 18, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-04-18T10:05:23-04:00'>April 18, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to April in Georgetown, a stroll" href="https://jeremyr.blog/posts/photos/202204-georgetown/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Stanley Jordan as Jimi
+        <h3 class="archive-entry-title entry-hint-parent">Stanley Jordan as Jimi
         </h3>
-        <div class="archive-meta"><span title='2022-04-14 00:00:00 +0000 UTC'>April 14, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-04-14T00:00:00+00:00'>April 14, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Stanley Jordan as Jimi" href="https://jeremyr.blog/posts/jazz/2022-04-stanleyjordan/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Time Jumpers, Nashville
+        <h3 class="archive-entry-title entry-hint-parent">Time Jumpers, Nashville
         </h3>
-        <div class="archive-meta"><span title='2022-04-11 00:00:00 +0000 UTC'>April 11, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-04-11T00:00:00+00:00'>April 11, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Time Jumpers, Nashville" href="https://jeremyr.blog/posts/jazz/202204nashville/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Mingus
+        <h3 class="archive-entry-title entry-hint-parent">Mingus
         </h3>
-        <div class="archive-meta"><span title='2022-04-08 00:00:00 +0000 UTC'>April 8, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-04-08T00:00:00+00:00'>April 8, 2022</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Mingus" href="https://jeremyr.blog/posts/jazz/mingus/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Monumental Tulips
+        <h3 class="archive-entry-title entry-hint-parent">Monumental Tulips
         </h3>
-        <div class="archive-meta"><span title='2022-04-08 00:00:00 +0000 UTC'>April 8, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-04-08T00:00:00+00:00'>April 8, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Monumental Tulips" href="https://jeremyr.blog/posts/photos/monumenttulips/"></a>
       </div>
       <div class="archive-entry">
-        <h3 class="archive-entry-title">National Arboretum
+        <h3 class="archive-entry-title entry-hint-parent">National Arboretum
         </h3>
-        <div class="archive-meta"><span title='2022-04-03 00:00:00 +0000 UTC'>April 3, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-04-03T00:00:00+00:00'>April 3, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to National Arboretum" href="https://jeremyr.blog/posts/photos/202204natarbor/"></a>
       </div>
     </div>
   </div>
   <div class="archive-month">
-    <h3 class="archive-month-header">March<sup class="archive-count">&nbsp;&nbsp;1</sup></h3>
+    <h3 class="archive-month-header" id="2022-March">
+      <a class="archive-header-link" href="#2022-March">March</a>
+      <sup class="archive-count">&nbsp;1</sup>
+    </h3>
     <div class="archive-posts">
       <div class="archive-entry">
-        <h3 class="archive-entry-title">Cherry Blossoms
+        <h3 class="archive-entry-title entry-hint-parent">Cherry Blossoms
         </h3>
-        <div class="archive-meta"><span title='2022-03-25 00:00:00 +0000 UTC'>March 25, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</div>
+        <div class="archive-meta">
+
+<span title='2022-03-25T00:00:00+00:00'>March 25, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></div>
         <a class="entry-link" aria-label="post link to Cherry Blossoms" href="https://jeremyr.blog/posts/photos/cherryblossom/"></a>
       </div>
     </div>
@@ -1562,39 +2098,61 @@
     </main>
     
 <footer class="footer">
-    <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span>
+        <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span> · 
+
+    
+    
     <span>
         Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
         <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
     </span>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
     </svg>
 </a>
 
 <script>
-    let menu = document.getElementById('menu')
+    let menu = document.getElementById('menu');
     if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
         }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -1605,25 +2163,31 @@
 
 </script>
 <script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>
     document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
             localStorage.setItem("pref-theme", 'light');
         } else {
-            document.body.classList.add('dark');
+            html.dataset.theme = 'dark';
             localStorage.setItem("pref-theme", 'dark');
         }
     })

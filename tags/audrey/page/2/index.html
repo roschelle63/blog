@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto">
+<html lang="en" dir="auto" data-theme="dark">
 
 <head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -10,7 +10,7 @@
 <meta name="description" content="Jeremy Roschelle&#39;s personal blog">
 <meta name="author" content="Jeremy Roschelle">
 <link rel="canonical" href="https://jeremyr.blog/tags/audrey/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.dce1ed02d8251399ef90c3f38174c4ea19420a05ff92fe05ab06df3a09557586.css" integrity="sha256-3OHtAtglE5nvkMPzgXTE6hlCCgX/kv4FqwbfOglVdYY=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.cedfc21f0da9bee4b2b17b26b9f0ecc1d9a60dca11230aed6f2e69f964c4a555.css" integrity="sha256-zt/CHw2pvuSysXsmufDswdmmDcoRIwrtby5p&#43;WTEpVU=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://jeremyr.blog/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://jeremyr.blog/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://jeremyr.blog/favicon-32x32.png">
@@ -18,7 +18,7 @@
 <link rel="mask-icon" href="https://jeremyr.blog/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/tags/audrey/index.xml">
+<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/tags/audrey/index.xml" title="rss">
 <link rel="alternate" hreflang="en" href="https://jeremyr.blog/tags/audrey/">
 <noscript>
     <style>
@@ -28,39 +28,39 @@
         }
 
     </style>
-</noscript><meta property="og:title" content="Audrey" />
-<meta property="og:description" content="Jeremy Roschelle&#39;s personal blog" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jeremyr.blog/tags/audrey/" /><meta property="og:image" content="https://jeremyr.blog/"/>
-
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jeremyr.blog/"/>
-
-<meta name="twitter:title" content="Audrey"/>
-<meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog"/>
-
-</head>
-
-<body class="list dark" id="top">
+</noscript>
 <script>
     if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
+        document.querySelector("html").dataset.theme = 'light';
     }
 
-</script>
+</script><meta property="og:url" content="https://jeremyr.blog/tags/audrey/">
+  <meta property="og:site_name" content="Jeremy Roschelle">
+  <meta property="og:title" content="Audrey">
+  <meta property="og:description" content="Jeremy Roschelle&#39;s personal blog">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="website">
+      <meta property="og:image" content="https://jeremyr.blog/">
 
-<header class="header">
-    <nav class="nav">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://jeremyr.blog/">
+  <meta name="twitter:title" content="Audrey">
+  <meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog">
+
+</head>
+<body class="list" id="top">
+    <header class="header">
+    <nav class="header-nav">
         <div class="logo">
             <a href="https://jeremyr.blog/" accesskey="h" title="Jeremy Roschelle (Alt + H)">Jeremy Roschelle</a>
             <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <circle cx="12" cy="12" r="5"></circle>
@@ -74,11 +74,9 @@
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
-                <ul class="lang-switch"><li>|</li>
-                </ul>
             </div>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu">
             <li>
                 <a href="https://jeremyr.blog/posts/photos/" title="Photos">
                     <span>Photos</span>
@@ -118,17 +116,29 @@
     </nav>
 </header>
 <main class="main"> 
-<header class="page-header"><div class="breadcrumbs"><a href="https://jeremyr.blog/">Home</a>&nbsp;»&nbsp;<a href="https://jeremyr.blog/tags/">Tags</a></div>
+<header class="page-header"><nav class="breadcrumbs" role="navigation" aria-label="Breadcrumb">
+            <a href="/">Home</a>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+            <a href="/tags/">Tags</a>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+        <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+</nav>
   <h1>
     Audrey
   </h1>
 </header>
 
 <article class="post-entry tag-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/Silva1.jpg" alt="Brazilian Grooves Under the Redwoods ">
+<figure class="entry-cover">
+        <img loading="eager" fetchpriority="high" decoding="async" src="https://jeremyr.blog/Silva1.jpg" alt="Brazilian Grooves Under the Redwoods ">
 </figure>
   <header class="entry-header">
-    <h2>Marcos Silva at the Vineyard
+    <h2 class="entry-hint-parent">Marcos Silva at the Vineyard
     </h2>
   </header>
   <div class="entry-content">
@@ -136,18 +146,23 @@
 We enjoyed top notch Brazilian jazz from Marcos Silva, who writes his own compositions in a range of authentic styles. The bass player, Scott Thompson, nailed the low end and the compelling pulse of Brazilian music–and he also played fine solos with dexterity up on the high end of the neck. Gary Meek brought a range of winds to the tunes, including flute, alto sax and soprano sax. He reminded me of another great wind player I saw at the vineyard, Paul McCandless. I didn’t catch the name of the drummer and he also didn’t stand out.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2026-07-12 07:15:10 -0700 PDT'>July 12, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2026-07-12T07:15:10-07:00'>July 12, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Marcos Silva at the Vineyard" href="https://jeremyr.blog/posts/jazz/2026-07-silva/"></a>
 </article>
 
 <article class="post-entry tag-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover_hu_3c4e57109b32c8bb.jpg 360w ,https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover_hu_beeae1b17951712d.jpg 480w ,https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover_hu_6d6315ef77b15274.jpg 720w ,https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover_hu_d7fe33d48720323c.jpg 1080w ,https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover.jpg 1200w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover.jpg" alt="Manuel Claudio arrived in Greenport in 1854 and opened his restaurant in 1870" 
-            width="1200" height="630">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover_hu_cbb532d946d5a567.jpg 360w,https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover_hu_790f44db27cdfe98.jpg 480w,https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover_hu_6b76163ea47b4849.jpg 720w,https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover_hu_4da523328fa7501b.jpg 1080w,https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover.jpg 1200w'
+                src="https://jeremyr.blog/posts/photos/2026-06-greenport/images/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="1200" height="630"
+                alt="Manuel Claudio arrived in Greenport in 1854 and opened his restaurant in 1870">
 </figure>
   <header class="entry-header">
-    <h2>A visit to Greenport
+    <h2 class="entry-hint-parent">A visit to Greenport
     </h2>
   </header>
   <div class="entry-content">
@@ -155,33 +170,41 @@ We enjoyed top notch Brazilian jazz from Marcos Silva, who writes his own compos
 While the ladies were shopping, I snapped some photos of Greenport’s signs. Signs of a different time. Tap any image for larger photos.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2026-06-09 08:20:26 -0400 -0400'>June 9, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2026-06-09T08:20:26-04:00'>June 9, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to A visit to Greenport" href="https://jeremyr.blog/posts/photos/2026-06-greenport/"></a>
 </article>
 
 <article class="post-entry tag-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2026-05-chicagovisit/images/cover_hu_29cbb13a437ad0c1.jpg 360w ,https://jeremyr.blog/posts/photos/2026-05-chicagovisit/images/cover_hu_eb741a14d54ce763.jpg 480w ,https://jeremyr.blog/posts/photos/2026-05-chicagovisit/images/cover_hu_2f10510f4908304e.jpg 720w ,https://jeremyr.blog/posts/photos/2026-05-chicagovisit/images/cover_hu_6755386e144ad42e.jpg 1080w ,https://jeremyr.blog/posts/photos/2026-05-chicagovisit/images/cover.jpg 1200w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2026-05-chicagovisit/images/cover.jpg" alt="" 
-            width="1200" height="630">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2026-05-chicagovisit/images/cover_hu_deaed5cb082206b8.jpg 360w,https://jeremyr.blog/posts/photos/2026-05-chicagovisit/images/cover_hu_5a21b82ae2819e27.jpg 480w,https://jeremyr.blog/posts/photos/2026-05-chicagovisit/images/cover_hu_9d50ac6e6f9adf56.jpg 720w,https://jeremyr.blog/posts/photos/2026-05-chicagovisit/images/cover_hu_7cedae463228df54.jpg 1080w,https://jeremyr.blog/posts/photos/2026-05-chicagovisit/images/cover.jpg 1200w'
+                src="https://jeremyr.blog/posts/photos/2026-05-chicagovisit/images/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="1200" height="630"
+                alt="">
 </figure>
   <header class="entry-header">
-    <h2>Chicago!
+    <h2 class="entry-hint-parent">Chicago!
     </h2>
   </header>
   <div class="entry-content">
     <p>Audrey and I visited Gene and Laem for a perfect Mother’s Day weekend. On our first day, we walked the Gold Coast and enjoyed a jazz show. On “architecture day,” we enjoyed the boat tour and then went out to Oak Park to see Frank LLoyd Wright’s house and some of his designs. We also enjoyed the most amazing Thai meal, by Chef Laem. Chicago is a great city!
 click any image for bigger photos </p>
   </div>
-  <footer class="entry-footer"><span title='2026-05-16 16:16:15 -0400 -0400'>May 16, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2026-05-16T16:16:15-04:00'>May 16, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Chicago!" href="https://jeremyr.blog/posts/photos/2026-05-chicagovisit/"></a>
 </article>
 
 <article class="post-entry tag-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/ChicagoSoulJazz.jpg" alt="">
+<figure class="entry-cover">
+        <img loading="lazy" decoding="async" src="https://jeremyr.blog/ChicagoSoulJazz.jpg" alt="">
 </figure>
   <header class="entry-header">
-    <h2>Chicago Soul Jazz
+    <h2 class="entry-hint-parent">Chicago Soul Jazz
     </h2>
   </header>
   <div class="entry-content">
@@ -189,25 +212,32 @@ click any image for bigger photos </p>
 The music featured an electric bass groove a bit like motown and the two horns played tight lines together. I particularly liked the solos of the tenor sax and leader, John Fournier. The pianist, Amr Fahmy, also offered dynamic solos. Some of trumpet players best work was with a mute, giving his horn a distinctive tone. The jury was out on vocalist Dee Alexander. I enjoyed her work overall, but some were turned off by a first scat solo on a tune about a redwing bird–she warbled through it.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2026-05-10 21:33:58 -0400 -0400'>May 10, 2026</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2026-05-10T21:33:58-04:00'>May 10, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Chicago Soul Jazz" href="https://jeremyr.blog/posts/jazz/2026-05-chicagosouljazz/"></a>
 </article>
 
 <article class="post-entry tag-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover_hu_38c268a40f1584bc.jpg 360w ,https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover_hu_441ed78ad1bbb088.jpg 480w ,https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover_hu_e91eabbcd4193968.jpg 720w ,https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover_hu_e98075b781b3c307.jpg 1080w ,https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover.jpg 1200w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover.jpg" alt="" 
-            width="1200" height="630">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover_hu_ec72f8e4906ec207.jpg 360w,https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover_hu_be58f91a0bfe75fa.jpg 480w,https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover_hu_480406f34bbec0a5.jpg 720w,https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover_hu_3f8673401a4059ed.jpg 1080w,https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover.jpg 1200w'
+                src="https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="1200" height="630"
+                alt="">
 </figure>
   <header class="entry-header">
-    <h2>Relaxing in Mexico
+    <h2 class="entry-hint-parent">Relaxing in Mexico
     </h2>
   </header>
   <div class="entry-content">
     <p>We arrived in Puerto Vallarta on a Friday evening, rented a car, and hit the road for “The One and Only” resort, a little over an hour to the north. After a slow start through traffic, we were happy to reach an expressway and make fast progress towards our destination. But when we got to our exit, we learned we had been on a toll road. A toll was due. It was payable only in Pesos, in cash. And we had not yet gone to an ATM!
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2025-12-14 18:26:29 -0800 PST'>December 14, 2025</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2025-12-14T18:26:29-08:00'>December 14, 2025</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Relaxing in Mexico" href="https://jeremyr.blog/posts/photos/2025-12-mexico/"></a>
 </article>
 <footer class="page-footer">
@@ -222,39 +252,61 @@ The music featured an electric bass groove a bit like motown and the two horns p
     </main>
     
 <footer class="footer">
-    <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span>
+        <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span> · 
+
+    
+    
     <span>
         Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
         <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
     </span>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
     </svg>
 </a>
 
 <script>
-    let menu = document.getElementById('menu')
+    let menu = document.getElementById('menu');
     if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
         }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -265,25 +317,31 @@ The music featured an electric bass groove a bit like motown and the two horns p
 
 </script>
 <script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>
     document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
             localStorage.setItem("pref-theme", 'light');
         } else {
-            document.body.classList.add('dark');
+            html.dataset.theme = 'dark';
             localStorage.setItem("pref-theme", 'dark');
         }
     })

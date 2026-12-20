@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto">
+<html lang="en" dir="auto" data-theme="dark">
 
 <head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -11,7 +11,7 @@
 Enjoy the albums on this page!">
 <meta name="author" content="Jeremy Roschelle">
 <link rel="canonical" href="https://jeremyr.blog/posts/photos/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.dce1ed02d8251399ef90c3f38174c4ea19420a05ff92fe05ab06df3a09557586.css" integrity="sha256-3OHtAtglE5nvkMPzgXTE6hlCCgX/kv4FqwbfOglVdYY=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.cedfc21f0da9bee4b2b17b26b9f0ecc1d9a60dca11230aed6f2e69f964c4a555.css" integrity="sha256-zt/CHw2pvuSysXsmufDswdmmDcoRIwrtby5p&#43;WTEpVU=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://jeremyr.blog/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://jeremyr.blog/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://jeremyr.blog/favicon-32x32.png">
@@ -19,7 +19,7 @@ Enjoy the albums on this page!">
 <link rel="mask-icon" href="https://jeremyr.blog/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/posts/photos/index.xml">
+<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/posts/photos/index.xml" title="rss">
 <link rel="alternate" hreflang="en" href="https://jeremyr.blog/posts/photos/">
 <noscript>
     <style>
@@ -29,16 +29,24 @@ Enjoy the albums on this page!">
         }
 
     </style>
-</noscript><meta property="og:title" content="Photography" />
-<meta property="og:description" content="Jeremy Roschelle&#39;s personal blog" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jeremyr.blog/posts/photos/" /><meta property="og:image" content="https://jeremyr.blog/"/>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "light") {
+        document.querySelector("html").dataset.theme = 'light';
+    }
 
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jeremyr.blog/"/>
+</script><meta property="og:url" content="https://jeremyr.blog/posts/photos/">
+  <meta property="og:site_name" content="Jeremy Roschelle">
+  <meta property="og:title" content="Photography">
+  <meta property="og:description" content="Photography is one of my favorite hobbies. I use Fujifilm cameras, currently a X-T5. Enjoy the albums on this page!">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="website">
+      <meta property="og:image" content="https://jeremyr.blog/">
 
-<meta name="twitter:title" content="Photography"/>
-<meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog"/>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://jeremyr.blog/">
+  <meta name="twitter:title" content="Photography">
+  <meta name="twitter:description" content="Photography is one of my favorite hobbies. I use Fujifilm cameras, currently a X-T5. Enjoy the albums on this page!">
 
 
 <script type="application/ld+json">
@@ -62,27 +70,19 @@ Enjoy the albums on this page!">
 }
 </script>
 </head>
-
-<body class="list dark" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
+<body class="list" id="top">
+    <header class="header">
+    <nav class="header-nav">
         <div class="logo">
             <a href="https://jeremyr.blog/" accesskey="h" title="Jeremy Roschelle (Alt + H)">Jeremy Roschelle</a>
             <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <circle cx="12" cy="12" r="5"></circle>
@@ -96,11 +96,9 @@ Enjoy the albums on this page!">
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
-                <ul class="lang-switch"><li>|</li>
-                </ul>
             </div>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu">
             <li>
                 <a href="https://jeremyr.blog/posts/photos/" title="Photos">
                     <span class="active">Photos</span>
@@ -140,12 +138,23 @@ Enjoy the albums on this page!">
     </nav>
 </header>
 <main class="main"> 
-<header class="page-header"><div class="breadcrumbs"><a href="https://jeremyr.blog/">Home</a>&nbsp;»&nbsp;<a href="https://jeremyr.blog/posts/">Posts</a></div>
+<header class="page-header"><nav class="breadcrumbs" role="navigation" aria-label="Breadcrumb">
+            <a href="/">Home</a>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+            <a href="/posts/">Posts</a>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+        <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+</nav>
   <h1>
     Photography
   </h1>
 </header>
-<div class="post-content"><p>Photography is one of my favorite hobbies. I use Fujifilm cameras, currently a X-T5.
+<div class="post-content md-content"><p>Photography is one of my favorite hobbies. I use Fujifilm cameras, currently a X-T5.
 Enjoy the albums on this page!</p>
 
 
@@ -153,12 +162,15 @@ Enjoy the albums on this page!</p>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2024-january-nyc/cover_hu_5c8fe61ccf6d3554.jpg 360w ,https://jeremyr.blog/posts/photos/2024-january-nyc/cover_hu_71bfa47543d5332e.jpg 480w ,https://jeremyr.blog/posts/photos/2024-january-nyc/cover_hu_d0c5a19aa900b600.jpg 720w ,https://jeremyr.blog/posts/photos/2024-january-nyc/cover_hu_1318c8f2f66b7155.jpg 1080w ,https://jeremyr.blog/posts/photos/2024-january-nyc/cover_hu_20225366995b4be0.jpg 1500w ,https://jeremyr.blog/posts/photos/2024-january-nyc/cover.jpg 2048w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2024-january-nyc/cover.jpg" alt="The neon sign for Katz&#39;s Deli" 
-            width="2048" height="1075">
+            <img loading="eager" fetchpriority="high" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2024-january-nyc/cover_hu_b1650388aa3624f0.jpg 360w,https://jeremyr.blog/posts/photos/2024-january-nyc/cover_hu_cc82febfdd93fcff.jpg 480w,https://jeremyr.blog/posts/photos/2024-january-nyc/cover_hu_dd5b805e29372ccd.jpg 720w,https://jeremyr.blog/posts/photos/2024-january-nyc/cover_hu_9d12ce81932b5982.jpg 1080w,https://jeremyr.blog/posts/photos/2024-january-nyc/cover_hu_660ded4bb8b8c571.jpg 1500w,https://jeremyr.blog/posts/photos/2024-january-nyc/cover.jpg 2048w'
+                src="https://jeremyr.blog/posts/photos/2024-january-nyc/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2048" height="1075"
+                alt="The neon sign for Katz&#39;s Deli">
 </figure>
   <header class="entry-header">
-    <h2>January in New York City
+    <h2 class="entry-hint-parent">January in New York City
     </h2>
   </header>
   <div class="entry-content">
@@ -166,18 +178,23 @@ Enjoy the albums on this page!</p>
 Our first destination was the Bowery, via the trusty 15-SBS bus. In particular, we were going to the New Museum to see their Judy Chicago exhibit. When we got off the bus, we were on Houston St right near the famous Katz’s Deli. I had to go into to see a sign I remember from my childhood “Send a salami to your boy in the army.” It was still there and the deli looked exactly the same. Need some Dr. Brown’s soda with that pastrami?
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2024-01-19 21:34:46 -0500 -0500'>January 19, 2024</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2024-01-19T21:34:46-05:00'>January 19, 2024</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to January in New York City" href="https://jeremyr.blog/posts/photos/2024-january-nyc/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover_hu_d544666b227a12bf.jpg 360w ,https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover_hu_b46d666958e250be.jpg 480w ,https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover_hu_b4c8a42bb868b0cf.jpg 720w ,https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover_hu_59168268ef2bbf63.jpg 1080w ,https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover_hu_a4ca877d6b45a556.jpg 1500w ,https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover.jpg 2048w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover.jpg" alt="" 
-            width="2048" height="1075">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover_hu_ab9eee7cd37d9d10.jpg 360w,https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover_hu_1c9e567db50c03cb.jpg 480w,https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover_hu_e9c3cd079af043fa.jpg 720w,https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover_hu_34afddc96901b1bf.jpg 1080w,https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover_hu_2c75df0a302a7959.jpg 1500w,https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover.jpg 2048w'
+                src="https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2048" height="1075"
+                alt="">
 </figure>
   <header class="entry-header">
-    <h2>Tidal Basin at Night
+    <h2 class="entry-hint-parent">Tidal Basin at Night
     </h2>
   </header>
   <div class="entry-content">
@@ -185,18 +202,23 @@ Our first destination was the Bowery, via the trusty 15-SBS bus. In particular, 
 Martin Luther King seemed to have a few things to say to the Washington Monument. While Micah and Victoria read all the MLK quotes, I set up my tripod for some clear night shots.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2023-12-28 22:38:19 -0500 -0500'>December 28, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2023-12-28T22:38:19-05:00'>December 28, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Tidal Basin at Night" href="https://jeremyr.blog/posts/photos/2023-tidalbasinnight/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2023-alexandria/cover_hu_5e591cdcf641f335.jpg 360w ,https://jeremyr.blog/posts/photos/2023-alexandria/cover_hu_8106a01d1eba73fa.jpg 480w ,https://jeremyr.blog/posts/photos/2023-alexandria/cover_hu_39d73efe99317265.jpg 720w ,https://jeremyr.blog/posts/photos/2023-alexandria/cover_hu_a651a786faf76783.jpg 1080w ,https://jeremyr.blog/posts/photos/2023-alexandria/cover_hu_e930da1723e328c6.jpg 1500w ,https://jeremyr.blog/posts/photos/2023-alexandria/cover.jpg 2048w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2023-alexandria/cover.jpg" alt="Audrey walking in Alexandria with Sugar Baby and Ollie" 
-            width="2048" height="1075">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2023-alexandria/cover_hu_e0c626a7e912a214.jpg 360w,https://jeremyr.blog/posts/photos/2023-alexandria/cover_hu_2cfbf41a3a2be8b6.jpg 480w,https://jeremyr.blog/posts/photos/2023-alexandria/cover_hu_4934624056eb1df8.jpg 720w,https://jeremyr.blog/posts/photos/2023-alexandria/cover_hu_bfbf3c604cb77312.jpg 1080w,https://jeremyr.blog/posts/photos/2023-alexandria/cover_hu_585c4a4fe566460e.jpg 1500w,https://jeremyr.blog/posts/photos/2023-alexandria/cover.jpg 2048w'
+                src="https://jeremyr.blog/posts/photos/2023-alexandria/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2048" height="1075"
+                alt="Audrey walking in Alexandria with Sugar Baby and Ollie">
 </figure>
   <header class="entry-header">
-    <h2>Alexandria Dog Walk
+    <h2 class="entry-hint-parent">Alexandria Dog Walk
     </h2>
   </header>
   <div class="entry-content">
@@ -204,18 +226,23 @@ Martin Luther King seemed to have a few things to say to the Washington Monument
 click to see the photos larger
 </p>
   </div>
-  <footer class="entry-footer"><span title='2023-12-17 14:51:47 -0500 -0500'>December 17, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2023-12-17T14:51:47-05:00'>December 17, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Alexandria Dog Walk" href="https://jeremyr.blog/posts/photos/2023-alexandria/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2023-newmexico/cover_hu_8dbfd83aefc40127.jpg 360w ,https://jeremyr.blog/posts/photos/2023-newmexico/cover_hu_d3cb61b00a110ec5.jpg 480w ,https://jeremyr.blog/posts/photos/2023-newmexico/cover_hu_93fdfc7834d3e2bf.jpg 720w ,https://jeremyr.blog/posts/photos/2023-newmexico/cover_hu_48cfbc2be13191a.jpg 1080w ,https://jeremyr.blog/posts/photos/2023-newmexico/cover_hu_1f51042bdb66a17b.jpg 1500w ,https://jeremyr.blog/posts/photos/2023-newmexico/cover.jpg 2048w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2023-newmexico/cover.jpg" alt="expansive landscape under a sign that reads Tierra Grande" 
-            width="2048" height="1075">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2023-newmexico/cover_hu_764741d81e56dfc1.jpg 360w,https://jeremyr.blog/posts/photos/2023-newmexico/cover_hu_db0a15eb89060ddf.jpg 480w,https://jeremyr.blog/posts/photos/2023-newmexico/cover_hu_e89bfcc3cb13824e.jpg 720w,https://jeremyr.blog/posts/photos/2023-newmexico/cover_hu_f07a6a3ca693c3d2.jpg 1080w,https://jeremyr.blog/posts/photos/2023-newmexico/cover_hu_5207c960979ff12a.jpg 1500w,https://jeremyr.blog/posts/photos/2023-newmexico/cover.jpg 2048w'
+                src="https://jeremyr.blog/posts/photos/2023-newmexico/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2048" height="1075"
+                alt="expansive landscape under a sign that reads Tierra Grande">
 </figure>
   <header class="entry-header">
-    <h2>Tierra Grande: New Mexico
+    <h2 class="entry-hint-parent">Tierra Grande: New Mexico
     </h2>
   </header>
   <div class="entry-content">
@@ -223,25 +250,32 @@ click to see the photos larger
 Fortunately, the retreat agenda allowed for time to stroll the grounds. One evening, I found the light welcoming me on a path through the trees.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2023-11-13 22:21:42 -0500 -0500'>November 13, 2023</span>&nbsp;·&nbsp;4 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2023-11-13T22:21:42-05:00'>November 13, 2023</span>&nbsp;·&nbsp;<span>4 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Tierra Grande: New Mexico" href="https://jeremyr.blog/posts/photos/2023-newmexico/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover_hu_b9a051f0a86dd798.jpg 360w ,https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover_hu_b09569647cb9dd1a.jpg 480w ,https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover_hu_e59052b591a3fc22.jpg 720w ,https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover_hu_e146c58e0a9c30d7.jpg 1080w ,https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover.jpg 1200w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover.jpg" alt="a flower grows out of a rock" 
-            width="1200" height="630">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover_hu_265197703890faa5.jpg 360w,https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover_hu_56201af98a0c62a4.jpg 480w,https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover_hu_e9f3597fbb42cfa.jpg 720w,https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover_hu_76f765ad07677d26.jpg 1080w,https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover.jpg 1200w'
+                src="https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="1200" height="630"
+                alt="a flower grows out of a rock">
 </figure>
   <header class="entry-header">
-    <h2>Backpacking in the Desolation Wilderness
+    <h2 class="entry-hint-parent">Backpacking in the Desolation Wilderness
     </h2>
   </header>
   <div class="entry-content">
     <p>Following our annual tradition, Micah and I had a fantastic father-son backpacking trip in California’s Sierra Nevada. Of course, we missed Jacob, especially when we saw the lakes full of big fat trout. Throughout the trip, we enjoyed beautiful weather. The highs were in the 70s, lows in the 50s. We looked up to brilliant blue skies. True to the idea of wilderness, we saw few people once the weekend ended (Our trip was from Sunday to Wednesday).
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2023-09-16 09:58:03 -0700 PDT'>September 16, 2023</span>&nbsp;·&nbsp;6 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2023-09-16T09:58:03-07:00'>September 16, 2023</span>&nbsp;·&nbsp;<span>6 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Backpacking in the Desolation Wilderness" href="https://jeremyr.blog/posts/photos/2023-desolationwilderness/"></a>
 </article>
 <footer class="page-footer">
@@ -256,39 +290,61 @@ Fortunately, the retreat agenda allowed for time to stroll the grounds. One even
     </main>
     
 <footer class="footer">
-    <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span>
+        <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span> · 
+
+    
+    
     <span>
         Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
         <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
     </span>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
     </svg>
 </a>
 
 <script>
-    let menu = document.getElementById('menu')
+    let menu = document.getElementById('menu');
     if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
         }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -299,25 +355,31 @@ Fortunately, the retreat agenda allowed for time to stroll the grounds. One even
 
 </script>
 <script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>
     document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
             localStorage.setItem("pref-theme", 'light');
         } else {
-            document.body.classList.add('dark');
+            html.dataset.theme = 'dark';
             localStorage.setItem("pref-theme", 'dark');
         }
     })

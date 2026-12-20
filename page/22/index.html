@@ -1,8 +1,7 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto">
+<html lang="en" dir="auto" data-theme="dark">
 
-<head>
-	<meta name="generator" content="Hugo 0.152.2"><meta charset="utf-8">
+<head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
@@ -11,7 +10,7 @@
 <meta name="description" content="Jeremy Roschelle&#39;s personal blog">
 <meta name="author" content="Jeremy Roschelle">
 <link rel="canonical" href="https://jeremyr.blog/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.dce1ed02d8251399ef90c3f38174c4ea19420a05ff92fe05ab06df3a09557586.css" integrity="sha256-3OHtAtglE5nvkMPzgXTE6hlCCgX/kv4FqwbfOglVdYY=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.cedfc21f0da9bee4b2b17b26b9f0ecc1d9a60dca11230aed6f2e69f964c4a555.css" integrity="sha256-zt/CHw2pvuSysXsmufDswdmmDcoRIwrtby5p&#43;WTEpVU=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://jeremyr.blog/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://jeremyr.blog/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://jeremyr.blog/favicon-32x32.png">
@@ -19,8 +18,8 @@
 <link rel="mask-icon" href="https://jeremyr.blog/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/index.xml">
-<link rel="alternate" type="application/json" href="https://jeremyr.blog/index.json">
+<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/index.xml" title="rss">
+<link rel="alternate" type="application/json" href="https://jeremyr.blog/index.json" title="json">
 <link rel="alternate" hreflang="en" href="https://jeremyr.blog/">
 <noscript>
     <style>
@@ -30,16 +29,24 @@
         }
 
     </style>
-</noscript><meta property="og:title" content="Jeremy Roschelle" />
-<meta property="og:description" content="Jeremy Roschelle&#39;s personal blog" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jeremyr.blog/" /><meta property="og:image" content="https://jeremyr.blog/"/>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "light") {
+        document.querySelector("html").dataset.theme = 'light';
+    }
 
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jeremyr.blog/"/>
+</script><meta property="og:url" content="https://jeremyr.blog/">
+  <meta property="og:site_name" content="Jeremy Roschelle">
+  <meta property="og:title" content="Jeremy Roschelle">
+  <meta property="og:description" content="Jeremy Roschelle&#39;s personal blog">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="website">
+      <meta property="og:image" content="https://jeremyr.blog/">
 
-<meta name="twitter:title" content="Jeremy Roschelle"/>
-<meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog"/>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://jeremyr.blog/">
+  <meta name="twitter:title" content="Jeremy Roschelle">
+  <meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog">
 
 <script type="application/ld+json">
 {
@@ -48,34 +55,27 @@
   "name": "Jeremy Roschelle",
   "url": "https://jeremyr.blog/",
   "description": "Jeremy Roschelle's personal blog",
-  "thumbnailUrl": "https://jeremyr.blog/favicon.ico",
+  "logo": "https://jeremyr.blog/favicon.ico",
   "sameAs": [
       "https://www.linkedin.com/in/jeremy-roschelle/", "https://scholar.google.com/citations?user=TM4HIv4AAAAJ\u0026hl=en", "index.xml"
   ]
 }
 </script>
+	<meta name="generator" content="Hugo 0.172.4">
 </head>
-
-<body class="list dark" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
+<body class="list" id="top">
+    <header class="header">
+    <nav class="header-nav">
         <div class="logo">
             <a href="https://jeremyr.blog/" accesskey="h" title="Jeremy Roschelle (Alt + H)">Jeremy Roschelle</a>
             <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <circle cx="12" cy="12" r="5"></circle>
@@ -89,11 +89,9 @@
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
-                <ul class="lang-switch"><li>|</li>
-                </ul>
             </div>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu">
             <li>
                 <a href="https://jeremyr.blog/posts/photos/" title="Photos">
                     <span>Photos</span>
@@ -136,12 +134,15 @@
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover_hu_d544666b227a12bf.jpg 360w ,https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover_hu_b46d666958e250be.jpg 480w ,https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover_hu_b4c8a42bb868b0cf.jpg 720w ,https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover_hu_59168268ef2bbf63.jpg 1080w ,https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover_hu_a4ca877d6b45a556.jpg 1500w ,https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover.jpg 2048w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover.jpg" alt="" 
-            width="2048" height="1075">
+            <img loading="eager" fetchpriority="high" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover_hu_ab9eee7cd37d9d10.jpg 360w,https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover_hu_1c9e567db50c03cb.jpg 480w,https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover_hu_e9c3cd079af043fa.jpg 720w,https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover_hu_34afddc96901b1bf.jpg 1080w,https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover_hu_2c75df0a302a7959.jpg 1500w,https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover.jpg 2048w'
+                src="https://jeremyr.blog/posts/photos/2023-tidalbasinnight/images/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2048" height="1075"
+                alt="">
 </figure>
   <header class="entry-header">
-    <h2>Tidal Basin at Night
+    <h2 class="entry-hint-parent">Tidal Basin at Night
     </h2>
   </header>
   <div class="entry-content">
@@ -149,18 +150,23 @@
 Martin Luther King seemed to have a few things to say to the Washington Monument. While Micah and Victoria read all the MLK quotes, I set up my tripod for some clear night shots.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2023-12-28 22:38:19 -0500 -0500'>December 28, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2023-12-28T22:38:19-05:00'>December 28, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Tidal Basin at Night" href="https://jeremyr.blog/posts/photos/2023-tidalbasinnight/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2023-alexandria/cover_hu_5e591cdcf641f335.jpg 360w ,https://jeremyr.blog/posts/photos/2023-alexandria/cover_hu_8106a01d1eba73fa.jpg 480w ,https://jeremyr.blog/posts/photos/2023-alexandria/cover_hu_39d73efe99317265.jpg 720w ,https://jeremyr.blog/posts/photos/2023-alexandria/cover_hu_a651a786faf76783.jpg 1080w ,https://jeremyr.blog/posts/photos/2023-alexandria/cover_hu_e930da1723e328c6.jpg 1500w ,https://jeremyr.blog/posts/photos/2023-alexandria/cover.jpg 2048w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2023-alexandria/cover.jpg" alt="Audrey walking in Alexandria with Sugar Baby and Ollie" 
-            width="2048" height="1075">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2023-alexandria/cover_hu_e0c626a7e912a214.jpg 360w,https://jeremyr.blog/posts/photos/2023-alexandria/cover_hu_2cfbf41a3a2be8b6.jpg 480w,https://jeremyr.blog/posts/photos/2023-alexandria/cover_hu_4934624056eb1df8.jpg 720w,https://jeremyr.blog/posts/photos/2023-alexandria/cover_hu_bfbf3c604cb77312.jpg 1080w,https://jeremyr.blog/posts/photos/2023-alexandria/cover_hu_585c4a4fe566460e.jpg 1500w,https://jeremyr.blog/posts/photos/2023-alexandria/cover.jpg 2048w'
+                src="https://jeremyr.blog/posts/photos/2023-alexandria/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2048" height="1075"
+                alt="Audrey walking in Alexandria with Sugar Baby and Ollie">
 </figure>
   <header class="entry-header">
-    <h2>Alexandria Dog Walk
+    <h2 class="entry-hint-parent">Alexandria Dog Walk
     </h2>
   </header>
   <div class="entry-content">
@@ -168,52 +174,63 @@ Martin Luther King seemed to have a few things to say to the Washington Monument
 click to see the photos larger
 </p>
   </div>
-  <footer class="entry-footer"><span title='2023-12-17 14:51:47 -0500 -0500'>December 17, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2023-12-17T14:51:47-05:00'>December 17, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Alexandria Dog Walk" href="https://jeremyr.blog/posts/photos/2023-alexandria/"></a>
 </article>
 
 <article class="post-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/natesmithbaltimore.jpg" alt="Nate Smith Quartet on stage">
+<figure class="entry-cover">
+        <img loading="lazy" decoding="async" src="https://jeremyr.blog/natesmithbaltimore.jpg" alt="Nate Smith Quartet on stage">
 </figure>
   <header class="entry-header">
-    <h2>Nate Smith&#39;s Superstar Quartet
+    <h2 class="entry-hint-parent">Nate Smith&#39;s Superstar Quartet
     </h2>
   </header>
   <div class="entry-content">
     <p>The Nate Smith Quartet made our journey to downtown Baltimore on a rainy Friday night worthwhile, with a great set featuring the Christian McBride (bass), Marquis Hill (trumpet), and Geoffrey Keezer (piano and rhodes). The overall vibe of the set was mostly straightahead jazz, and just a little of Smith’s forays into pop and hip hop shining through. Each band member contributed adventuresome solos to most songs, for example, some unusual piano solos by Keezer. As a bass player, I was particularly glad that McBride had space to stretch out and show what he can do. Marquis Hill covered a wide range of moods to perfection.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2023-12-01 22:57:19 -0500 -0500'>December 1, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2023-12-01T22:57:19-05:00'>December 1, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Nate Smith&#39;s Superstar Quartet" href="https://jeremyr.blog/posts/jazz/2023-12-natesmith/"></a>
 </article>
 
 <article class="post-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/billyjoelcover.jpg" alt="Billy Joel at Madison Square Garden">
+<figure class="entry-cover">
+        <img loading="lazy" decoding="async" src="https://jeremyr.blog/billyjoelcover.jpg" alt="Billy Joel at Madison Square Garden">
 </figure>
   <header class="entry-header">
-    <h2>Billy Joel at Madison Square Garden
+    <h2 class="entry-hint-parent">Billy Joel at Madison Square Garden
     </h2>
   </header>
   <div class="entry-content">
     <p>For a special pre-Thanksgiving treat, Audrey and I enjoyed Billy Joel’s 96th concert in his series at the Garden. His voice was as good as ever, and the band was tight. Billy Joel puts on a good show, with plenty of greatest hits, but also some unexpected covers. He pranced like Mick Jagger to the the Stone’s “Start me up” and crooned “The Lion Sleeps Tonight” among others. Of course, the crowd sang every word of “The Piano Man” – the last song. But then he came back for three rocking encores.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2023-11-25 22:33:53 -0500 -0500'>November 25, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2023-11-25T22:33:53-05:00'>November 25, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Billy Joel at Madison Square Garden" href="https://jeremyr.blog/posts/jazz/2023-11-billyjoel/"></a>
 </article>
 
 <article class="post-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/romeo.jpg" alt="Historic drawing of Romeo and Juliet">
+<figure class="entry-cover">
+        <img loading="lazy" decoding="async" src="https://jeremyr.blog/romeo.jpg" alt="Historic drawing of Romeo and Juliet">
 </figure>
   <header class="entry-header">
-    <h2>Romeo and Juliet Opera
+    <h2 class="entry-hint-parent">Romeo and Juliet Opera
     </h2>
   </header>
   <div class="entry-content">
     <p>We had a wonderful time among the Capulet and Montague families at the Kennedy Center. After the hopeful first half, Audrey wisely noted “This isn’t going to end well.” The closing scene was the best part of the opera, even if the lovers will only be together in the afterlife. The Kennedy Center is a great place to see an opera.
 Details Location: Kennedy Center, Washington DC Date: November 18, 2023 Attending: Jeremy, Audrey, Eddie, Beth </p>
   </div>
-  <footer class="entry-footer"><span title='2023-11-19 18:33:38 -0500 -0500'>November 19, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2023-11-19T18:33:38-05:00'>November 19, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Romeo and Juliet Opera" href="https://jeremyr.blog/posts/jazz/2023-11-romeoandjuliet/"></a>
 </article>
 <footer class="page-footer">
@@ -228,39 +245,61 @@ Details Location: Kennedy Center, Washington DC Date: November 18, 2023 Attendin
     </main>
     
 <footer class="footer">
-    <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span>
+        <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span> · 
+
+    
+    
     <span>
         Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
         <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
     </span>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
     </svg>
 </a>
 
 <script>
-    let menu = document.getElementById('menu')
+    let menu = document.getElementById('menu');
     if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
         }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -271,25 +310,31 @@ Details Location: Kennedy Center, Washington DC Date: November 18, 2023 Attendin
 
 </script>
 <script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>
     document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
             localStorage.setItem("pref-theme", 'light');
         } else {
-            document.body.classList.add('dark');
+            html.dataset.theme = 'dark';
             localStorage.setItem("pref-theme", 'dark');
         }
     })

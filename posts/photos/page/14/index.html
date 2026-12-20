@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto">
+<html lang="en" dir="auto" data-theme="dark">
 
 <head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -11,7 +11,7 @@
 Enjoy the albums on this page!">
 <meta name="author" content="Jeremy Roschelle">
 <link rel="canonical" href="https://jeremyr.blog/posts/photos/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.dce1ed02d8251399ef90c3f38174c4ea19420a05ff92fe05ab06df3a09557586.css" integrity="sha256-3OHtAtglE5nvkMPzgXTE6hlCCgX/kv4FqwbfOglVdYY=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.cedfc21f0da9bee4b2b17b26b9f0ecc1d9a60dca11230aed6f2e69f964c4a555.css" integrity="sha256-zt/CHw2pvuSysXsmufDswdmmDcoRIwrtby5p&#43;WTEpVU=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://jeremyr.blog/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://jeremyr.blog/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://jeremyr.blog/favicon-32x32.png">
@@ -19,7 +19,7 @@ Enjoy the albums on this page!">
 <link rel="mask-icon" href="https://jeremyr.blog/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/posts/photos/index.xml">
+<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/posts/photos/index.xml" title="rss">
 <link rel="alternate" hreflang="en" href="https://jeremyr.blog/posts/photos/">
 <noscript>
     <style>
@@ -29,16 +29,24 @@ Enjoy the albums on this page!">
         }
 
     </style>
-</noscript><meta property="og:title" content="Photography" />
-<meta property="og:description" content="Jeremy Roschelle&#39;s personal blog" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jeremyr.blog/posts/photos/" /><meta property="og:image" content="https://jeremyr.blog/"/>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "light") {
+        document.querySelector("html").dataset.theme = 'light';
+    }
 
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jeremyr.blog/"/>
+</script><meta property="og:url" content="https://jeremyr.blog/posts/photos/">
+  <meta property="og:site_name" content="Jeremy Roschelle">
+  <meta property="og:title" content="Photography">
+  <meta property="og:description" content="Photography is one of my favorite hobbies. I use Fujifilm cameras, currently a X-T5. Enjoy the albums on this page!">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="website">
+      <meta property="og:image" content="https://jeremyr.blog/">
 
-<meta name="twitter:title" content="Photography"/>
-<meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog"/>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://jeremyr.blog/">
+  <meta name="twitter:title" content="Photography">
+  <meta name="twitter:description" content="Photography is one of my favorite hobbies. I use Fujifilm cameras, currently a X-T5. Enjoy the albums on this page!">
 
 
 <script type="application/ld+json">
@@ -62,27 +70,19 @@ Enjoy the albums on this page!">
 }
 </script>
 </head>
-
-<body class="list dark" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
+<body class="list" id="top">
+    <header class="header">
+    <nav class="header-nav">
         <div class="logo">
             <a href="https://jeremyr.blog/" accesskey="h" title="Jeremy Roschelle (Alt + H)">Jeremy Roschelle</a>
             <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <circle cx="12" cy="12" r="5"></circle>
@@ -96,11 +96,9 @@ Enjoy the albums on this page!">
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
-                <ul class="lang-switch"><li>|</li>
-                </ul>
             </div>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu">
             <li>
                 <a href="https://jeremyr.blog/posts/photos/" title="Photos">
                     <span class="active">Photos</span>
@@ -140,12 +138,23 @@ Enjoy the albums on this page!">
     </nav>
 </header>
 <main class="main"> 
-<header class="page-header"><div class="breadcrumbs"><a href="https://jeremyr.blog/">Home</a>&nbsp;»&nbsp;<a href="https://jeremyr.blog/posts/">Posts</a></div>
+<header class="page-header"><nav class="breadcrumbs" role="navigation" aria-label="Breadcrumb">
+            <a href="/">Home</a>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+            <a href="/posts/">Posts</a>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+        <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+</nav>
   <h1>
     Photography
   </h1>
 </header>
-<div class="post-content"><p>Photography is one of my favorite hobbies. I use Fujifilm cameras, currently a X-T5.
+<div class="post-content md-content"><p>Photography is one of my favorite hobbies. I use Fujifilm cameras, currently a X-T5.
 Enjoy the albums on this page!</p>
 
 
@@ -153,30 +162,38 @@ Enjoy the albums on this page!</p>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2023-cherry-blossoms/images/cover_hu_632bd320bdf12727.jpg 360w ,https://jeremyr.blog/posts/photos/2023-cherry-blossoms/images/cover_hu_5bd0cded045fca3a.jpg 480w ,https://jeremyr.blog/posts/photos/2023-cherry-blossoms/images/cover_hu_2d2906507a9c35c8.jpg 720w ,https://jeremyr.blog/posts/photos/2023-cherry-blossoms/images/cover_hu_e7025dbe52b68974.jpg 1080w ,https://jeremyr.blog/posts/photos/2023-cherry-blossoms/images/cover_hu_1913c8420c16bab3.jpg 1500w ,https://jeremyr.blog/posts/photos/2023-cherry-blossoms/images/cover.jpg 2048w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2023-cherry-blossoms/images/cover.jpg" alt="Washington Monument with Cherry Blossoms" 
-            width="2048" height="1638">
+            <img loading="eager" fetchpriority="high" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2023-cherry-blossoms/images/cover_hu_df14ded1e795b3f2.jpg 360w,https://jeremyr.blog/posts/photos/2023-cherry-blossoms/images/cover_hu_26ff8423feb8d210.jpg 480w,https://jeremyr.blog/posts/photos/2023-cherry-blossoms/images/cover_hu_d4821cb0135436dd.jpg 720w,https://jeremyr.blog/posts/photos/2023-cherry-blossoms/images/cover_hu_4b67e2a6c7511797.jpg 1080w,https://jeremyr.blog/posts/photos/2023-cherry-blossoms/images/cover_hu_53eac6991b9ccba2.jpg 1500w,https://jeremyr.blog/posts/photos/2023-cherry-blossoms/images/cover.jpg 2048w'
+                src="https://jeremyr.blog/posts/photos/2023-cherry-blossoms/images/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2048" height="1638"
+                alt="Washington Monument with Cherry Blossoms">
 </figure>
   <header class="entry-header">
-    <h2>2023 Cherry Blossoms, DC
+    <h2 class="entry-hint-parent">2023 Cherry Blossoms, DC
     </h2>
   </header>
   <div class="entry-content">
     <p>Peak cherry blossoms were waiting for us when we arrived this year in Washington, DC. After a few days of rain, we awoke to a glorious Sunday morning. Audrey and I hopped on the city bikes (with helmets, of course), and rode 30 minutes to the National Mall. We were greeted by peak crowds, all trying to get to Tidal Basin that surrounds the Jefferson Memorial.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2023-03-26 00:00:00 +0000 UTC'>March 26, 2023</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2023-03-26T00:00:00+00:00'>March 26, 2023</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to 2023 Cherry Blossoms, DC" href="https://jeremyr.blog/posts/photos/2023-cherry-blossoms/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2022-bestof/cover_hu_730d040cf3872dc9.jpg 360w ,https://jeremyr.blog/posts/photos/2022-bestof/cover_hu_83913b134c5e605f.jpg 480w ,https://jeremyr.blog/posts/photos/2022-bestof/cover_hu_ef2f2b7aca36a8c0.jpg 720w ,https://jeremyr.blog/posts/photos/2022-bestof/cover_hu_c442c2a4a023aead.jpg 1080w ,https://jeremyr.blog/posts/photos/2022-bestof/cover_hu_a1a69cab5b01b59d.jpg 1500w ,https://jeremyr.blog/posts/photos/2022-bestof/cover.jpg 2048w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2022-bestof/cover.jpg" alt="Cherry Blossoms, Georgetown" 
-            width="2048" height="1365">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2022-bestof/cover_hu_f567dda60c4e0a49.jpg 360w,https://jeremyr.blog/posts/photos/2022-bestof/cover_hu_1e7880ca9c28c9ac.jpg 480w,https://jeremyr.blog/posts/photos/2022-bestof/cover_hu_47edb2133d83f766.jpg 720w,https://jeremyr.blog/posts/photos/2022-bestof/cover_hu_84787d27e4a8b7a.jpg 1080w,https://jeremyr.blog/posts/photos/2022-bestof/cover_hu_168ea0c5f4d9a439.jpg 1500w,https://jeremyr.blog/posts/photos/2022-bestof/cover.jpg 2048w'
+                src="https://jeremyr.blog/posts/photos/2022-bestof/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2048" height="1365"
+                alt="Cherry Blossoms, Georgetown">
 </figure>
   <header class="entry-header">
-    <h2>2022 in 12 photos
+    <h2 class="entry-hint-parent">2022 in 12 photos
     </h2>
   </header>
   <div class="entry-content">
@@ -184,54 +201,69 @@ Enjoy the albums on this page!</p>
 1. Washington DC: we’re here! Audrey looks to the future. In 2022, we officially added a second location in Washington DC to our life. Come visit us in Columbia Heights! (We’re there about half the year.)
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2022-12-28 17:31:58 -0800 PST'>December 28, 2022</span>&nbsp;·&nbsp;4 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2022-12-28T17:31:58-08:00'>December 28, 2022</span>&nbsp;·&nbsp;<span>4 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to 2022 in 12 photos" href="https://jeremyr.blog/posts/photos/2022-bestof/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/202212-asilomar/cover_hu_cc0554293a1280f1.jpg 360w ,https://jeremyr.blog/posts/photos/202212-asilomar/cover_hu_d09869a2fcb18cdf.jpg 480w ,https://jeremyr.blog/posts/photos/202212-asilomar/cover_hu_f8ff5d7682012192.jpg 720w ,https://jeremyr.blog/posts/photos/202212-asilomar/cover_hu_ee8cec93ec5e7f5b.jpg 1080w ,https://jeremyr.blog/posts/photos/202212-asilomar/cover_hu_eac6ee4da8a141bf.jpg 1500w ,https://jeremyr.blog/posts/photos/202212-asilomar/cover.jpg 5894w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/202212-asilomar/cover.jpg" alt="Boardwalk at Asilomar" 
-            width="5894" height="3930">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/202212-asilomar/cover_hu_4127b42210bc982f.jpg 360w,https://jeremyr.blog/posts/photos/202212-asilomar/cover_hu_510bc71d2932b27f.jpg 480w,https://jeremyr.blog/posts/photos/202212-asilomar/cover_hu_e50eed2bb83edd76.jpg 720w,https://jeremyr.blog/posts/photos/202212-asilomar/cover_hu_9f9f727a5a760019.jpg 1080w,https://jeremyr.blog/posts/photos/202212-asilomar/cover_hu_5898c1d65d55bbf7.jpg 1500w,https://jeremyr.blog/posts/photos/202212-asilomar/cover.jpg 5894w'
+                src="https://jeremyr.blog/posts/photos/202212-asilomar/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="5894" height="3930"
+                alt="Boardwalk at Asilomar">
 </figure>
   <header class="entry-header">
-    <h2>Asilomar
+    <h2 class="entry-hint-parent">Asilomar
     </h2>
   </header>
   <div class="entry-content">
     <p>I recently enjoyed a few days at Asilomar, near Monterey, California, while attending a NSF conference on Artificial Intelligence. The air was sparkling clear and fresh. Early the first morning I wandered down to the beach to watch the first rays of sun hit the sand.
 Waves crashing on the rocks. Walking down to the beach. ...</p>
   </div>
-  <footer class="entry-footer"><span title='2022-12-17 21:38:03 -0800 PST'>December 17, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2022-12-17T21:38:03-08:00'>December 17, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Asilomar" href="https://jeremyr.blog/posts/photos/202212-asilomar/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/202211-topofwashington/images/uscapitol_hu_1580bf2e4e8bd755.jpg 360w ,https://jeremyr.blog/posts/photos/202211-topofwashington/images/uscapitol_hu_695f1f2846f51ccb.jpg 480w ,https://jeremyr.blog/posts/photos/202211-topofwashington/images/uscapitol_hu_6e69a394d600b76d.jpg 720w ,https://jeremyr.blog/posts/photos/202211-topofwashington/images/uscapitol_hu_39f05f6e6e08b361.jpg 1080w ,https://jeremyr.blog/posts/photos/202211-topofwashington/images/uscapitol_hu_9cd527ee0e10cc3.jpg 1500w ,https://jeremyr.blog/posts/photos/202211-topofwashington/images/uscapitol.jpg 2048w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/202211-topofwashington/images/uscapitol.jpg" alt="view of the US Capitol from the Washington Monument" 
-            width="2048" height="1365">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/202211-topofwashington/images/uscapitol_hu_254b1bd1aba6454a.jpg 360w,https://jeremyr.blog/posts/photos/202211-topofwashington/images/uscapitol_hu_f0e960ba7e158ef6.jpg 480w,https://jeremyr.blog/posts/photos/202211-topofwashington/images/uscapitol_hu_fefab7f894ae2633.jpg 720w,https://jeremyr.blog/posts/photos/202211-topofwashington/images/uscapitol_hu_93cf2958cf28ae72.jpg 1080w,https://jeremyr.blog/posts/photos/202211-topofwashington/images/uscapitol_hu_b3709c2cc881c71b.jpg 1500w,https://jeremyr.blog/posts/photos/202211-topofwashington/images/uscapitol.jpg 2048w'
+                src="https://jeremyr.blog/posts/photos/202211-topofwashington/images/uscapitol.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2048" height="1365"
+                alt="view of the US Capitol from the Washington Monument">
 </figure>
   <header class="entry-header">
-    <h2>Top of Washington Monument
+    <h2 class="entry-hint-parent">Top of Washington Monument
     </h2>
   </header>
   <div class="entry-content">
     <p>As the culmination of a great family visit with Amy, Len, Isla and Jack, we toured the Washington Monument. We were blessed with a very clear day and great views in every direction. After passing through security (some guy failed to get through with a large purple scissors), we were whisked 90 seconds up in an elevator to the top.
 Jefferson Memorial and the Tidal Basin (South) The Potomac River flows out beyond the memorial. ...</p>
   </div>
-  <footer class="entry-footer"><span title='2022-11-08 20:16:46 -0500 -0500'>November 8, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2022-11-08T20:16:46-05:00'>November 8, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Top of Washington Monument" href="https://jeremyr.blog/posts/photos/202211-topofwashington/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/202210-rockcreek/cover_hu_dab4b24acf78f14e.jpg 360w ,https://jeremyr.blog/posts/photos/202210-rockcreek/cover_hu_9ad76677106712f8.jpg 480w ,https://jeremyr.blog/posts/photos/202210-rockcreek/cover_hu_8db4f5979a0b4806.jpg 720w ,https://jeremyr.blog/posts/photos/202210-rockcreek/cover_hu_df5d6177552a8fa5.jpg 1080w ,https://jeremyr.blog/posts/photos/202210-rockcreek/cover_hu_d70485a993aeb22f.jpg 1500w ,https://jeremyr.blog/posts/photos/202210-rockcreek/cover.jpg 2048w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/202210-rockcreek/cover.jpg" alt="Fall colors around Rock Creek" 
-            width="2048" height="1365">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/202210-rockcreek/cover_hu_7f23493252575168.jpg 360w,https://jeremyr.blog/posts/photos/202210-rockcreek/cover_hu_c1cfc0aea2295e3a.jpg 480w,https://jeremyr.blog/posts/photos/202210-rockcreek/cover_hu_4630254b3c19237.jpg 720w,https://jeremyr.blog/posts/photos/202210-rockcreek/cover_hu_848139060444773b.jpg 1080w,https://jeremyr.blog/posts/photos/202210-rockcreek/cover_hu_b858d476689eea3c.jpg 1500w,https://jeremyr.blog/posts/photos/202210-rockcreek/cover.jpg 2048w'
+                src="https://jeremyr.blog/posts/photos/202210-rockcreek/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2048" height="1365"
+                alt="Fall colors around Rock Creek">
 </figure>
   <header class="entry-header">
-    <h2>Fall in Rock Creek
+    <h2 class="entry-hint-parent">Fall in Rock Creek
     </h2>
   </header>
   <div class="entry-content">
@@ -239,7 +271,9 @@ Jefferson Memorial and the Tidal Basin (South) The Potomac River flows out beyon
 A couple of weekends ago, we were walking here and Audrey spotted Justice Sonia Sotomayor walking by. A DC moment!
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2022-10-30 18:02:05 -0400 -0400'>October 30, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2022-10-30T18:02:05-04:00'>October 30, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Fall in Rock Creek" href="https://jeremyr.blog/posts/photos/202210-rockcreek/"></a>
 </article>
 <footer class="page-footer">
@@ -254,39 +288,61 @@ A couple of weekends ago, we were walking here and Audrey spotted Justice Sonia 
     </main>
     
 <footer class="footer">
-    <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span>
+        <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span> · 
+
+    
+    
     <span>
         Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
         <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
     </span>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
     </svg>
 </a>
 
 <script>
-    let menu = document.getElementById('menu')
+    let menu = document.getElementById('menu');
     if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
         }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -297,25 +353,31 @@ A couple of weekends ago, we were walking here and Audrey spotted Justice Sonia 
 
 </script>
 <script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>
     document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
             localStorage.setItem("pref-theme", 'light');
         } else {
-            document.body.classList.add('dark');
+            html.dataset.theme = 'dark';
             localStorage.setItem("pref-theme", 'dark');
         }
     })

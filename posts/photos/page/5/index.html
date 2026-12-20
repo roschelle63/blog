@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto">
+<html lang="en" dir="auto" data-theme="dark">
 
 <head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -11,7 +11,7 @@
 Enjoy the albums on this page!">
 <meta name="author" content="Jeremy Roschelle">
 <link rel="canonical" href="https://jeremyr.blog/posts/photos/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.dce1ed02d8251399ef90c3f38174c4ea19420a05ff92fe05ab06df3a09557586.css" integrity="sha256-3OHtAtglE5nvkMPzgXTE6hlCCgX/kv4FqwbfOglVdYY=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.cedfc21f0da9bee4b2b17b26b9f0ecc1d9a60dca11230aed6f2e69f964c4a555.css" integrity="sha256-zt/CHw2pvuSysXsmufDswdmmDcoRIwrtby5p&#43;WTEpVU=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://jeremyr.blog/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://jeremyr.blog/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://jeremyr.blog/favicon-32x32.png">
@@ -19,7 +19,7 @@ Enjoy the albums on this page!">
 <link rel="mask-icon" href="https://jeremyr.blog/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/posts/photos/index.xml">
+<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/posts/photos/index.xml" title="rss">
 <link rel="alternate" hreflang="en" href="https://jeremyr.blog/posts/photos/">
 <noscript>
     <style>
@@ -29,16 +29,24 @@ Enjoy the albums on this page!">
         }
 
     </style>
-</noscript><meta property="og:title" content="Photography" />
-<meta property="og:description" content="Jeremy Roschelle&#39;s personal blog" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jeremyr.blog/posts/photos/" /><meta property="og:image" content="https://jeremyr.blog/"/>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "light") {
+        document.querySelector("html").dataset.theme = 'light';
+    }
 
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jeremyr.blog/"/>
+</script><meta property="og:url" content="https://jeremyr.blog/posts/photos/">
+  <meta property="og:site_name" content="Jeremy Roschelle">
+  <meta property="og:title" content="Photography">
+  <meta property="og:description" content="Photography is one of my favorite hobbies. I use Fujifilm cameras, currently a X-T5. Enjoy the albums on this page!">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="website">
+      <meta property="og:image" content="https://jeremyr.blog/">
 
-<meta name="twitter:title" content="Photography"/>
-<meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog"/>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://jeremyr.blog/">
+  <meta name="twitter:title" content="Photography">
+  <meta name="twitter:description" content="Photography is one of my favorite hobbies. I use Fujifilm cameras, currently a X-T5. Enjoy the albums on this page!">
 
 
 <script type="application/ld+json">
@@ -62,27 +70,19 @@ Enjoy the albums on this page!">
 }
 </script>
 </head>
-
-<body class="list dark" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
+<body class="list" id="top">
+    <header class="header">
+    <nav class="header-nav">
         <div class="logo">
             <a href="https://jeremyr.blog/" accesskey="h" title="Jeremy Roschelle (Alt + H)">Jeremy Roschelle</a>
             <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <circle cx="12" cy="12" r="5"></circle>
@@ -96,11 +96,9 @@ Enjoy the albums on this page!">
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
-                <ul class="lang-switch"><li>|</li>
-                </ul>
             </div>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu">
             <li>
                 <a href="https://jeremyr.blog/posts/photos/" title="Photos">
                     <span class="active">Photos</span>
@@ -140,12 +138,23 @@ Enjoy the albums on this page!">
     </nav>
 </header>
 <main class="main"> 
-<header class="page-header"><div class="breadcrumbs"><a href="https://jeremyr.blog/">Home</a>&nbsp;»&nbsp;<a href="https://jeremyr.blog/posts/">Posts</a></div>
+<header class="page-header"><nav class="breadcrumbs" role="navigation" aria-label="Breadcrumb">
+            <a href="/">Home</a>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+            <a href="/posts/">Posts</a>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+        <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+</nav>
   <h1>
     Photography
   </h1>
 </header>
-<div class="post-content"><p>Photography is one of my favorite hobbies. I use Fujifilm cameras, currently a X-T5.
+<div class="post-content md-content"><p>Photography is one of my favorite hobbies. I use Fujifilm cameras, currently a X-T5.
 Enjoy the albums on this page!</p>
 
 
@@ -153,12 +162,15 @@ Enjoy the albums on this page!</p>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover_hu_5298c6a33a5a801c.jpg 360w ,https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover_hu_9a7f923e1f70c218.jpg 480w ,https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover_hu_f90ec2f53f82a9a2.jpg 720w ,https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover_hu_f864886f1aefb673.jpg 1080w ,https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover.jpg 1200w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover.jpg" alt="Ollie chases a ball at the beach." 
-            width="1200" height="630">
+            <img loading="eager" fetchpriority="high" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover_hu_5ca83c118e6c575c.jpg 360w,https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover_hu_37c0c2541383a2e5.jpg 480w,https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover_hu_e9b3d354f4f42909.jpg 720w,https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover_hu_feda41c2e6bb5e02.jpg 1080w,https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover.jpg 1200w'
+                src="https://jeremyr.blog/posts/photos/2025-09-olliebeach/images/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="1200" height="630"
+                alt="Ollie chases a ball at the beach.">
 </figure>
   <header class="entry-header">
-    <h2>Ollie&#39;s Rules of the Beach
+    <h2 class="entry-hint-parent">Ollie&#39;s Rules of the Beach
     </h2>
   </header>
   <div class="entry-content">
@@ -166,18 +178,23 @@ Enjoy the albums on this page!</p>
 Rule #2: The Purpose is to Play Ball A beach is the best place to run after a ball. Ignore other dogs. The only thing that matters is getting your person to throw a ball. If no ball is available, get them to throw a stick.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2025-09-24 06:23:15 -0700 PDT'>September 24, 2025</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2025-09-24T06:23:15-07:00'>September 24, 2025</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Ollie&#39;s Rules of the Beach" href="https://jeremyr.blog/posts/photos/2025-09-olliebeach/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover_hu_3ce02f1459b30ca7.jpg 360w ,https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover_hu_185c6d8d5c536eae.jpg 480w ,https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover_hu_ee8d99ca89348931.jpg 720w ,https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover_hu_65770e0bcac32d1d.jpg 1080w ,https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover.jpg 1200w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover.jpg" alt="" 
-            width="1200" height="630">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover_hu_b16dd3bc97374c44.jpg 360w,https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover_hu_6e8aa3c29f0cb763.jpg 480w,https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover_hu_6885142a59e08d6a.jpg 720w,https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover_hu_ddb9c8bcad545e68.jpg 1080w,https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover.jpg 1200w'
+                src="https://jeremyr.blog/posts/photos/2025-08-kaylarussian/images/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="1200" height="630"
+                alt="">
 </figure>
   <header class="entry-header">
-    <h2>Kayla&#39;s View
+    <h2 class="entry-hint-parent">Kayla&#39;s View
     </h2>
   </header>
   <div class="entry-content">
@@ -185,18 +202,23 @@ Rule #2: The Purpose is to Play Ball A beach is the best place to run after a ba
 After a short climb, we reached the top and could see both the San Francisco Bay and the Ocean. Over the Bay, you can see Mt Diablo in the background; it was a clear day. The ocean had a cooling layer of fog, and thus our hike was 10 degrees cooler than the temperature at our house. We hiked the Ancient Oaks trail, a shady path with gnarled trees.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2025-08-10 07:50:51 -0700 PDT'>August 10, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2025-08-10T07:50:51-07:00'>August 10, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Kayla&#39;s View" href="https://jeremyr.blog/posts/photos/2025-08-kaylarussian/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2025-08-filoli/images/cover_hu_87b07798707254c8.jpg 360w ,https://jeremyr.blog/posts/photos/2025-08-filoli/images/cover_hu_442bffb972382860.jpg 480w ,https://jeremyr.blog/posts/photos/2025-08-filoli/images/cover_hu_d9ded7295f0e8282.jpg 720w ,https://jeremyr.blog/posts/photos/2025-08-filoli/images/cover_hu_4840fa569f3c45eb.jpg 1080w ,https://jeremyr.blog/posts/photos/2025-08-filoli/images/cover.jpg 1200w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2025-08-filoli/images/cover.jpg" alt="" 
-            width="1200" height="630">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2025-08-filoli/images/cover_hu_a099798c97a8476a.jpg 360w,https://jeremyr.blog/posts/photos/2025-08-filoli/images/cover_hu_dc156d22e354b2b7.jpg 480w,https://jeremyr.blog/posts/photos/2025-08-filoli/images/cover_hu_942dddd89aa9dfe7.jpg 720w,https://jeremyr.blog/posts/photos/2025-08-filoli/images/cover_hu_7a02ff46acad50ce.jpg 1080w,https://jeremyr.blog/posts/photos/2025-08-filoli/images/cover.jpg 1200w'
+                src="https://jeremyr.blog/posts/photos/2025-08-filoli/images/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="1200" height="630"
+                alt="">
 </figure>
   <header class="entry-header">
-    <h2>Filoli Summer Blooms
+    <h2 class="entry-hint-parent">Filoli Summer Blooms
     </h2>
   </header>
   <div class="entry-content">
@@ -204,43 +226,55 @@ After a short climb, we reached the top and could see both the San Francisco Bay
 I recently got an e-bike. I was excited to test it out by riding the 10 miles to Filoli while Audrey drove. The ride is all on backroads through Portola Valley and Woodside, then along Cañada Road. I got there in about 35 minutes, which was an average of 17 mph. It was a beautiful ride. On the way back there is hill that lasts for several miles, and I definitely enjoyed the battery boost.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2025-08-03 21:50:22 -0700 PDT'>August 3, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2025-08-03T21:50:22-07:00'>August 3, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Filoli Summer Blooms" href="https://jeremyr.blog/posts/photos/2025-08-filoli/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2025-07-istanbulstreets/images/cover_hu_c5dc2eaec4aabab7.jpg 360w ,https://jeremyr.blog/posts/photos/2025-07-istanbulstreets/images/cover_hu_fd89b65e13da54ac.jpg 480w ,https://jeremyr.blog/posts/photos/2025-07-istanbulstreets/images/cover_hu_cb7dde6817b76eb1.jpg 720w ,https://jeremyr.blog/posts/photos/2025-07-istanbulstreets/images/cover_hu_fd35e53f3f6d3b5c.jpg 1080w ,https://jeremyr.blog/posts/photos/2025-07-istanbulstreets/images/cover.jpg 1200w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2025-07-istanbulstreets/images/cover.jpg" alt="" 
-            width="1200" height="631">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2025-07-istanbulstreets/images/cover_hu_a7d24d8a7bfdb40d.jpg 360w,https://jeremyr.blog/posts/photos/2025-07-istanbulstreets/images/cover_hu_e3fc7e8f2e2cbc78.jpg 480w,https://jeremyr.blog/posts/photos/2025-07-istanbulstreets/images/cover_hu_86b91bb20bf11ff9.jpg 720w,https://jeremyr.blog/posts/photos/2025-07-istanbulstreets/images/cover_hu_b07f27b6afa776e4.jpg 1080w,https://jeremyr.blog/posts/photos/2025-07-istanbulstreets/images/cover.jpg 1200w'
+                src="https://jeremyr.blog/posts/photos/2025-07-istanbulstreets/images/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="1200" height="631"
+                alt="">
 </figure>
   <header class="entry-header">
-    <h2>Istanbul Streets
+    <h2 class="entry-hint-parent">Istanbul Streets
     </h2>
   </header>
   <div class="entry-content">
     <p>In Istanbul, we stayed in the colorful Galata Tower neighborhood. There were so many fun opportunities to take photographs of the local streets! One morning I wandered through an area where each shop carried one type of part, for example, a wheel shop or a rope shop. I met a guy feeding a cat from a can and saw many cats perched on awnings. Motorcycles cruised up and down the steep cobblestone alleys. And at night, when the storefronts rolled down their garage doors, they revealed wonderful murals.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2025-07-25 21:42:35 -0700 PDT'>July 25, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2025-07-25T21:42:35-07:00'>July 25, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Istanbul Streets" href="https://jeremyr.blog/posts/photos/2025-07-istanbulstreets/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2025-07-ephesus/images/thecover_hu_e3273e72601664c9.jpg 360w ,https://jeremyr.blog/posts/photos/2025-07-ephesus/images/thecover_hu_57f48a769ea46d75.jpg 480w ,https://jeremyr.blog/posts/photos/2025-07-ephesus/images/thecover_hu_9e900beba73168be.jpg 720w ,https://jeremyr.blog/posts/photos/2025-07-ephesus/images/thecover_hu_8922a0726af28afc.jpg 1080w ,https://jeremyr.blog/posts/photos/2025-07-ephesus/images/thecover.jpg 1200w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2025-07-ephesus/images/thecover.jpg" alt="In front of the Library of Celsius" 
-            width="1200" height="630">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2025-07-ephesus/images/thecover_hu_2adf7908b762cf6c.jpg 360w,https://jeremyr.blog/posts/photos/2025-07-ephesus/images/thecover_hu_4a2f9d221cddbef1.jpg 480w,https://jeremyr.blog/posts/photos/2025-07-ephesus/images/thecover_hu_7240615f9f9f0dfa.jpg 720w,https://jeremyr.blog/posts/photos/2025-07-ephesus/images/thecover_hu_ba01835a242bd412.jpg 1080w,https://jeremyr.blog/posts/photos/2025-07-ephesus/images/thecover.jpg 1200w'
+                src="https://jeremyr.blog/posts/photos/2025-07-ephesus/images/thecover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="1200" height="630"
+                alt="In front of the Library of Celsius">
 </figure>
   <header class="entry-header">
-    <h2>A Day in Ephesus
+    <h2 class="entry-hint-parent">A Day in Ephesus
     </h2>
   </header>
   <div class="entry-content">
     <p>One day we travelled from Istanbul to Ephesus, an ancient Roman city. One highlight is Library of Celsius, pictured above. So much detail, beautifully preserved! There is also a huge amphitheater, still used today for concerts. But the clear highlight was the archeological dig that was uncovering the Terrace Houses. Here wall paintings and mosaics were exceptionally well preserved, enabling us to imagine how rich Romans lived. The wide boulevards and huge agora emphasized how important and wealthy this city was.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2025-07-25 21:20:35 -0700 PDT'>July 25, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2025-07-25T21:20:35-07:00'>July 25, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to A Day in Ephesus" href="https://jeremyr.blog/posts/photos/2025-07-ephesus/"></a>
 </article>
 <footer class="page-footer">
@@ -255,39 +289,61 @@ I recently got an e-bike. I was excited to test it out by riding the 10 miles to
     </main>
     
 <footer class="footer">
-    <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span>
+        <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span> · 
+
+    
+    
     <span>
         Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
         <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
     </span>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
     </svg>
 </a>
 
 <script>
-    let menu = document.getElementById('menu')
+    let menu = document.getElementById('menu');
     if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
         }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -298,25 +354,31 @@ I recently got an e-bike. I was excited to test it out by riding the 10 miles to
 
 </script>
 <script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>
     document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
             localStorage.setItem("pref-theme", 'light');
         } else {
-            document.body.classList.add('dark');
+            html.dataset.theme = 'dark';
             localStorage.setItem("pref-theme", 'dark');
         }
     })

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto">
+<html lang="en" dir="auto" data-theme="dark">
 
 <head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -10,7 +10,7 @@
 <meta name="description" content="Stories about jazz concerts I&rsquo;ve attended.">
 <meta name="author" content="Jeremy Roschelle">
 <link rel="canonical" href="https://jeremyr.blog/posts/jazz/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.dce1ed02d8251399ef90c3f38174c4ea19420a05ff92fe05ab06df3a09557586.css" integrity="sha256-3OHtAtglE5nvkMPzgXTE6hlCCgX/kv4FqwbfOglVdYY=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.cedfc21f0da9bee4b2b17b26b9f0ecc1d9a60dca11230aed6f2e69f964c4a555.css" integrity="sha256-zt/CHw2pvuSysXsmufDswdmmDcoRIwrtby5p&#43;WTEpVU=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://jeremyr.blog/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://jeremyr.blog/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://jeremyr.blog/favicon-32x32.png">
@@ -18,7 +18,7 @@
 <link rel="mask-icon" href="https://jeremyr.blog/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/posts/jazz/index.xml">
+<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/posts/jazz/index.xml" title="rss">
 <link rel="alternate" hreflang="en" href="https://jeremyr.blog/posts/jazz/">
 <noscript>
     <style>
@@ -28,16 +28,24 @@
         }
 
     </style>
-</noscript><meta property="og:title" content="Jazz Stories" />
-<meta property="og:description" content="Jeremy Roschelle&#39;s personal blog" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jeremyr.blog/posts/jazz/" /><meta property="og:image" content="https://jeremyr.blog/"/>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "light") {
+        document.querySelector("html").dataset.theme = 'light';
+    }
 
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jeremyr.blog/"/>
+</script><meta property="og:url" content="https://jeremyr.blog/posts/jazz/">
+  <meta property="og:site_name" content="Jeremy Roschelle">
+  <meta property="og:title" content="Jazz Stories">
+  <meta property="og:description" content="Stories about jazz concerts I’ve attended.">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="website">
+      <meta property="og:image" content="https://jeremyr.blog/">
 
-<meta name="twitter:title" content="Jazz Stories"/>
-<meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog"/>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://jeremyr.blog/">
+  <meta name="twitter:title" content="Jazz Stories">
+  <meta name="twitter:description" content="Stories about jazz concerts I’ve attended.">
 
 
 <script type="application/ld+json">
@@ -61,27 +69,19 @@
 }
 </script>
 </head>
-
-<body class="list dark" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
+<body class="list" id="top">
+    <header class="header">
+    <nav class="header-nav">
         <div class="logo">
             <a href="https://jeremyr.blog/" accesskey="h" title="Jeremy Roschelle (Alt + H)">Jeremy Roschelle</a>
             <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <circle cx="12" cy="12" r="5"></circle>
@@ -95,11 +95,9 @@
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
-                <ul class="lang-switch"><li>|</li>
-                </ul>
             </div>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu">
             <li>
                 <a href="https://jeremyr.blog/posts/photos/" title="Photos">
                     <span>Photos</span>
@@ -139,21 +137,33 @@
     </nav>
 </header>
 <main class="main"> 
-<header class="page-header"><div class="breadcrumbs"><a href="https://jeremyr.blog/">Home</a>&nbsp;»&nbsp;<a href="https://jeremyr.blog/posts/">Posts</a></div>
+<header class="page-header"><nav class="breadcrumbs" role="navigation" aria-label="Breadcrumb">
+            <a href="/">Home</a>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+            <a href="/posts/">Posts</a>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+        <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+</nav>
   <h1>
     Jazz Stories
   </h1>
 </header>
-<div class="post-content"><p>Stories about jazz concerts I&rsquo;ve attended.</p>
+<div class="post-content md-content"><p>Stories about jazz concerts I&rsquo;ve attended.</p>
 
 
 </div>
 
 <article class="post-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/2024FrisellTrioDk.jpg" alt="The trio is tightly packed together on the stage, surrounded by an adoring audience">
+<figure class="entry-cover">
+        <img loading="eager" fetchpriority="high" decoding="async" src="https://jeremyr.blog/2024FrisellTrioDk.jpg" alt="The trio is tightly packed together on the stage, surrounded by an adoring audience">
 </figure>
   <header class="entry-header">
-    <h2>Bill Frisell Trio
+    <h2 class="entry-hint-parent">Bill Frisell Trio
     </h2>
   </header>
   <div class="entry-content">
@@ -161,18 +171,23 @@
 The trio began with the Monk tune “Misterioso,” which set the mood for the evening playful, reflective, intimate yet taking musical risks. The melody alternates high and low eighth notes an octave apart. Guitarist Frisell and bassist Thomas Morgan deconstructed the tune so that each took alternating notes. This set the stage for the lyrical intertwining of bass and guitar through much of the show. When drummer Rudy Royston took a first solo, he let the club know he was here: the intensity jumped upwards, and while his solo was melodic, he was not afraid to let everyone know he was here to play the drums.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2024-11-22 07:08:09 -0500 -0500'>November 22, 2024</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2024-11-22T07:08:09-05:00'>November 22, 2024</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Bill Frisell Trio" href="https://jeremyr.blog/posts/jazz/2024-11-billfrisell/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/jazz/2024-11-beat/images/coverbeat_hu_d7d6fbd8e0585d2c.jpg 360w ,https://jeremyr.blog/posts/jazz/2024-11-beat/images/coverbeat_hu_6b18686b89e4c0b0.jpg 480w ,https://jeremyr.blog/posts/jazz/2024-11-beat/images/coverbeat_hu_5093257cc8a2f9df.jpg 720w ,https://jeremyr.blog/posts/jazz/2024-11-beat/images/coverbeat_hu_d2286f051823a6eb.jpg 1080w ,https://jeremyr.blog/posts/jazz/2024-11-beat/images/coverbeat.jpg 1200w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/jazz/2024-11-beat/images/coverbeat.jpg" alt="Logo behind the stage" 
-            width="1200" height="628">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/jazz/2024-11-beat/images/coverbeat_hu_abd42aaf769715a.jpg 360w,https://jeremyr.blog/posts/jazz/2024-11-beat/images/coverbeat_hu_2bb8499563628f8d.jpg 480w,https://jeremyr.blog/posts/jazz/2024-11-beat/images/coverbeat_hu_54fd00145fb4248d.jpg 720w,https://jeremyr.blog/posts/jazz/2024-11-beat/images/coverbeat_hu_ec28e1fa5a17bdb3.jpg 1080w,https://jeremyr.blog/posts/jazz/2024-11-beat/images/coverbeat.jpg 1200w'
+                src="https://jeremyr.blog/posts/jazz/2024-11-beat/images/coverbeat.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="1200" height="628"
+                alt="Logo behind the stage">
 </figure>
   <header class="entry-header">
-    <h2>Beat in Madison
+    <h2 class="entry-hint-parent">Beat in Madison
     </h2>
   </header>
   <div class="entry-content">
@@ -188,15 +203,18 @@ And then, looking at it to see if I still liked it
 I did!
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2024-11-03 23:18:02 -0600 -0600'>November 3, 2024</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2024-11-03T23:18:02-06:00'>November 3, 2024</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Beat in Madison" href="https://jeremyr.blog/posts/jazz/2024-11-beat/"></a>
 </article>
 
 <article class="post-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/KansasCity/cover.jpg" alt="The menu at Arthur Bryant&#39;s BBQ">
+<figure class="entry-cover">
+        <img loading="lazy" decoding="async" src="https://jeremyr.blog/KansasCity/cover.jpg" alt="The menu at Arthur Bryant&#39;s BBQ">
 </figure>
   <header class="entry-header">
-    <h2>A Night in Kansas City
+    <h2 class="entry-hint-parent">A Night in Kansas City
     </h2>
   </header>
   <div class="entry-content">
@@ -205,15 +223,18 @@ Once in the right district, we decided to walk two blocks to a local joint, Arth
 “Arthur Bryant, the legendary King of Ribs, is the most renowned ‘barbequer’ in history. He created a unique sauce and style that has attracted the likes of former Presidents Harry Truman, Jimmy Carter, and Barack Obama to his restaurant.”
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2024-10-21 09:26:33 -0500 -0500'>October 21, 2024</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2024-10-21T09:26:33-05:00'>October 21, 2024</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to A Night in Kansas City" href="https://jeremyr.blog/posts/jazz/2024-10-kansascity/"></a>
 </article>
 
 <article class="post-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/fareed/cover.jpg" alt="The Fareed Haque Group playing a tune with strong Indian influence">
+<figure class="entry-cover">
+        <img loading="lazy" decoding="async" src="https://jeremyr.blog/fareed/cover.jpg" alt="The Fareed Haque Group playing a tune with strong Indian influence">
 </figure>
   <header class="entry-header">
-    <h2>Fareed Haque, Stoughton Opera House
+    <h2 class="entry-hint-parent">Fareed Haque, Stoughton Opera House
     </h2>
   </header>
   <div class="entry-content">
@@ -221,15 +242,18 @@ Once in the right district, we decided to walk two blocks to a local joint, Arth
 The 1901 Stoughton Opera House is a historical gem. It’s set at one end of main street, and Stoughton has a classic midwest mainstreet look. I wandered in to the building and earnest greeters in white shirts and black pants let me know that the opera house was upstairs. Up a steep staircase I went, soon arriving in a restored auditorium with a balcony, boxes, and golden oak seating.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2024-10-19 00:38:40 -0500 -0500'>October 19, 2024</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2024-10-19T00:38:40-05:00'>October 19, 2024</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Fareed Haque, Stoughton Opera House" href="https://jeremyr.blog/posts/jazz/2024-10-fareed/"></a>
 </article>
 
 <article class="post-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/Docksiders.jpg" alt="The Docksiders play Yacht Rock">
+<figure class="entry-cover">
+        <img loading="lazy" decoding="async" src="https://jeremyr.blog/Docksiders.jpg" alt="The Docksiders play Yacht Rock">
 </figure>
   <header class="entry-header">
-    <h2>Docksiders, Monona Terrace
+    <h2 class="entry-hint-parent">Docksiders, Monona Terrace
     </h2>
   </header>
   <div class="entry-content">
@@ -237,7 +261,9 @@ The 1901 Stoughton Opera House is a historical gem. It’s set at one end of mai
 The “Docksiders” were a cover band playing 1970s soft rock. As I strolled up, they were doing a stirring rendition of Rikki Don’t Lose That Number – and the guitar nailed the classic solos. I also liked a Michael McDonald medly, which included the title song of the second album I owned. This was “Takin’ it to the Streets” by the Doobie Brothers.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2024-07-11 22:11:37 -0500 -0500'>July 11, 2024</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2024-07-11T22:11:37-05:00'>July 11, 2024</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Docksiders, Monona Terrace" href="https://jeremyr.blog/posts/jazz/2024-07-docksiders/"></a>
 </article>
 <footer class="page-footer">
@@ -252,39 +278,61 @@ The “Docksiders” were a cover band playing 1970s soft rock. As I strolled up
     </main>
     
 <footer class="footer">
-    <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span>
+        <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span> · 
+
+    
+    
     <span>
         Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
         <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
     </span>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
     </svg>
 </a>
 
 <script>
-    let menu = document.getElementById('menu')
+    let menu = document.getElementById('menu');
     if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
         }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -295,25 +343,31 @@ The “Docksiders” were a cover band playing 1970s soft rock. As I strolled up
 
 </script>
 <script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>
     document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
             localStorage.setItem("pref-theme", 'light');
         } else {
-            document.body.classList.add('dark');
+            html.dataset.theme = 'dark';
             localStorage.setItem("pref-theme", 'dark');
         }
     })

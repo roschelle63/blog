@@ -1,8 +1,7 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto">
+<html lang="en" dir="auto" data-theme="dark">
 
-<head>
-	<meta name="generator" content="Hugo 0.152.2"><meta charset="utf-8">
+<head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
@@ -11,7 +10,7 @@
 <meta name="description" content="Jeremy Roschelle&#39;s personal blog">
 <meta name="author" content="Jeremy Roschelle">
 <link rel="canonical" href="https://jeremyr.blog/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.dce1ed02d8251399ef90c3f38174c4ea19420a05ff92fe05ab06df3a09557586.css" integrity="sha256-3OHtAtglE5nvkMPzgXTE6hlCCgX/kv4FqwbfOglVdYY=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.cedfc21f0da9bee4b2b17b26b9f0ecc1d9a60dca11230aed6f2e69f964c4a555.css" integrity="sha256-zt/CHw2pvuSysXsmufDswdmmDcoRIwrtby5p&#43;WTEpVU=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://jeremyr.blog/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://jeremyr.blog/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://jeremyr.blog/favicon-32x32.png">
@@ -19,8 +18,8 @@
 <link rel="mask-icon" href="https://jeremyr.blog/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/index.xml">
-<link rel="alternate" type="application/json" href="https://jeremyr.blog/index.json">
+<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/index.xml" title="rss">
+<link rel="alternate" type="application/json" href="https://jeremyr.blog/index.json" title="json">
 <link rel="alternate" hreflang="en" href="https://jeremyr.blog/">
 <noscript>
     <style>
@@ -30,16 +29,24 @@
         }
 
     </style>
-</noscript><meta property="og:title" content="Jeremy Roschelle" />
-<meta property="og:description" content="Jeremy Roschelle&#39;s personal blog" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jeremyr.blog/" /><meta property="og:image" content="https://jeremyr.blog/"/>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "light") {
+        document.querySelector("html").dataset.theme = 'light';
+    }
 
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jeremyr.blog/"/>
+</script><meta property="og:url" content="https://jeremyr.blog/">
+  <meta property="og:site_name" content="Jeremy Roschelle">
+  <meta property="og:title" content="Jeremy Roschelle">
+  <meta property="og:description" content="Jeremy Roschelle&#39;s personal blog">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="website">
+      <meta property="og:image" content="https://jeremyr.blog/">
 
-<meta name="twitter:title" content="Jeremy Roschelle"/>
-<meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog"/>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://jeremyr.blog/">
+  <meta name="twitter:title" content="Jeremy Roschelle">
+  <meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog">
 
 <script type="application/ld+json">
 {
@@ -48,34 +55,27 @@
   "name": "Jeremy Roschelle",
   "url": "https://jeremyr.blog/",
   "description": "Jeremy Roschelle's personal blog",
-  "thumbnailUrl": "https://jeremyr.blog/favicon.ico",
+  "logo": "https://jeremyr.blog/favicon.ico",
   "sameAs": [
       "https://www.linkedin.com/in/jeremy-roschelle/", "https://scholar.google.com/citations?user=TM4HIv4AAAAJ\u0026hl=en", "index.xml"
   ]
 }
 </script>
+	<meta name="generator" content="Hugo 0.172.4">
 </head>
-
-<body class="list dark" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
+<body class="list" id="top">
+    <header class="header">
+    <nav class="header-nav">
         <div class="logo">
             <a href="https://jeremyr.blog/" accesskey="h" title="Jeremy Roschelle (Alt + H)">Jeremy Roschelle</a>
             <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <circle cx="12" cy="12" r="5"></circle>
@@ -89,11 +89,9 @@
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
-                <ul class="lang-switch"><li>|</li>
-                </ul>
             </div>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu">
             <li>
                 <a href="https://jeremyr.blog/posts/photos/" title="Photos">
                     <span>Photos</span>
@@ -136,12 +134,15 @@
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2023-newmexico/cover_hu_8dbfd83aefc40127.jpg 360w ,https://jeremyr.blog/posts/photos/2023-newmexico/cover_hu_d3cb61b00a110ec5.jpg 480w ,https://jeremyr.blog/posts/photos/2023-newmexico/cover_hu_93fdfc7834d3e2bf.jpg 720w ,https://jeremyr.blog/posts/photos/2023-newmexico/cover_hu_48cfbc2be13191a.jpg 1080w ,https://jeremyr.blog/posts/photos/2023-newmexico/cover_hu_1f51042bdb66a17b.jpg 1500w ,https://jeremyr.blog/posts/photos/2023-newmexico/cover.jpg 2048w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2023-newmexico/cover.jpg" alt="expansive landscape under a sign that reads Tierra Grande" 
-            width="2048" height="1075">
+            <img loading="eager" fetchpriority="high" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2023-newmexico/cover_hu_764741d81e56dfc1.jpg 360w,https://jeremyr.blog/posts/photos/2023-newmexico/cover_hu_db0a15eb89060ddf.jpg 480w,https://jeremyr.blog/posts/photos/2023-newmexico/cover_hu_e89bfcc3cb13824e.jpg 720w,https://jeremyr.blog/posts/photos/2023-newmexico/cover_hu_f07a6a3ca693c3d2.jpg 1080w,https://jeremyr.blog/posts/photos/2023-newmexico/cover_hu_5207c960979ff12a.jpg 1500w,https://jeremyr.blog/posts/photos/2023-newmexico/cover.jpg 2048w'
+                src="https://jeremyr.blog/posts/photos/2023-newmexico/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2048" height="1075"
+                alt="expansive landscape under a sign that reads Tierra Grande">
 </figure>
   <header class="entry-header">
-    <h2>Tierra Grande: New Mexico
+    <h2 class="entry-hint-parent">Tierra Grande: New Mexico
     </h2>
   </header>
   <div class="entry-content">
@@ -149,66 +150,82 @@
 Fortunately, the retreat agenda allowed for time to stroll the grounds. One evening, I found the light welcoming me on a path through the trees.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2023-11-13 22:21:42 -0500 -0500'>November 13, 2023</span>&nbsp;·&nbsp;4 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2023-11-13T22:21:42-05:00'>November 13, 2023</span>&nbsp;·&nbsp;<span>4 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Tierra Grande: New Mexico" href="https://jeremyr.blog/posts/photos/2023-newmexico/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover_hu_b9a051f0a86dd798.jpg 360w ,https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover_hu_b09569647cb9dd1a.jpg 480w ,https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover_hu_e59052b591a3fc22.jpg 720w ,https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover_hu_e146c58e0a9c30d7.jpg 1080w ,https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover.jpg 1200w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover.jpg" alt="a flower grows out of a rock" 
-            width="1200" height="630">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover_hu_265197703890faa5.jpg 360w,https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover_hu_56201af98a0c62a4.jpg 480w,https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover_hu_e9f3597fbb42cfa.jpg 720w,https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover_hu_76f765ad07677d26.jpg 1080w,https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover.jpg 1200w'
+                src="https://jeremyr.blog/posts/photos/2023-desolationwilderness/images/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="1200" height="630"
+                alt="a flower grows out of a rock">
 </figure>
   <header class="entry-header">
-    <h2>Backpacking in the Desolation Wilderness
+    <h2 class="entry-hint-parent">Backpacking in the Desolation Wilderness
     </h2>
   </header>
   <div class="entry-content">
     <p>Following our annual tradition, Micah and I had a fantastic father-son backpacking trip in California’s Sierra Nevada. Of course, we missed Jacob, especially when we saw the lakes full of big fat trout. Throughout the trip, we enjoyed beautiful weather. The highs were in the 70s, lows in the 50s. We looked up to brilliant blue skies. True to the idea of wilderness, we saw few people once the weekend ended (Our trip was from Sunday to Wednesday).
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2023-09-16 09:58:03 -0700 PDT'>September 16, 2023</span>&nbsp;·&nbsp;6 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2023-09-16T09:58:03-07:00'>September 16, 2023</span>&nbsp;·&nbsp;<span>6 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Backpacking in the Desolation Wilderness" href="https://jeremyr.blog/posts/photos/2023-desolationwilderness/"></a>
 </article>
 
 <article class="post-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/Bebel.jpg" alt="Bebel Gilberto at the Guild">
+<figure class="entry-cover">
+        <img loading="lazy" decoding="async" src="https://jeremyr.blog/Bebel.jpg" alt="Bebel Gilberto at the Guild">
 </figure>
   <header class="entry-header">
-    <h2>Bebel Gilberto
+    <h2 class="entry-hint-parent">Bebel Gilberto
     </h2>
   </header>
   <div class="entry-content">
     <p>The perfect Friday ending to a busy week? Bossa nova with Bebel Gilberto at Menlo Park’s Guild Theater. She was accompanied only by an acoustic guitar and drums/percussion, which allowed every nuance of her voice to shine. Bebel has perfect phrasing and played a wide range of her songs and Bossa Nova classics. One highlight was her interpretation of Neil Young’s Harvest Moon.
 Details Location: Guild Theater Date: September 15, 2023 Attending: Vic, Jeremy </p>
   </div>
-  <footer class="entry-footer"><span title='2023-09-16 09:33:44 -0700 PDT'>September 16, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2023-09-16T09:33:44-07:00'>September 16, 2023</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Bebel Gilberto" href="https://jeremyr.blog/posts/jazz/2023-09-bebelgilberto/"></a>
 </article>
 
 <article class="post-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/ShaktiSeated.jpg" alt="Shakti in performance at Davies Symphony Hall">
+<figure class="entry-cover">
+        <img loading="lazy" decoding="async" src="https://jeremyr.blog/ShaktiSeated.jpg" alt="Shakti in performance at Davies Symphony Hall">
 </figure>
   <header class="entry-header">
-    <h2>Shakti 50th Anniversary Tour
+    <h2 class="entry-hint-parent">Shakti 50th Anniversary Tour
     </h2>
   </header>
   <div class="entry-content">
     <p>As the lights dimmed, members of Shakti entered the stage to a thunderous standing ovation. The minimal stage set (a low riser, draped in black, and spread with a few Indian carpets) gave few clues to the amazingly complex music soon to follow. As the musicians took their cross-legged seats, a subtle droning sound filled the room. The musicians tuned their instruments casually and settled into their places, like friends relaxing at home.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2023-09-13 22:07:45 -0700 PDT'>September 13, 2023</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2023-09-13T22:07:45-07:00'>September 13, 2023</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Shakti 50th Anniversary Tour" href="https://jeremyr.blog/posts/jazz/2023-09-shakti/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2023-portugalstories/images/Cover_hu_fe9274a71279545a.jpg 360w ,https://jeremyr.blog/posts/photos/2023-portugalstories/images/Cover_hu_52551ba82fb0c530.jpg 480w ,https://jeremyr.blog/posts/photos/2023-portugalstories/images/Cover_hu_f65c3ef3ad2c7db1.jpg 720w ,https://jeremyr.blog/posts/photos/2023-portugalstories/images/Cover_hu_639f40bb5e95878.jpg 1080w ,https://jeremyr.blog/posts/photos/2023-portugalstories/images/Cover_hu_b8db79a0e36abce2.jpg 1500w ,https://jeremyr.blog/posts/photos/2023-portugalstories/images/Cover.jpg 2048w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2023-portugalstories/images/Cover.jpg" alt="Pena Castle at Sintra" 
-            width="2048" height="1075">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2023-portugalstories/images/Cover_hu_9dfa9f9d1c89821.jpg 360w,https://jeremyr.blog/posts/photos/2023-portugalstories/images/Cover_hu_6236c2216210e9dc.jpg 480w,https://jeremyr.blog/posts/photos/2023-portugalstories/images/Cover_hu_bfed2de3785a76cf.jpg 720w,https://jeremyr.blog/posts/photos/2023-portugalstories/images/Cover_hu_9342d67ae51b9bdb.jpg 1080w,https://jeremyr.blog/posts/photos/2023-portugalstories/images/Cover_hu_6ee3889cdb84aa88.jpg 1500w,https://jeremyr.blog/posts/photos/2023-portugalstories/images/Cover.jpg 2048w'
+                src="https://jeremyr.blog/posts/photos/2023-portugalstories/images/Cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2048" height="1075"
+                alt="Pena Castle at Sintra">
 </figure>
   <header class="entry-header">
-    <h2>Portugal: Favorite Photos and Stories
+    <h2 class="entry-hint-parent">Portugal: Favorite Photos and Stories
     </h2>
   </header>
   <div class="entry-content">
@@ -216,7 +233,9 @@ Details Location: Guild Theater Date: September 15, 2023 Attending: Vic, Jeremy 
 Arrival in Cascais The idea to visit Portugal began with an invitation from the Jacobs Foundation to attend a conference on the theme of how learners can adapt to our changing world. As the timing fit my 60th, Audrey and I decided to make it a birthday trip.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2023-08-13 22:42:20 -0700 PDT'>August 13, 2023</span>&nbsp;·&nbsp;7 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2023-08-13T22:42:20-07:00'>August 13, 2023</span>&nbsp;·&nbsp;<span>7 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Portugal: Favorite Photos and Stories" href="https://jeremyr.blog/posts/photos/2023-portugalstories/"></a>
 </article>
 <footer class="page-footer">
@@ -231,39 +250,61 @@ Arrival in Cascais The idea to visit Portugal began with an invitation from the 
     </main>
     
 <footer class="footer">
-    <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span>
+        <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span> · 
+
+    
+    
     <span>
         Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
         <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
     </span>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
     </svg>
 </a>
 
 <script>
-    let menu = document.getElementById('menu')
+    let menu = document.getElementById('menu');
     if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
         }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -274,25 +315,31 @@ Arrival in Cascais The idea to visit Portugal began with an invitation from the 
 
 </script>
 <script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>
     document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
             localStorage.setItem("pref-theme", 'light');
         } else {
-            document.body.classList.add('dark');
+            html.dataset.theme = 'dark';
             localStorage.setItem("pref-theme", 'dark');
         }
     })

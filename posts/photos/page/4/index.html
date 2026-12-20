@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto">
+<html lang="en" dir="auto" data-theme="dark">
 
 <head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -11,7 +11,7 @@
 Enjoy the albums on this page!">
 <meta name="author" content="Jeremy Roschelle">
 <link rel="canonical" href="https://jeremyr.blog/posts/photos/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.dce1ed02d8251399ef90c3f38174c4ea19420a05ff92fe05ab06df3a09557586.css" integrity="sha256-3OHtAtglE5nvkMPzgXTE6hlCCgX/kv4FqwbfOglVdYY=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.cedfc21f0da9bee4b2b17b26b9f0ecc1d9a60dca11230aed6f2e69f964c4a555.css" integrity="sha256-zt/CHw2pvuSysXsmufDswdmmDcoRIwrtby5p&#43;WTEpVU=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://jeremyr.blog/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://jeremyr.blog/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://jeremyr.blog/favicon-32x32.png">
@@ -19,7 +19,7 @@ Enjoy the albums on this page!">
 <link rel="mask-icon" href="https://jeremyr.blog/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/posts/photos/index.xml">
+<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/posts/photos/index.xml" title="rss">
 <link rel="alternate" hreflang="en" href="https://jeremyr.blog/posts/photos/">
 <noscript>
     <style>
@@ -29,16 +29,24 @@ Enjoy the albums on this page!">
         }
 
     </style>
-</noscript><meta property="og:title" content="Photography" />
-<meta property="og:description" content="Jeremy Roschelle&#39;s personal blog" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jeremyr.blog/posts/photos/" /><meta property="og:image" content="https://jeremyr.blog/"/>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "light") {
+        document.querySelector("html").dataset.theme = 'light';
+    }
 
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jeremyr.blog/"/>
+</script><meta property="og:url" content="https://jeremyr.blog/posts/photos/">
+  <meta property="og:site_name" content="Jeremy Roschelle">
+  <meta property="og:title" content="Photography">
+  <meta property="og:description" content="Photography is one of my favorite hobbies. I use Fujifilm cameras, currently a X-T5. Enjoy the albums on this page!">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="website">
+      <meta property="og:image" content="https://jeremyr.blog/">
 
-<meta name="twitter:title" content="Photography"/>
-<meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog"/>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://jeremyr.blog/">
+  <meta name="twitter:title" content="Photography">
+  <meta name="twitter:description" content="Photography is one of my favorite hobbies. I use Fujifilm cameras, currently a X-T5. Enjoy the albums on this page!">
 
 
 <script type="application/ld+json">
@@ -62,27 +70,19 @@ Enjoy the albums on this page!">
 }
 </script>
 </head>
-
-<body class="list dark" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
+<body class="list" id="top">
+    <header class="header">
+    <nav class="header-nav">
         <div class="logo">
             <a href="https://jeremyr.blog/" accesskey="h" title="Jeremy Roschelle (Alt + H)">Jeremy Roschelle</a>
             <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <circle cx="12" cy="12" r="5"></circle>
@@ -96,11 +96,9 @@ Enjoy the albums on this page!">
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
-                <ul class="lang-switch"><li>|</li>
-                </ul>
             </div>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu">
             <li>
                 <a href="https://jeremyr.blog/posts/photos/" title="Photos">
                     <span class="active">Photos</span>
@@ -140,12 +138,23 @@ Enjoy the albums on this page!">
     </nav>
 </header>
 <main class="main"> 
-<header class="page-header"><div class="breadcrumbs"><a href="https://jeremyr.blog/">Home</a>&nbsp;»&nbsp;<a href="https://jeremyr.blog/posts/">Posts</a></div>
+<header class="page-header"><nav class="breadcrumbs" role="navigation" aria-label="Breadcrumb">
+            <a href="/">Home</a>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+            <a href="/posts/">Posts</a>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+        <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+</nav>
   <h1>
     Photography
   </h1>
 </header>
-<div class="post-content"><p>Photography is one of my favorite hobbies. I use Fujifilm cameras, currently a X-T5.
+<div class="post-content md-content"><p>Photography is one of my favorite hobbies. I use Fujifilm cameras, currently a X-T5.
 Enjoy the albums on this page!</p>
 
 
@@ -153,12 +162,15 @@ Enjoy the albums on this page!</p>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2025-redwoods/images/cover_hu_bb4eb95c22a9322e.jpg 360w ,https://jeremyr.blog/posts/photos/2025-redwoods/images/cover_hu_37d928b4aef848d9.jpg 480w ,https://jeremyr.blog/posts/photos/2025-redwoods/images/cover_hu_a269f1b38223302f.jpg 720w ,https://jeremyr.blog/posts/photos/2025-redwoods/images/cover_hu_ac3707bcfb897e4b.jpg 1080w ,https://jeremyr.blog/posts/photos/2025-redwoods/images/cover.jpg 1200w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2025-redwoods/images/cover.jpg" alt="" 
-            width="1200" height="630">
+            <img loading="eager" fetchpriority="high" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2025-redwoods/images/cover_hu_3051c2a8cd511e61.jpg 360w,https://jeremyr.blog/posts/photos/2025-redwoods/images/cover_hu_fd1e35a0532cae52.jpg 480w,https://jeremyr.blog/posts/photos/2025-redwoods/images/cover_hu_87c0b40a820fc2d7.jpg 720w,https://jeremyr.blog/posts/photos/2025-redwoods/images/cover_hu_814e35ea3e959c8e.jpg 1080w,https://jeremyr.blog/posts/photos/2025-redwoods/images/cover.jpg 1200w'
+                src="https://jeremyr.blog/posts/photos/2025-redwoods/images/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="1200" height="630"
+                alt="">
 </figure>
   <header class="entry-header">
-    <h2>Old La Honda Redwoods
+    <h2 class="entry-hint-parent">Old La Honda Redwoods
     </h2>
   </header>
   <div class="entry-content">
@@ -166,36 +178,46 @@ Enjoy the albums on this page!</p>
 I brought a tripod along, so that I could take long exposure shots and make the water look smooth and glassy. It’s quite dark in the forest and the winter sun was very low. It’s quite hard to photograph a redwood forest, but these seemed to capture the spirit.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2025-12-30 09:15:29 -0800 PST'>December 30, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2025-12-30T09:15:29-08:00'>December 30, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Old La Honda Redwoods" href="https://jeremyr.blog/posts/photos/2025-redwoods/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover_hu_38c268a40f1584bc.jpg 360w ,https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover_hu_441ed78ad1bbb088.jpg 480w ,https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover_hu_e91eabbcd4193968.jpg 720w ,https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover_hu_e98075b781b3c307.jpg 1080w ,https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover.jpg 1200w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover.jpg" alt="" 
-            width="1200" height="630">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover_hu_ec72f8e4906ec207.jpg 360w,https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover_hu_be58f91a0bfe75fa.jpg 480w,https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover_hu_480406f34bbec0a5.jpg 720w,https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover_hu_3f8673401a4059ed.jpg 1080w,https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover.jpg 1200w'
+                src="https://jeremyr.blog/posts/photos/2025-12-mexico/images/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="1200" height="630"
+                alt="">
 </figure>
   <header class="entry-header">
-    <h2>Relaxing in Mexico
+    <h2 class="entry-hint-parent">Relaxing in Mexico
     </h2>
   </header>
   <div class="entry-content">
     <p>We arrived in Puerto Vallarta on a Friday evening, rented a car, and hit the road for “The One and Only” resort, a little over an hour to the north. After a slow start through traffic, we were happy to reach an expressway and make fast progress towards our destination. But when we got to our exit, we learned we had been on a toll road. A toll was due. It was payable only in Pesos, in cash. And we had not yet gone to an ATM!
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2025-12-14 18:26:29 -0800 PST'>December 14, 2025</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2025-12-14T18:26:29-08:00'>December 14, 2025</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Relaxing in Mexico" href="https://jeremyr.blog/posts/photos/2025-12-mexico/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2025-11-thanksgiving/images/ThanksgivingCover_hu_fda864b883453dc7.jpg 360w ,https://jeremyr.blog/posts/photos/2025-11-thanksgiving/images/ThanksgivingCover_hu_ee651aec97c93eb.jpg 480w ,https://jeremyr.blog/posts/photos/2025-11-thanksgiving/images/ThanksgivingCover_hu_e5bb3be737b88338.jpg 720w ,https://jeremyr.blog/posts/photos/2025-11-thanksgiving/images/ThanksgivingCover_hu_3b982b03567b1525.jpg 1080w ,https://jeremyr.blog/posts/photos/2025-11-thanksgiving/images/ThanksgivingCover.jpg 1200w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2025-11-thanksgiving/images/ThanksgivingCover.jpg" alt="waves crashing over a rock in the ocean" 
-            width="1200" height="630">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2025-11-thanksgiving/images/ThanksgivingCover_hu_3e053e5d366fd157.jpg 360w,https://jeremyr.blog/posts/photos/2025-11-thanksgiving/images/ThanksgivingCover_hu_e84144653f66910.jpg 480w,https://jeremyr.blog/posts/photos/2025-11-thanksgiving/images/ThanksgivingCover_hu_6f8ec54f2f9b8574.jpg 720w,https://jeremyr.blog/posts/photos/2025-11-thanksgiving/images/ThanksgivingCover_hu_ee426abc21daaf5a.jpg 1080w,https://jeremyr.blog/posts/photos/2025-11-thanksgiving/images/ThanksgivingCover.jpg 1200w'
+                src="https://jeremyr.blog/posts/photos/2025-11-thanksgiving/images/ThanksgivingCover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="1200" height="630"
+                alt="waves crashing over a rock in the ocean">
 </figure>
   <header class="entry-header">
-    <h2>Thanksgiving on the Beach
+    <h2 class="entry-hint-parent">Thanksgiving on the Beach
     </h2>
   </header>
   <div class="entry-content">
@@ -203,18 +225,23 @@ I brought a tripod along, so that I could take long exposure shots and make the 
 Lunch at the Ritz Carlton was lovely, and then we enjoyed a sparkling clear cliff-and-beach stroll. It was warm and the visibility stretched for miles. Afterwards, we rode in our convertible with the top down along Highway 1 to the Pigeon Point Lighthouse.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2025-11-27 00:00:00 +0000 UTC'>November 27, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2025-11-27T00:00:00+00:00'>November 27, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Thanksgiving on the Beach" href="https://jeremyr.blog/posts/photos/2025-11-thanksgiving/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2025-11-jacklauren/images/Cover_hu_6f59359477781d87.jpg 360w ,https://jeremyr.blog/posts/photos/2025-11-jacklauren/images/Cover_hu_df20aa40d6622397.jpg 480w ,https://jeremyr.blog/posts/photos/2025-11-jacklauren/images/Cover_hu_bc6320719e177f5e.jpg 720w ,https://jeremyr.blog/posts/photos/2025-11-jacklauren/images/Cover_hu_75633a7f17cf8022.jpg 1080w ,https://jeremyr.blog/posts/photos/2025-11-jacklauren/images/Cover.jpg 1200w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2025-11-jacklauren/images/Cover.jpg" alt="" 
-            width="1200" height="630">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2025-11-jacklauren/images/Cover_hu_156e2f0792a6c655.jpg 360w,https://jeremyr.blog/posts/photos/2025-11-jacklauren/images/Cover_hu_ba1bd67fb435abb4.jpg 480w,https://jeremyr.blog/posts/photos/2025-11-jacklauren/images/Cover_hu_5c0a86db4e2082ba.jpg 720w,https://jeremyr.blog/posts/photos/2025-11-jacklauren/images/Cover_hu_57720fad170584cf.jpg 1080w,https://jeremyr.blog/posts/photos/2025-11-jacklauren/images/Cover.jpg 1200w'
+                src="https://jeremyr.blog/posts/photos/2025-11-jacklauren/images/Cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="1200" height="630"
+                alt="">
 </figure>
   <header class="entry-header">
-    <h2>Jack and Lauren&#39;s Wedding
+    <h2 class="entry-hint-parent">Jack and Lauren&#39;s Wedding
     </h2>
   </header>
   <div class="entry-content">
@@ -222,18 +249,23 @@ Lunch at the Ritz Carlton was lovely, and then we enjoyed a sparkling clear clif
 click for bigger photos
 </p>
   </div>
-  <footer class="entry-footer"><span title='2025-11-22 00:00:00 +0000 UTC'>November 22, 2025</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2025-11-22T00:00:00+00:00'>November 22, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Jack and Lauren&#39;s Wedding" href="https://jeremyr.blog/posts/photos/2025-11-jacklauren/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/2025-10-yosemite/images/YosemiteCover_hu_ec1aa372b055d411.jpg 360w ,https://jeremyr.blog/posts/photos/2025-10-yosemite/images/YosemiteCover_hu_d729bc0a1c9ced78.jpg 480w ,https://jeremyr.blog/posts/photos/2025-10-yosemite/images/YosemiteCover_hu_3faf1181fb90abd5.jpg 720w ,https://jeremyr.blog/posts/photos/2025-10-yosemite/images/YosemiteCover_hu_fed3c8d37e76e6d6.jpg 1080w ,https://jeremyr.blog/posts/photos/2025-10-yosemite/images/YosemiteCover.jpg 1200w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/2025-10-yosemite/images/YosemiteCover.jpg" alt="Yosemite Falls" 
-            width="1200" height="630">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/2025-10-yosemite/images/YosemiteCover_hu_45075dfe7ea83bb9.jpg 360w,https://jeremyr.blog/posts/photos/2025-10-yosemite/images/YosemiteCover_hu_4baf2683d2cb3bea.jpg 480w,https://jeremyr.blog/posts/photos/2025-10-yosemite/images/YosemiteCover_hu_e97a1b65914a76f1.jpg 720w,https://jeremyr.blog/posts/photos/2025-10-yosemite/images/YosemiteCover_hu_ded62963e362e388.jpg 1080w,https://jeremyr.blog/posts/photos/2025-10-yosemite/images/YosemiteCover.jpg 1200w'
+                src="https://jeremyr.blog/posts/photos/2025-10-yosemite/images/YosemiteCover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="1200" height="630"
+                alt="Yosemite Falls">
 </figure>
   <header class="entry-header">
-    <h2>October Camping in Yosemite
+    <h2 class="entry-hint-parent">October Camping in Yosemite
     </h2>
   </header>
   <div class="entry-content">
@@ -241,7 +273,9 @@ click for bigger photos
 Stormy weather brings interesting clouds. And we saw a rare rainbow in Yosemite Valley, below the peaks. On one hike, we saw a bobcat and also came across a herd of stags with many points. You can’t truly understand biblical tales unless you’ve heard thunder explode through a mountain valley, which we did one night amidst a tremendous downpour. Our tent held firm and we were warm and dry. During the days, we only had sprinkles.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2025-10-12 09:15:40 -0700 PDT'>October 12, 2025</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2025-10-12T09:15:40-07:00'>October 12, 2025</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to October Camping in Yosemite" href="https://jeremyr.blog/posts/photos/2025-10-yosemite/"></a>
 </article>
 <footer class="page-footer">
@@ -256,39 +290,61 @@ Stormy weather brings interesting clouds. And we saw a rare rainbow in Yosemite 
     </main>
     
 <footer class="footer">
-    <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span>
+        <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span> · 
+
+    
+    
     <span>
         Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
         <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
     </span>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
     </svg>
 </a>
 
 <script>
-    let menu = document.getElementById('menu')
+    let menu = document.getElementById('menu');
     if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
         }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -299,25 +355,31 @@ Stormy weather brings interesting clouds. And we saw a rare rainbow in Yosemite 
 
 </script>
 <script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>
     document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
             localStorage.setItem("pref-theme", 'light');
         } else {
-            document.body.classList.add('dark');
+            html.dataset.theme = 'dark';
             localStorage.setItem("pref-theme", 'dark');
         }
     })

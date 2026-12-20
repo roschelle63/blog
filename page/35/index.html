@@ -1,8 +1,7 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto">
+<html lang="en" dir="auto" data-theme="dark">
 
-<head>
-	<meta name="generator" content="Hugo 0.152.2"><meta charset="utf-8">
+<head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
@@ -11,7 +10,7 @@
 <meta name="description" content="Jeremy Roschelle&#39;s personal blog">
 <meta name="author" content="Jeremy Roschelle">
 <link rel="canonical" href="https://jeremyr.blog/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.dce1ed02d8251399ef90c3f38174c4ea19420a05ff92fe05ab06df3a09557586.css" integrity="sha256-3OHtAtglE5nvkMPzgXTE6hlCCgX/kv4FqwbfOglVdYY=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.cedfc21f0da9bee4b2b17b26b9f0ecc1d9a60dca11230aed6f2e69f964c4a555.css" integrity="sha256-zt/CHw2pvuSysXsmufDswdmmDcoRIwrtby5p&#43;WTEpVU=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://jeremyr.blog/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://jeremyr.blog/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://jeremyr.blog/favicon-32x32.png">
@@ -19,8 +18,8 @@
 <link rel="mask-icon" href="https://jeremyr.blog/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/index.xml">
-<link rel="alternate" type="application/json" href="https://jeremyr.blog/index.json">
+<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/index.xml" title="rss">
+<link rel="alternate" type="application/json" href="https://jeremyr.blog/index.json" title="json">
 <link rel="alternate" hreflang="en" href="https://jeremyr.blog/">
 <noscript>
     <style>
@@ -30,16 +29,24 @@
         }
 
     </style>
-</noscript><meta property="og:title" content="Jeremy Roschelle" />
-<meta property="og:description" content="Jeremy Roschelle&#39;s personal blog" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jeremyr.blog/" /><meta property="og:image" content="https://jeremyr.blog/"/>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "light") {
+        document.querySelector("html").dataset.theme = 'light';
+    }
 
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jeremyr.blog/"/>
+</script><meta property="og:url" content="https://jeremyr.blog/">
+  <meta property="og:site_name" content="Jeremy Roschelle">
+  <meta property="og:title" content="Jeremy Roschelle">
+  <meta property="og:description" content="Jeremy Roschelle&#39;s personal blog">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="website">
+      <meta property="og:image" content="https://jeremyr.blog/">
 
-<meta name="twitter:title" content="Jeremy Roschelle"/>
-<meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog"/>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://jeremyr.blog/">
+  <meta name="twitter:title" content="Jeremy Roschelle">
+  <meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog">
 
 <script type="application/ld+json">
 {
@@ -48,34 +55,27 @@
   "name": "Jeremy Roschelle",
   "url": "https://jeremyr.blog/",
   "description": "Jeremy Roschelle's personal blog",
-  "thumbnailUrl": "https://jeremyr.blog/favicon.ico",
+  "logo": "https://jeremyr.blog/favicon.ico",
   "sameAs": [
       "https://www.linkedin.com/in/jeremy-roschelle/", "https://scholar.google.com/citations?user=TM4HIv4AAAAJ\u0026hl=en", "index.xml"
   ]
 }
 </script>
+	<meta name="generator" content="Hugo 0.172.4">
 </head>
-
-<body class="list dark" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
+<body class="list" id="top">
+    <header class="header">
+    <nav class="header-nav">
         <div class="logo">
             <a href="https://jeremyr.blog/" accesskey="h" title="Jeremy Roschelle (Alt + H)">Jeremy Roschelle</a>
             <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <circle cx="12" cy="12" r="5"></circle>
@@ -89,11 +89,9 @@
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
-                <ul class="lang-switch"><li>|</li>
-                </ul>
             </div>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu">
             <li>
                 <a href="https://jeremyr.blog/posts/photos/" title="Photos">
                     <span>Photos</span>
@@ -136,12 +134,15 @@
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover_hu_6d661cc37fada41e.jpg 360w ,https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover_hu_9abf09bc5046520d.jpg 480w ,https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover_hu_6e010d8791a68933.jpg 720w ,https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover_hu_33a8c125612d55da.jpg 1080w ,https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover_hu_dd057e4412cc9221.jpg 1500w ,https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover.jpg 4032w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover.jpg" alt="women hold my choice sign" 
-            width="4032" height="2377">
+            <img loading="eager" fetchpriority="high" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover_hu_4f0a682e9fe9e9ac.jpg 360w,https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover_hu_be972095e15e6fad.jpg 480w,https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover_hu_c5518039855678ba.jpg 720w,https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover_hu_7acb00dce1836996.jpg 1080w,https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover_hu_727f082e70a0ddd4.jpg 1500w,https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover.jpg 4032w'
+                src="https://jeremyr.blog/posts/photos/202205-womensmarch/wm-cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="4032" height="2377"
+                alt="women hold my choice sign">
 </figure>
   <header class="entry-header">
-    <h2>Womens March
+    <h2 class="entry-hint-parent">Womens March
     </h2>
   </header>
   <div class="entry-content">
@@ -149,18 +150,23 @@
 The weather was misty, but warm, so we didn’t mind getting wet. The rally started on a lawn just below the Washington Monument. The featured speaker was California congresswoman Barbara Lee. After lots of speeches, it was time to march!
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2022-05-14 21:24:17 -0400 -0400'>May 14, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2022-05-14T21:24:17-04:00'>May 14, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Womens March" href="https://jeremyr.blog/posts/photos/202205-womensmarch/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/202204-unionstation/cover_hu_cf0f2e6131ae5251.jpg 360w ,https://jeremyr.blog/posts/photos/202204-unionstation/cover_hu_972fc39d4b6dba4e.jpg 480w ,https://jeremyr.blog/posts/photos/202204-unionstation/cover_hu_8948432cca719e74.jpg 720w ,https://jeremyr.blog/posts/photos/202204-unionstation/cover_hu_11371e3328e8fac2.jpg 1080w ,https://jeremyr.blog/posts/photos/202204-unionstation/cover_hu_3750c6ff6f96b12b.jpg 1500w ,https://jeremyr.blog/posts/photos/202204-unionstation/cover.jpg 2048w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/202204-unionstation/cover.jpg" alt="grid windows at Union Station" 
-            width="2048" height="1638">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/202204-unionstation/cover_hu_e143af879963eef1.jpg 360w,https://jeremyr.blog/posts/photos/202204-unionstation/cover_hu_f711f742cb8a7fb7.jpg 480w,https://jeremyr.blog/posts/photos/202204-unionstation/cover_hu_56f3c16c9d29fed2.jpg 720w,https://jeremyr.blog/posts/photos/202204-unionstation/cover_hu_6f402c6180d839e0.jpg 1080w,https://jeremyr.blog/posts/photos/202204-unionstation/cover_hu_f9c657dc8449bfe6.jpg 1500w,https://jeremyr.blog/posts/photos/202204-unionstation/cover.jpg 2048w'
+                src="https://jeremyr.blog/posts/photos/202204-unionstation/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2048" height="1638"
+                alt="grid windows at Union Station">
 </figure>
   <header class="entry-header">
-    <h2>B&amp;W Union Station
+    <h2 class="entry-hint-parent">B&amp;W Union Station
     </h2>
   </header>
   <div class="entry-content">
@@ -168,18 +174,23 @@ The weather was misty, but warm, so we didn’t mind getting wet. The rally star
 The station is fun for people watching, although some people appear frozen in stone.
 </p>
   </div>
-  <footer class="entry-footer"><span title='2022-05-06 00:00:00 +0000 UTC'>May 6, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
-  <a class="entry-link" aria-label="post link to B&W Union Station" href="https://jeremyr.blog/posts/photos/202204-unionstation/"></a>
+  <footer class="entry-footer">
+
+<span title='2022-05-06T00:00:00+00:00'>May 6, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
+  <a class="entry-link" aria-label="post link to B&amp;W Union Station" href="https://jeremyr.blog/posts/photos/202204-unionstation/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/jazz/202204-danilo/cover_hu_c2b0e03a0f22145a.jpg 360w ,https://jeremyr.blog/posts/jazz/202204-danilo/cover_hu_1e21fbfec9fd9dad.jpg 480w ,https://jeremyr.blog/posts/jazz/202204-danilo/cover_hu_f0862e3acefcd5c7.jpg 720w ,https://jeremyr.blog/posts/jazz/202204-danilo/cover_hu_79b9cd5bfcf4c9e5.jpg 1080w ,https://jeremyr.blog/posts/jazz/202204-danilo/cover_hu_3287df1d78cf67e0.jpg 1500w ,https://jeremyr.blog/posts/jazz/202204-danilo/cover.jpg 3507w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/jazz/202204-danilo/cover.jpg" alt="the stage is set for the performance by Danilo Peréz" 
-            width="3507" height="2175">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/jazz/202204-danilo/cover_hu_2956fa41d995e5dd.jpg 360w,https://jeremyr.blog/posts/jazz/202204-danilo/cover_hu_72413f702fb43ebd.jpg 480w,https://jeremyr.blog/posts/jazz/202204-danilo/cover_hu_b93a9760ee49e563.jpg 720w,https://jeremyr.blog/posts/jazz/202204-danilo/cover_hu_d8ea7672e87b4408.jpg 1080w,https://jeremyr.blog/posts/jazz/202204-danilo/cover_hu_ac06cf42d3a1ecec.jpg 1500w,https://jeremyr.blog/posts/jazz/202204-danilo/cover.jpg 3507w'
+                src="https://jeremyr.blog/posts/jazz/202204-danilo/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="3507" height="2175"
+                alt="the stage is set for the performance by Danilo Peréz">
 </figure>
   <header class="entry-header">
-    <h2>Danilo Peréz
+    <h2 class="entry-hint-parent">Danilo Peréz
     </h2>
   </header>
   <div class="entry-content">
@@ -187,18 +198,23 @@ The station is fun for people watching, although some people appear frozen in st
 The setting could not be more beautiful. The 6th and I Synagogue is a historic building in downtown Washington DC, and its a Sephardic-style building. Rather than a long vault ending in an alter, the building is basically square, with a dome above four huge arches. The dome is pained a lovely sky blue. And the colors throughout the space are warm and inviting. I had been looking for an opportunity to show Audrey the space and it was a special bonus that Sarah was visiting us.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2022-05-01 11:15:18 -0400 -0400'>May 1, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2022-05-01T11:15:18-04:00'>May 1, 2022</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Danilo Peréz" href="https://jeremyr.blog/posts/jazz/202204-danilo/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/jazz/202204-porchfest/cover_hu_44279c2d17b07540.jpg 360w ,https://jeremyr.blog/posts/jazz/202204-porchfest/cover_hu_4a514812d1947536.jpg 480w ,https://jeremyr.blog/posts/jazz/202204-porchfest/cover_hu_15e66cb6bed564b.jpg 720w ,https://jeremyr.blog/posts/jazz/202204-porchfest/cover_hu_42c695560913e056.jpg 1080w ,https://jeremyr.blog/posts/jazz/202204-porchfest/cover_hu_c9ab689b655551d6.jpg 1500w ,https://jeremyr.blog/posts/jazz/202204-porchfest/cover.jpg 2048w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/jazz/202204-porchfest/cover.jpg" alt="band playing at Petworth&#39;s Porchfest" 
-            width="2048" height="1152">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/jazz/202204-porchfest/cover_hu_3b01f5dbdf7a0cc1.jpg 360w,https://jeremyr.blog/posts/jazz/202204-porchfest/cover_hu_943bca5e2f8b62e.jpg 480w,https://jeremyr.blog/posts/jazz/202204-porchfest/cover_hu_69136f6b69480389.jpg 720w,https://jeremyr.blog/posts/jazz/202204-porchfest/cover_hu_ddb5cd1e2a51915.jpg 1080w,https://jeremyr.blog/posts/jazz/202204-porchfest/cover_hu_36cecb721cc4fb8c.jpg 1500w,https://jeremyr.blog/posts/jazz/202204-porchfest/cover.jpg 2048w'
+                src="https://jeremyr.blog/posts/jazz/202204-porchfest/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2048" height="1152"
+                alt="band playing at Petworth&#39;s Porchfest">
 </figure>
   <header class="entry-header">
-    <h2>Petworth Porchfest
+    <h2 class="entry-hint-parent">Petworth Porchfest
     </h2>
   </header>
   <div class="entry-content">
@@ -206,18 +222,23 @@ The setting could not be more beautiful. The 6th and I Synagogue is a historic b
 Samba School One highlight was DC’s only Samba School, which got the whole audience involved in their joyous dances.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2022-04-30 22:40:17 -0400 -0400'>April 30, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2022-04-30T22:40:17-04:00'>April 30, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Petworth Porchfest" href="https://jeremyr.blog/posts/jazz/202204-porchfest/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/202204-momzoo/cover_hu_b6b5018347d10f41.jpg 360w ,https://jeremyr.blog/posts/photos/202204-momzoo/cover_hu_e319047933d9480.jpg 480w ,https://jeremyr.blog/posts/photos/202204-momzoo/cover_hu_aaaedcd0dded7894.jpg 720w ,https://jeremyr.blog/posts/photos/202204-momzoo/cover_hu_8bd69e6b49e2f1ec.jpg 1080w ,https://jeremyr.blog/posts/photos/202204-momzoo/cover_hu_8db2d174c2e2feb9.jpg 1500w ,https://jeremyr.blog/posts/photos/202204-momzoo/cover.jpg 2048w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/202204-momzoo/cover.jpg" alt="" 
-            width="2048" height="1365">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/202204-momzoo/cover_hu_7620342ef025eb4.jpg 360w,https://jeremyr.blog/posts/photos/202204-momzoo/cover_hu_de0b5cf902aa97b.jpg 480w,https://jeremyr.blog/posts/photos/202204-momzoo/cover_hu_4b6d31a0c0afbe7.jpg 720w,https://jeremyr.blog/posts/photos/202204-momzoo/cover_hu_72e3e8ee3592b616.jpg 1080w,https://jeremyr.blog/posts/photos/202204-momzoo/cover_hu_1f97f72474db427b.jpg 1500w,https://jeremyr.blog/posts/photos/202204-momzoo/cover.jpg 2048w'
+                src="https://jeremyr.blog/posts/photos/202204-momzoo/cover.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2048" height="1365"
+                alt="">
 </figure>
   <header class="entry-header">
-    <h2>Visiting the National Zoo with Mom
+    <h2 class="entry-hint-parent">Visiting the National Zoo with Mom
     </h2>
   </header>
   <div class="entry-content">
@@ -226,7 +247,9 @@ My favorite photo is the goat in a bucket!
 We got to the zoo by Lyft. As you may know, the National Zoo is on a hill. You start at the top and see all the animals while strolling downhill – which usually means that you have to walk uphill all the way back. But we had the realization that we could call a Lyft at the bottom, which made the visit magically easy.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2022-04-29 22:00:48 -0400 -0400'>April 29, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2022-04-29T22:00:48-04:00'>April 29, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Visiting the National Zoo with Mom" href="https://jeremyr.blog/posts/photos/202204-momzoo/"></a>
 </article>
 <footer class="page-footer">
@@ -241,39 +264,61 @@ We got to the zoo by Lyft. As you may know, the National Zoo is on a hill. You s
     </main>
     
 <footer class="footer">
-    <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span>
+        <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span> · 
+
+    
+    
     <span>
         Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
         <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
     </span>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
     </svg>
 </a>
 
 <script>
-    let menu = document.getElementById('menu')
+    let menu = document.getElementById('menu');
     if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
         }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -284,25 +329,31 @@ We got to the zoo by Lyft. As you may know, the National Zoo is on a hill. You s
 
 </script>
 <script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>
     document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
             localStorage.setItem("pref-theme", 'light');
         } else {
-            document.body.classList.add('dark');
+            html.dataset.theme = 'dark';
             localStorage.setItem("pref-theme", 'dark');
         }
     })

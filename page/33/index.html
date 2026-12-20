@@ -1,8 +1,7 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto">
+<html lang="en" dir="auto" data-theme="dark">
 
-<head>
-	<meta name="generator" content="Hugo 0.152.2"><meta charset="utf-8">
+<head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
@@ -11,7 +10,7 @@
 <meta name="description" content="Jeremy Roschelle&#39;s personal blog">
 <meta name="author" content="Jeremy Roschelle">
 <link rel="canonical" href="https://jeremyr.blog/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.dce1ed02d8251399ef90c3f38174c4ea19420a05ff92fe05ab06df3a09557586.css" integrity="sha256-3OHtAtglE5nvkMPzgXTE6hlCCgX/kv4FqwbfOglVdYY=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.cedfc21f0da9bee4b2b17b26b9f0ecc1d9a60dca11230aed6f2e69f964c4a555.css" integrity="sha256-zt/CHw2pvuSysXsmufDswdmmDcoRIwrtby5p&#43;WTEpVU=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://jeremyr.blog/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://jeremyr.blog/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://jeremyr.blog/favicon-32x32.png">
@@ -19,8 +18,8 @@
 <link rel="mask-icon" href="https://jeremyr.blog/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/index.xml">
-<link rel="alternate" type="application/json" href="https://jeremyr.blog/index.json">
+<link rel="alternate" type="application/rss+xml" href="https://jeremyr.blog/index.xml" title="rss">
+<link rel="alternate" type="application/json" href="https://jeremyr.blog/index.json" title="json">
 <link rel="alternate" hreflang="en" href="https://jeremyr.blog/">
 <noscript>
     <style>
@@ -30,16 +29,24 @@
         }
 
     </style>
-</noscript><meta property="og:title" content="Jeremy Roschelle" />
-<meta property="og:description" content="Jeremy Roschelle&#39;s personal blog" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jeremyr.blog/" /><meta property="og:image" content="https://jeremyr.blog/"/>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "light") {
+        document.querySelector("html").dataset.theme = 'light';
+    }
 
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jeremyr.blog/"/>
+</script><meta property="og:url" content="https://jeremyr.blog/">
+  <meta property="og:site_name" content="Jeremy Roschelle">
+  <meta property="og:title" content="Jeremy Roschelle">
+  <meta property="og:description" content="Jeremy Roschelle&#39;s personal blog">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="website">
+      <meta property="og:image" content="https://jeremyr.blog/">
 
-<meta name="twitter:title" content="Jeremy Roschelle"/>
-<meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog"/>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://jeremyr.blog/">
+  <meta name="twitter:title" content="Jeremy Roschelle">
+  <meta name="twitter:description" content="Jeremy Roschelle&#39;s personal blog">
 
 <script type="application/ld+json">
 {
@@ -48,34 +55,27 @@
   "name": "Jeremy Roschelle",
   "url": "https://jeremyr.blog/",
   "description": "Jeremy Roschelle's personal blog",
-  "thumbnailUrl": "https://jeremyr.blog/favicon.ico",
+  "logo": "https://jeremyr.blog/favicon.ico",
   "sameAs": [
       "https://www.linkedin.com/in/jeremy-roschelle/", "https://scholar.google.com/citations?user=TM4HIv4AAAAJ\u0026hl=en", "index.xml"
   ]
 }
 </script>
+	<meta name="generator" content="Hugo 0.172.4">
 </head>
-
-<body class="list dark" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
+<body class="list" id="top">
+    <header class="header">
+    <nav class="header-nav">
         <div class="logo">
             <a href="https://jeremyr.blog/" accesskey="h" title="Jeremy Roschelle (Alt + H)">Jeremy Roschelle</a>
             <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <circle cx="12" cy="12" r="5"></circle>
@@ -89,11 +89,9 @@
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
-                <ul class="lang-switch"><li>|</li>
-                </ul>
             </div>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu">
             <li>
                 <a href="https://jeremyr.blog/posts/photos/" title="Photos">
                     <span>Photos</span>
@@ -135,10 +133,11 @@
 <main class="main"> 
 
 <article class="post-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/seagulls_cover.jpg" alt="The Seagulls play at the Make Out Room">
+<figure class="entry-cover">
+        <img loading="eager" fetchpriority="high" decoding="async" src="https://jeremyr.blog/seagulls_cover.jpg" alt="The Seagulls play at the Make Out Room">
 </figure>
   <header class="entry-header">
-    <h2>The Seagulls
+    <h2 class="entry-hint-parent">The Seagulls
     </h2>
   </header>
   <div class="entry-content">
@@ -146,30 +145,36 @@
 First up was a teenage band doing their best Green Day. Meanwhile we took in the vibe of run-down, dimly lit bar – cash only, mind you.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2022-08-07 08:08:49 -0700 PDT'>August 7, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2022-08-07T08:08:49-07:00'>August 7, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to The Seagulls" href="https://jeremyr.blog/posts/jazz/the-seagulls/"></a>
 </article>
 
 <article class="post-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/Chicks/cover.jpg" alt="The Chicks onstage at Shoreline Ampitheater">
+<figure class="entry-cover">
+        <img loading="lazy" decoding="async" src="https://jeremyr.blog/Chicks/cover.jpg" alt="The Chicks onstage at Shoreline Ampitheater">
 </figure>
   <header class="entry-header">
-    <h2>The Chicks at Shoreline
+    <h2 class="entry-hint-parent">The Chicks at Shoreline
     </h2>
   </header>
   <div class="entry-content">
     <p>I pulled out my best western shirt to join Audrey and a sea of pink cowboy hats at the Chicks concert. “With 33 million certified albums sold and sales of 27.9 million albums in the US, the Chicks have become the best-selling female band and best-selling country group in the US.” (per Wikipedia) Audrey knew all the words and was not shy about singing and dancing along to the two hour set.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2022-07-31 08:41:10 -0700 PDT'>July 31, 2022</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2022-07-31T08:41:10-07:00'>July 31, 2022</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to The Chicks at Shoreline" href="https://jeremyr.blog/posts/jazz/the-chicks/"></a>
 </article>
 
 <article class="post-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/Kamasi/cover.jpg" alt="Kamasi Washington at the The Guild, July 2022">
+<figure class="entry-cover">
+        <img loading="lazy" decoding="async" src="https://jeremyr.blog/Kamasi/cover.jpg" alt="Kamasi Washington at the The Guild, July 2022">
 </figure>
   <header class="entry-header">
-    <h2>Kamasi Washington
+    <h2 class="entry-hint-parent">Kamasi Washington
     </h2>
   </header>
   <div class="entry-content">
@@ -178,15 +183,18 @@ It was my first time at The Guild and I loved the new space. Also enjoyed seeing
 Tunes included a wonderful new song for Kamasi’s newborn and the powerful closing “Fists of Fury.”
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2022-07-28 09:55:55 -0700 PDT'>July 28, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2022-07-28T09:55:55-07:00'>July 28, 2022</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to Kamasi Washington" href="https://jeremyr.blog/posts/jazz/kamasi-washington/"></a>
 </article>
 
 <article class="post-entry"> 
-<figure class="entry-cover"><img loading="lazy" src="https://jeremyr.blog/FranciesCables/cover.jpg" alt="program for James Francies and George Cables concert">
+<figure class="entry-cover">
+        <img loading="lazy" decoding="async" src="https://jeremyr.blog/FranciesCables/cover.jpg" alt="program for James Francies and George Cables concert">
 </figure>
   <header class="entry-header">
-    <h2>James Francies and George Cables
+    <h2 class="entry-hint-parent">James Francies and George Cables
     </h2>
   </header>
   <div class="entry-content">
@@ -194,25 +202,32 @@ Tunes included a wonderful new song for Kamasi’s newborn and the powerful clos
 James Francies opened the show with his trio of Zach Moses (bass) and Eric Harland (drums). The music featured powerful open chords and interesting melodies. A lot of sustained chord sounds, maybe fourths. Francies at times was technically fast and precise, but mostly very melodic and musical, with repeated cycles of chords that slowly built drama. Eric Harland played the set imaginatively, with constantly shifting beats and colors, building slowly to a climatic solo at the end of the set.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2022-07-25 07:16:05 -0700 PDT'>July 25, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2022-07-25T07:16:05-07:00'>July 25, 2022</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to James Francies and George Cables" href="https://jeremyr.blog/posts/jazz/james-francies---george-cables/"></a>
 </article>
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" srcset="https://jeremyr.blog/posts/photos/202207-mattitucksunset/images/4_hu_66b2acc8b33647a0.jpg 360w ,https://jeremyr.blog/posts/photos/202207-mattitucksunset/images/4_hu_fb31583f58499aa7.jpg 480w ,https://jeremyr.blog/posts/photos/202207-mattitucksunset/images/4_hu_34815d77a1b0c721.jpg 720w ,https://jeremyr.blog/posts/photos/202207-mattitucksunset/images/4_hu_ed571780a498c677.jpg 1080w ,https://jeremyr.blog/posts/photos/202207-mattitucksunset/images/4_hu_489017ac92a8592.jpg 1500w ,https://jeremyr.blog/posts/photos/202207-mattitucksunset/images/4.jpg 2048w" 
-            sizes="(min-width: 768px) 720px, 100vw" src="https://jeremyr.blog/posts/photos/202207-mattitucksunset/images/4.jpg" alt="" 
-            width="2048" height="1365">
+            <img loading="lazy" decoding="async"
+                srcset='https://jeremyr.blog/posts/photos/202207-mattitucksunset/images/4_hu_91f7b0da49988952.jpg 360w,https://jeremyr.blog/posts/photos/202207-mattitucksunset/images/4_hu_c0fbdf819901a177.jpg 480w,https://jeremyr.blog/posts/photos/202207-mattitucksunset/images/4_hu_328ba46e56205c94.jpg 720w,https://jeremyr.blog/posts/photos/202207-mattitucksunset/images/4_hu_738f462dbc72de62.jpg 1080w,https://jeremyr.blog/posts/photos/202207-mattitucksunset/images/4_hu_30ec230abceddb5c.jpg 1500w,https://jeremyr.blog/posts/photos/202207-mattitucksunset/images/4.jpg 2048w'
+                src="https://jeremyr.blog/posts/photos/202207-mattitucksunset/images/4.jpg"
+                sizes="(min-width: 768px) 720px, 100vw"
+                width="2048" height="1365"
+                alt="">
 </figure>
   <header class="entry-header">
-    <h2>North Fork Sunset Drive
+    <h2 class="entry-hint-parent">North Fork Sunset Drive
     </h2>
   </header>
   <div class="entry-content">
     <p>At dinner with Jacob, I enjoyed the local photos on display at the wonderful Love Lane Kitchen, on the wall just behind where we are seated. I mentioned this to our server and she said “Well, tell the photographer, she’s seated right behind you!” So I did. I told her I particularly admired her sunflower photos. But I also liked the barn she shot with an American flag painted on its side.
 ...</p>
   </div>
-  <footer class="entry-footer"><span title='2022-07-19 23:04:17 -0400 -0400'>July 19, 2022</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jeremy Roschelle</footer>
+  <footer class="entry-footer">
+
+<span title='2022-07-19T23:04:17-04:00'>July 19, 2022</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jeremy Roschelle</span></footer>
   <a class="entry-link" aria-label="post link to North Fork Sunset Drive" href="https://jeremyr.blog/posts/photos/202207-mattitucksunset/"></a>
 </article>
 <footer class="page-footer">
@@ -227,39 +242,61 @@ James Francies opened the show with his trio of Zach Moses (bass) and Eric Harla
     </main>
     
 <footer class="footer">
-    <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span>
+        <span>&copy; 2026 <a href="https://jeremyr.blog/">Jeremy Roschelle</a></span> · 
+
+    
+    
     <span>
         Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
         <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
     </span>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
     </svg>
 </a>
 
 <script>
-    let menu = document.getElementById('menu')
+    let menu = document.getElementById('menu');
     if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
         }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -270,25 +307,31 @@ James Francies opened the show with his trio of Zach Moses (bass) and Eric Harla
 
 </script>
 <script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>
     document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
             localStorage.setItem("pref-theme", 'light');
         } else {
-            document.body.classList.add('dark');
+            html.dataset.theme = 'dark';
             localStorage.setItem("pref-theme", 'dark');
         }
     })
